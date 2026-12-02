@@ -1,12 +1,13 @@
 name: R1 bounded acquisition proof
 on:
   push:
-    branches: ['research-r1-acquisition']
+    branches: ['research-r1-acquisition', 'library-research-r1-candidate']
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   proof:
+    if: github.ref_name == 'research-r1-acquisition' || github.ref_name == 'library-research-r1-candidate'
     runs-on: ubuntu-24.04
     timeout-minutes: 6
     steps:
