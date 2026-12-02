@@ -1,5 +1,6 @@
 name: Library release validation
 on:
+  workflow_dispatch:
   push:
     branches: [library-r2-ui-verification]
 permissions:
