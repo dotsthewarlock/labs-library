@@ -7,22 +7,37 @@ on:
 permissions:
   contents: read
 jobs:
-  security-preflight:
+  scan:
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
-      - name: Resolve official matching image and inspect runtime
+      - name: Verify scanner and scan exact image
         shell: bash
         run: |
           set -euo pipefail
-          image=mcr.microsoft.com/playwright/python:v1.65.3-noble
-          docker pull --platform linux/amd64 "$image"
-          ref=$(docker image inspect "$image" --format '{{index .RepoDigests 0}}')
-          test "$(docker image inspect "$image" --format '{{.Architecture}}')" = amd64
-          echo "IMAGE=$ref"
-          docker image inspect "$ref" --format 'USER={{.Config.User}}'
-          docker run --rm --network none "$ref" sh -c 'id; cat /etc/os-release; python --version; ls -la /ms-playwright; find /ms-playwright -type f \( -name chrome -o -name chrome-headless-shell \) -exec {} --version \;'
-      - name: Resolve package dependencies without executing validators
-        run: |
-          python -m pip install --dry-run --ignore-installed --report /tmp/resolve.json playwright==1.65.3
-          python -c 'import json; print([(x["metadata"]["name"],x["metadata"]["version"]) for x in json.load(open("/tmp/resolve.json"))["install"]])'
+          mkdir -p /tmp/security
+          curl --fail --location --retry 2 https://github.com/aquasecurity/trivy/releases/download/v0.77.0/trivy_0.77.0_Linux-64bit.tar.gz -o /tmp/trivy.tar.gz
+          echo 'c9504e6ff8184b91e8e7266c84ad8538f76347f1e5488e07cb083855883cd9a6  /tmp/trivy.tar.gz' | sha256sum -c -
+          tar -xzf /tmp/trivy.tar.gz -C /tmp/security trivy
+          /tmp/security/trivy --version
+          docker pull --platform linux/amd64 'mcr.microsoft.com/playwright/python@sha256:480ed4660a817474a498c4d4f8cd58871a6d4354e57aa048d8ed53c3f2cc17f6'
+          /tmp/security/trivy image --scanners vuln --platform linux/amd64 --format json --output /tmp/security/scan.json 'mcr.microsoft.com/playwright/python@sha256:480ed4660a817474a498c4d4f8cd58871a6d4354e57aa048d8ed53c3f2cc17f6'
+          /tmp/security/trivy --version
+          python - <<'PY'
+          import json,collections
+          d=json.load(open('/tmp/security/scan.json'))
+          print('Artifact',d.get('ArtifactName'))
+          for r in d.get('Results',[]):
+              v=r.get('Vulnerabilities') or []
+              print(r['Target'],r.get('Class'),dict(collections.Counter(x['Severity'] for x in v)))
+              for x in v:
+                  if x['Severity'] in ('HIGH','CRITICAL'):
+                      print(x['VulnerabilityID'],x['PkgName'],x['InstalledVersion'],x.get('FixedVersion'),x['Severity'],x.get('Status'),x.get('Title'))
+          PY
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: exact-image-security-scan
+          path: /tmp/security/scan.json
+          if-no-files-found: error
+          retention-days: 7
