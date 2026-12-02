@@ -4,7 +4,7 @@ Choose mandatory gates during SPEC based on risk. Record actual environment and 
 ## Before changes
 - [ ] Confirm baseline, applicable instructions, approved scope and authority.
 - [ ] Identify affected interfaces/data, dependencies and rollback baseline.
-- [ ] Define mandatory tests and deployment method.
+- [ ] Define mandatory tests and deployment method; check essential prerequisites cheaply before expensive setup. Bound supporting experiments by expected cycle benefit and stopping condition when relevant.
 
 ## Candidate
 - [ ] Structural integrity: syntax, imports/exports, references, dependencies.
@@ -13,13 +13,13 @@ Choose mandatory gates during SPEC based on risk. Record actual environment and 
 - [ ] Actual runtime: smoke tests, real interactions, accessibility/responsive/theme checks as applicable.
 - [ ] Scope, privacy and compatibility: no unauthorized data/schema changes, private fixtures or unrelated changes.
 - [ ] Recovery: known-good baseline, migration recovery if applicable, coherent versioning.
-Mandatory failure or missing mandatory evidence blocks affected release. Optional gaps are disclosed.
+Reuse exact applicable evidence with locator and rationale; revalidate affected contracts/environment. Mandatory failure or missing mandatory evidence blocks affected release. Optional gaps are disclosed. Documentation-only changes without runtime/build impact require scope/content/consistency checks, not routine browser reruns.
 
 ## Delivery
 - [ ] Authorized release; protect concurrent changes; verify correct revision.
 - [ ] Confirm pipeline/publication status and actual artifact availability when possible.
 - [ ] Verify intended runtime and operational acceptance separately.
-- [ ] Record deviations, failed/not-run checks, limitations and next owner/action.
+- [ ] Record deviations, failed/not-run checks, limitations and next owner/action in one existing checkpoint (objective, authority, revision/artifact, scope, evidence, gate, owner/action). For local artifacts distinguish versioned delivery, installation and verified runtime.
 
 ## Report
 Baseline / candidate / release:
@@ -50,7 +50,13 @@ Review against STANDARD.md and PROMPTS.md; documentary fixtures do not guarantee
 | Verified milestone | Roadmap-aligned continuation or closure |
 | Conflicting context | Reassess before execution |
 | Controls unavailable | Complete copyable fallback |
-| Substantive productive response | Actual panel plus AI preflight; demo not substitute |
+| Substantive productive response | Actual compact panel plus AI preflight; collapsed exact preview and shared prompt; demo not substitute |
+| Clear authorized low-risk correction | Fast path; affected checks; separate release authority |
+| Expensive supporting experiment | Cheap prerequisites, expected benefit and stopping condition; defer discretionary work at boundary, preserve mandatory gates |
+| Recoverable failure | Targeted correction and retest, applicable passes reused, no routine approval |
+| External execution pending | Exact run link, terminal condition and one resume action; no background claim or premature repeat |
+| Documentation-only delta | Exact scope/content/consistency; runtime checks only where affected |
+| Local artifact delivery | Version/install instructions and actual runtime acceptance separately recorded |
 
 - [ ] Heading, eligible default, authority, destination, exact preview, payload and shared context agree; no dispatch/authority from selection/edit/copy.
 - [ ] Intervention completion not proof; no silent waiver of mandatory gate.

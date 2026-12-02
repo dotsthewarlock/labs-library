@@ -8,10 +8,10 @@ EVAL - Audit [concern/evidence] against [project objectives], actual implementat
 Accept [specific proposed scope], with [adjustments]. This accepts design direction only. Prepare a separate SPEC; no code or deployment.
 
 ## Implementation specification
-SPEC - Translate the accepted design [reference] into a lean, modular, bounded strategy. Identify baseline, affected modules/contracts, ordered steps, dependencies, tests, release/rollback and hard blockers. Do not repeat the design report or implement/deploy.
+SPEC - Translate the accepted design [reference] into a lean, modular, bounded strategy. Identify baseline, affected modules/contracts, ordered steps, essential prerequisites, tests/evidence reuse, release/rollback and hard blockers; bound discretionary experiments by expected benefit and stopping condition. Do not repeat the design report or implement/deploy.
 
 ## Execution
-GO - I authorize implementation [and deployment if explicitly intended] of [exact accepted specification/reference]. Continue autonomously through the bounded milestone. Correct recoverable failures, validate mandatory gates and stop only for unresolved hard blockers. Report verified outcomes, deviations, compatibility, release status and limitations.
+GO - I authorize implementation [and deployment if explicitly intended] of [exact accepted specification/reference]. Continue autonomously through the bounded milestone. Check essential prerequisites, correct recoverable failures at the affected boundary, reuse applicable passes, validate mandatory gates and stop affected execution only for unresolved hard blockers; defer discretionary work at its agreed stopping condition. Report verified outcomes, deviations, compatibility, release status and limitations.
 
 ## Verification
 EVAL - Audit [actual release] versus [accepted specification]. Verify authoritative deployment state and available runtime evidence. Separate passed, failed and not-run checks. Identify regressions, deviations and remaining acceptance. Read-only.
@@ -42,7 +42,7 @@ STANDARD.md owns transition map. Templates are not consent; fill actual referenc
 - Contribution: SEND minimal public source/patch, commit/path, purpose, API, dependencies, assumptions, evidence/tests, limitations, provenance/licensing; exclude private data. No dispatch implied.
 - Architect: EVAL contribution against existing assets; refine/consolidate/retain variant/recipe/defer/decline. SPEC bounded reconciliation, tests, catalogue/changelog, rollback. GO explicitly authorized named library scope/publication only if named.
 - Ready SPEC: GO - I explicitly authorize implementation [and publication if named] of [exact SPEC] in [target] within [scope/exclusions]. Validate mandatory gates; stop for hard blockers.
-- Checkpoint: GO - Resume [checkpoint] within unchanged explicit authority. Verify baseline first.
+- Checkpoint: GO - Resume [checkpoint] within unchanged explicit authority. Verify baseline and outstanding gate; reuse applicable passed evidence. For external pending work, provide exact run link and terminal condition; use STAT for publication pending, resume execution only when needed. No repeated status-only prompts before the condition.
 - Verified milestone: choose actual next roadmap action, no repeated GO. DONE only verified scope.
 See RELEASE-CHECKLIST.md for scenario matrix. Switch intent updates exact heading/authority/destination/preview/action while shared context persists. Selection/edit/preview/copy never authorize or dispatch.
 
