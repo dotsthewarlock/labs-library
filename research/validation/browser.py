@@ -18,6 +18,7 @@ with tempfile.TemporaryDirectory() as d:
             assert page.get_by_role("link",name="Online release ZIP").get_attribute("href").startswith("https://")
             page.locator("#q").fill("CT-02");assert page.locator("article").count()==1
             page.locator("#reset").click();assert page.locator("article").count()==88
+            assert set(page.locator("#evidence option").all_text_contents())=={"All","community discussion","repository or source documentation","publication or documentation"}
             for f in ("category","priority","evidence","access","status"):
                 v=page.locator("#"+f+" option").nth(1).get_attribute("value")
                 page.locator("#"+f).select_option(v);assert 0<page.locator("article").count()<88
