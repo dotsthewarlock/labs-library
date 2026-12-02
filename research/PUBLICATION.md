@@ -1,6 +1,6 @@
 # R1 publication evidence
 
-**ACCEPTED — 2026-12-02.** R1 catalogue v1.0.0 is published and independently verified. This living evidence file is intentionally excluded from the immutable release package. **R2 ACCEPTED — 2026-12-02:** bounded pragmatic engineering review and publication usability correction completed; see R2 acceptance below. R3–R6 not started. R1 evidence and immutable archive remain unchanged.
+**ACCEPTED — 2026-12-02.** R1 catalogue v1.0.0 is published and independently verified. This living evidence file is intentionally excluded from the immutable release package. **R2 ACCEPTED — 2026-12-02:** bounded pragmatic engineering review and publication usability correction completed; see R2 acceptance below. R3 strategy published in the living research structure; R4–R6 not started. R1 evidence and immutable archive remain unchanged.
 
 ## Exact release and evidence
 - Source: `3ba7c9b6ca31ef5522fe02188573aff4bcc1a2da`; validated and promoted release: `b5b17a6c134770f1dde22a114bdcd6cfcd3c60b8`.
@@ -31,3 +31,6 @@ All required R1 collection, integrity, provenance, rights/disposition, offline u
 - Expected-head promotion from `e64d68f4195d3f31165b5cbb88fa4dc3a415bb65`; [Pages deployment 46956640077](https://github.com/dotsthewarlock/labs-library/actions/runs/46956640077) succeeded for exact usability revision. User confirmed live browser checks completed (homepage, research overview, readable R2 review, evidence and coverage). Independent live retrieval was unavailable in the assistant environment; user-reported availability is not an independent served-byte integrity check. Acceptance combines exact deployment, predeployment verification and user confirmation.
 - R2 is a bounded synthesis of attributed research leads and potentially useful practices, not independently verified literature assessment or systematic review. All 88 inherited screening classifications and 95 artifact references retained; 18 findings and 46 citation entries remain provisional with inherited/unconfirmed source verification. No independent study reproduction or ratification; consequential claims require verification at point of use. Canonical research content unchanged by usability correction and closure.
 - R1 immutable package, existing library releases and protected Labs baseline `9e3d1c4a4a78b920d7e7767b8deffc8cf3f80755` preserved. No Decathlon work, library adoption, CI optimization or R3–R6 execution. Archived ROADMAP.md remains the historical snapshot; this living record governs publication status.
+
+## R3 strategy — 2026-12-02
+- [Audit strategy](audits/r3/STRATEGY.md): bounded methodology, metrics, sampling, prioritization and acceptance criteria; no R4 execution. Container adoption deferred; browser security remediation remains separate unresolved maintenance. Historical roadmap and archive remain immutable. Repository publication only; no claim of live deployment or user acceptance.
