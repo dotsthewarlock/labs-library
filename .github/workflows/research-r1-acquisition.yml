@@ -1,8 +1,8 @@
 name: R1 bounded acquisition proof
 on:
   push:
-    branches: [research-r1-acquisition]
-    paths: ['.github/workflows/research-r1-acquisition.yml']
+    branches: ['research-r1-acquisition']
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
