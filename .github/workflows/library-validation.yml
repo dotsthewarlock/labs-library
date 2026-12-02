@@ -23,7 +23,7 @@ jobs:
           test "$(docker image inspect "$image" --format '{{.Architecture}}')" = amd64
           echo "reference=$ref" >> "$GITHUB_OUTPUT"
           echo "Verified official image: $ref"
-  validate:
+  ubuntu:
     needs: image
     runs-on: ubuntu-24.04
     timeout-minutes: 15
@@ -32,8 +32,7 @@ jobs:
       max-parallel: 2
       matrix:
         trial: [1, 2, 3, 4, 5]
-        environment: [ubuntu, container]
-    container: ${{ matrix.environment == 'container' && needs.image.outputs.reference || '' }}
+        environment: [ubuntu]
     defaults:
       run:
         shell: bash
@@ -103,7 +102,6 @@ jobs:
       - name: Validate R1 schema
         run: python -c 'import json,jsonschema; jsonschema.validate(json.load(open("research/CATALOGUE.json")),json.load(open("research/schemas/catalogue.schema.json")))'
       - name: Install Chromium and system dependencies (control only)
-        if: matrix.environment == 'ubuntu'
         run: python -m playwright install --with-deps chromium
       - name: Verify browser version and launch
         run: |
@@ -150,30 +148,7 @@ jobs:
           clean=lambda s: ' '.join(s.split())
           expected=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',r'\1',md)
           expected=re.sub(r'^#{1,2} |^- ', '',expected,flags=re.M)
-          expected=re.sub(r'^\|[-| ]+\|
-        if: success()
-        run: |
-          if ! test -f MANIFEST.json; then
-            python - <<'PY'
-          import base64,pathlib,hashlib
-          r=pathlib.Path("/tmp/library-release")
-          for name,p in [("ZIP",r/"archives/labs-library-v1.0.0.zip"),("MANIFEST",r/"MANIFEST.json")]:
-              b=p.read_bytes()
-              enc=base64.b64encode(b).decode()
-              print("P2_EXPORT_"+name+"_SHA256="+hashlib.sha256(b).hexdigest())
-              for i in range(0,len(enc),1800):
-                  print("P2_EXPORT_"+name+"_"+str(i//1800).zfill(4)+"="+enc[i:i+1800])
-          PY
-          fi
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: pilot-${{ matrix.environment }}-${{ matrix.trial }}
-          path: |
-            /tmp/library-release
-            /tmp/library-smoke
-          if-no-files-found: ignore
-,'',expected,flags=re.M)
+          expected=re.sub(r'^\|[-| ]+\|$','',expected,flags=re.M)
           expected=expected.replace('**','').replace('`','').replace('|',' ')
           assert clean(expected)==clean(''.join(parser.parts)), 'review text mismatch'
           links=re.findall(r'\[[^\]]+\]\(([^)]+)\)',md)
@@ -233,7 +208,197 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: library-release-validation
+          name: pilot-${{ matrix.environment }}-${{ matrix.trial }}
+          path: |
+            /tmp/library-release
+            /tmp/library-smoke
+          if-no-files-found: ignore
+  prebuilt:
+    needs: image
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        trial: [1, 2, 3, 4, 5]
+        environment: [container]
+    container:
+      image: ${{ needs.image.outputs.reference }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: '5fa2f5455e8b60f8ceae6dac1977b758a2b72b22'
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify source and runtime
+        run: |
+          test "$(git rev-parse HEAD)" = '5fa2f5455e8b60f8ceae6dac1977b758a2b72b22'
+          python --version
+          node --version
+          python -c 'import sys; assert sys.version_info[:2]==(3,12)'
+          test "$(node -p 'process.versions.node.split(\".\")[0]')" = 22
+      - name: Build and verify exact release
+        shell: bash
+        run: |
+          set -euo pipefail
+          if test -f MANIFEST.json; then
+            SOURCE=$(python -c 'import json; print(json.load(open("MANIFEST.json"))["package_source_commit"])')
+            python release/package.py verify --source "$SOURCE" --output .
+            python - <<'PY'
+          import json,pathlib,subprocess
+          m=json.load(open("MANIFEST.json"))
+          allowed=set(["ADOPTION.md","AGENTS.md","CHANGELOG.md","PROVENANCE.md","README.md","workflow/GPT-INSTRUCTIONS.md","workflow/LABS-PROFILE.md","workflow/LIBRARY-CHARTER.md","workflow/PROMPTS.md","workflow/README.md","workflow/RELEASE-CHECKLIST.md","workflow/ROADMAP.md","workflow/STANDARD.md"])
+          changed=set()
+          for a in m["files"]:
+              if pathlib.Path(a["path"]).read_bytes()!=subprocess.check_output(["git","show",m["package_source_commit"]+":"+a["path"]]):
+                  changed.add(a["path"])
+          assert changed==allowed,(changed,allowed)
+          print("PASS immutable archive correspondence; living doc delta",len(changed),"protected",len(m["files"])-len(changed))
+          roadmap=pathlib.Path("workflow/ROADMAP.md").read_text()
+          adoption=pathlib.Path("ADOPTION.md").read_text()
+          changelog=pathlib.Path("CHANGELOG.md").read_text()
+          assert roadmap.index("| P4 | Ready;") < roadmap.index("| P3 | Conditional;") < roadmap.index("| P5 | Planned")
+          assert "P3 is not a prerequisite for P5" in roadmap and "### P3 activation criteria" in roadmap
+          assert all(x in adoption for x in ("CATALOGUE.json","actual Chromium","Minimal adoption record","Practical friction record","separate authority"))
+          assert "ADOPTION.md is an additional explicitly approved living-source delta" in changelog
+          print("PASS adoption-first living guidance consistency")
+          PY
+          else
+            SOURCE=$(git rev-parse HEAD)
+          fi
+          echo "PACKAGE_SOURCE=$SOURCE"
+          python release/package.py build --source "$SOURCE" --output /tmp/library-release
+          python release/package.py build --source "$SOURCE" --output /tmp/library-rebuild
+          python release/package.py verify --source "$SOURCE" --output /tmp/library-release
+          diff -r /tmp/library-release /tmp/library-rebuild
+          echo 'PASS independent deterministic rebuild'
+          mkdir -p /tmp/library-adopt /tmp/library-site/labs-library
+          python -m zipfile -e /tmp/library-release/archives/labs-library-v1.0.0.zip /tmp/library-adopt
+          (cd /tmp/library-adopt && sha256sum -c SHA256SUMS)
+          git archive HEAD | tar -x -C /tmp/library-site/labs-library
+          cp -r /tmp/library-release/. /tmp/library-site/labs-library/
+          echo "SOURCE_SHA=$SOURCE" >> "$GITHUB_ENV"
+      - name: Verify R1 immutable research package
+        run: python research/validation/package.py verify
+      - run: python -m pip install -r tools/requirements.txt jsonschema==4.25.1
+      - name: Validate R1 schema
+        run: python -c 'import json,jsonschema; jsonschema.validate(json.load(open("research/CATALOGUE.json")),json.load(open("research/schemas/catalogue.schema.json")))'
+      - name: Verify browser version and launch
+        run: |
+          python -m pip check
+          python -c 'import importlib.metadata as m; assert m.version("playwright")=="1.57.0"; from playwright.sync_api import sync_playwright; p=sync_playwright().start(); b=p.chromium.launch(); print(b.version); b.close(); p.stop()'
+      - name: R1 offline browser regression
+        run: python research/validation/browser.py
+      - name: Validate extracted unified library toolkit
+        run: |
+          cd /tmp/library-adopt
+          python tools/toolkit.py validate example --root tools --screenshots /tmp/library-smoke
+      - name: Resource page browser navigation and download
+        run: python release/check_site.py /tmp/library-site
+      - uses: actions/checkout@v4
+        with:
+          repository: dotsthewarlock/labs
+          ref: '9e3d1c4a4a78b920d7e7767b8deffc8cf3f80755'
+          path: compat-checkout
+          persist-credentials: false
+      - name: Assert compatibility revision
+        run: test "$(git -C compat-checkout rev-parse HEAD)" = '9e3d1c4a4a78b920d7e7767b8deffc8cf3f80755'
+      - name: Validate compatibility resource navigation
+        run: |
+          mkdir -p /tmp/library-site/labs
+          cp -r compat-checkout/workflow compat-checkout/shared /tmp/library-site/labs/
+          cp compat-checkout/index.html /tmp/library-site/labs/
+          python release/check_compat.py /tmp/library-site
+      - name: Verify exact review and navigation
+        run: |
+          python - <<'PY'
+          import pathlib,re,html,hashlib
+          from html.parser import HTMLParser
+          from playwright.sync_api import sync_playwright, expect
+          import http.server,threading
+          root=pathlib.Path.cwd()
+          md=(root/'research/reviews/r2/REVIEW.md').read_text()
+          h=(root/'research/reviews/r2/REVIEW.html').read_text()
+          class Text(HTMLParser):
+              def __init__(self): super().__init__(); self.parts=[]
+              def handle_data(self,s): self.parts.append(s)
+              def handle_endtag(self,tag):
+                  if tag in ('p','h1','h2','li','th','td','tr'): self.parts.append(' ')
+          parser=Text(); parser.feed(h.split('<article class="card">',1)[1].split('</article>',1)[0])
+          clean=lambda s: ' '.join(s.split())
+          expected=re.sub(r'\[([^\]]+)\]\(([^)]+)\)',r'\1',md)
+          expected=re.sub(r'^#{1,2} |^- ', '',expected,flags=re.M)
+          expected=re.sub(r'^\|[-| ]+\|$','',expected,flags=re.M)
+          expected=expected.replace('**','').replace('`','').replace('|',' ')
+          assert clean(expected)==clean(''.join(parser.parts)), 'review text mismatch'
+          links=re.findall(r'\[[^\]]+\]\(([^)]+)\)',md)
+          assert all('href="'+html.escape(x,quote=True)+'"' in h for x in links)
+          print('PASS complete text correspondence and source links')
+          server=http.server.ThreadingHTTPServer(('127.0.0.1',0),http.server.SimpleHTTPRequestHandler)
+          threading.Thread(target=server.serve_forever,daemon=True).start()
+          url=f'http://127.0.0.1:{server.server_port}/'
+          with sync_playwright() as p:
+              b=p.chromium.launch()
+              for w,ht,theme in [(320,740,'dark'),(390,844,'light'),(1280,900,'light')]:
+                  ctx=b.new_context(viewport={'width':w,'height':ht},color_scheme=theme)
+                  ctx.route('**/*',lambda r:r.continue_() if r.request.url.startswith(url) else r.abort())
+                  page=ctx.new_page(); errors=[]
+                  page.on('pageerror',lambda e:errors.append(str(e)))
+                  assert page.goto(url).ok
+                  page.get_by_role('link',name='Browse engineering research').focus()
+                  page.keyboard.press('Enter')
+                  expect(page.get_by_role('heading',name='Labs Engineering Research',exact=True)).to_be_visible()
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+                  page.get_by_role('link',name='Read research review').click()
+                  expect(page.get_by_role('heading',level=1)).to_have_count(1)
+                  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
+                  assert page.locator('html').get_attribute('lang')=='en'
+                  assert page.locator('table th[scope=col]').count()>0
+                  for name in ['Evidence register','Coverage register']:
+                      link=page.get_by_role('link',name=name,exact=True).first
+                      assert link.is_visible()
+                      link.focus()
+                      assert link.evaluate('(e)=>document.activeElement===e')
+                      assert ctx.request.get(url+'research/reviews/r2/'+link.get_attribute('href')).ok
+                  page.get_by_role('link',name='R1 catalogue').click()
+                  expect(page.locator('article')).to_have_count(88)
+                  page.locator('#q').fill('CT-02');expect(page.locator('article')).to_have_count(1)
+                  page.locator('#reset').click();assert page.locator('article').count()==88
+                  assert not errors,errors
+                  print('PASS navigation, keyboard, semantic structure, responsive layout, R1 regression',w,ht,theme)
+                  ctx.close()
+              b.close()
+          server.shutdown()
+          PY
+      - name: Export verified public source-stage package
+        if: success()
+        run: |
+          if ! test -f MANIFEST.json; then
+            python - <<'PY'
+          import base64,pathlib,hashlib
+          r=pathlib.Path("/tmp/library-release")
+          for name,p in [("ZIP",r/"archives/labs-library-v1.0.0.zip"),("MANIFEST",r/"MANIFEST.json")]:
+              b=p.read_bytes()
+              enc=base64.b64encode(b).decode()
+              print("P2_EXPORT_"+name+"_SHA256="+hashlib.sha256(b).hexdigest())
+              for i in range(0,len(enc),1800):
+                  print("P2_EXPORT_"+name+"_"+str(i//1800).zfill(4)+"="+enc[i:i+1800])
+          PY
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pilot-${{ matrix.environment }}-${{ matrix.trial }}
           path: |
             /tmp/library-release
             /tmp/library-smoke
