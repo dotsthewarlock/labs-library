@@ -1,0 +1,4523 @@
+{
+  "source": "5fa2f5455e8b60f8ceae6dac1977b758a2b72b22",
+  "compatibility": "9e3d1c4a4a78b920d7e7767b8deffc8cf3f80755",
+  "workflow": "47215d3ccf74966ed886a925184f29e1e35366bc",
+  "image": "mcr.microsoft.com/playwright/python@sha256:3de745b23fc4b33fccbcb3f592ee52dd5c80ce79f19f839c825ce23364e403c1",
+  "run": 46960265205,
+  "run_status": "completed",
+  "run_conclusion": "success",
+  "original_jobs": [
+    {
+      "id": 143745978938,
+      "name": "image",
+      "attempt": 1,
+      "conclusion": "success",
+      "created_at": "2026-12-02T20:10:09Z",
+      "started_at": "2026-12-02T20:10:14Z",
+      "completed_at": "2026-12-02T20:10:54Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:10:14Z",
+          "completed_at": "2026-12-02T20:10:14Z"
+        },
+        {
+          "name": "Resolve official image digest",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:10:14Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        }
+      ]
+    },
+    {
+      "id": 143746497910,
+      "name": "ubuntu (3, ubuntu)",
+      "attempt": 1,
+      "conclusion": "success",
+      "created_at": "2026-12-02T20:10:54Z",
+      "started_at": "2026-12-02T20:12:18Z",
+      "completed_at": "2026-12-02T20:18:24Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:12:18Z",
+          "completed_at": "2026-12-02T20:12:19Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:12:19Z",
+          "completed_at": "2026-12-02T20:12:22Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:12:22Z",
+          "completed_at": "2026-12-02T20:12:22Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:12:22Z",
+          "completed_at": "2026-12-02T20:12:23Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-02T20:12:23Z",
+          "completed_at": "2026-12-02T20:12:23Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-02T20:12:23Z",
+          "completed_at": "2026-12-02T20:12:24Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-02T20:12:24Z",
+          "completed_at": "2026-12-02T20:12:24Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-02T20:12:24Z",
+          "completed_at": "2026-12-02T20:12:28Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-02T20:12:28Z",
+          "completed_at": "2026-12-02T20:12:28Z"
+        },
+        {
+          "name": "Install Chromium and system dependencies (control only)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-02T20:12:28Z",
+          "completed_at": "2026-12-02T20:18:09Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-02T20:18:09Z",
+          "completed_at": "2026-12-02T20:18:09Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-02T20:18:09Z",
+          "completed_at": "2026-12-02T20:18:11Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-02T20:18:11Z",
+          "completed_at": "2026-12-02T20:18:12Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-02T20:18:12Z",
+          "completed_at": "2026-12-02T20:18:13Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-02T20:18:13Z",
+          "completed_at": "2026-12-02T20:18:15Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-02T20:18:15Z",
+          "completed_at": "2026-12-02T20:18:15Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-02T20:18:15Z",
+          "completed_at": "2026-12-02T20:18:16Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-02T20:18:16Z",
+          "completed_at": "2026-12-02T20:18:17Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-02T20:18:17Z",
+          "completed_at": "2026-12-02T20:18:17Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:18:17Z",
+          "completed_at": "2026-12-02T20:18:19Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-12-02T20:18:19Z",
+          "completed_at": "2026-12-02T20:18:19Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 38,
+          "started_at": "2026-12-02T20:18:19Z",
+          "completed_at": "2026-12-02T20:18:19Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-12-02T20:18:19Z",
+          "completed_at": "2026-12-02T20:18:19Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:18:19Z",
+          "completed_at": "2026-12-02T20:18:19Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:18:19Z",
+          "completed_at": "2026-12-02T20:18:19Z"
+        }
+      ]
+    },
+    {
+      "id": 143746498046,
+      "name": "prebuilt (4, container)",
+      "attempt": 1,
+      "conclusion": "success",
+      "created_at": "2026-12-02T20:10:54Z",
+      "started_at": "2026-12-02T20:12:07Z",
+      "completed_at": "2026-12-02T20:13:01Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:12:08Z",
+          "completed_at": "2026-12-02T20:12:10Z"
+        },
+        {
+          "name": "Initialize containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:12:10Z",
+          "completed_at": "2026-12-02T20:12:28Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:12:28Z",
+          "completed_at": "2026-12-02T20:12:33Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:12:33Z",
+          "completed_at": "2026-12-02T20:12:33Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-02T20:12:33Z",
+          "completed_at": "2026-12-02T20:12:37Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-02T20:12:37Z",
+          "completed_at": "2026-12-02T20:12:37Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-02T20:12:37Z",
+          "completed_at": "2026-12-02T20:12:39Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-02T20:12:39Z",
+          "completed_at": "2026-12-02T20:12:39Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-02T20:12:39Z",
+          "completed_at": "2026-12-02T20:12:45Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-02T20:12:45Z",
+          "completed_at": "2026-12-02T20:12:45Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-02T20:12:45Z",
+          "completed_at": "2026-12-02T20:12:45Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-02T20:12:45Z",
+          "completed_at": "2026-12-02T20:12:47Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-02T20:12:47Z",
+          "completed_at": "2026-12-02T20:12:48Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-02T20:12:48Z",
+          "completed_at": "2026-12-02T20:12:50Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-02T20:12:50Z",
+          "completed_at": "2026-12-02T20:12:50Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-02T20:12:50Z",
+          "completed_at": "2026-12-02T20:12:50Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-02T20:12:50Z",
+          "completed_at": "2026-12-02T20:12:52Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-02T20:12:52Z",
+          "completed_at": "2026-12-02T20:12:53Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-02T20:12:53Z",
+          "completed_at": "2026-12-02T20:12:53Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:12:53Z",
+          "completed_at": "2026-12-02T20:12:55Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-12-02T20:12:55Z",
+          "completed_at": "2026-12-02T20:12:55Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-12-02T20:12:55Z",
+          "completed_at": "2026-12-02T20:12:56Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 38,
+          "started_at": "2026-12-02T20:12:56Z",
+          "completed_at": "2026-12-02T20:12:56Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-12-02T20:12:56Z",
+          "completed_at": "2026-12-02T20:12:56Z"
+        },
+        {
+          "name": "Stop containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:12:56Z",
+          "completed_at": "2026-12-02T20:12:56Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:12:56Z",
+          "completed_at": "2026-12-02T20:12:56Z"
+        }
+      ]
+    },
+    {
+      "id": 143746498063,
+      "name": "ubuntu (4, ubuntu)",
+      "attempt": 1,
+      "conclusion": "success",
+      "created_at": "2026-12-02T20:10:54Z",
+      "started_at": "2026-12-02T20:12:20Z",
+      "completed_at": "2026-12-02T20:13:50Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:12:21Z",
+          "completed_at": "2026-12-02T20:12:25Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:12:25Z",
+          "completed_at": "2026-12-02T20:12:31Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:12:31Z",
+          "completed_at": "2026-12-02T20:12:31Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:12:31Z",
+          "completed_at": "2026-12-02T20:12:38Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-02T20:12:38Z",
+          "completed_at": "2026-12-02T20:12:39Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-02T20:12:39Z",
+          "completed_at": "2026-12-02T20:12:41Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-02T20:12:41Z",
+          "completed_at": "2026-12-02T20:12:42Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-02T20:12:42Z",
+          "completed_at": "2026-12-02T20:12:48Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-02T20:12:48Z",
+          "completed_at": "2026-12-02T20:12:48Z"
+        },
+        {
+          "name": "Install Chromium and system dependencies (control only)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-02T20:12:48Z",
+          "completed_at": "2026-12-02T20:13:31Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-02T20:13:31Z",
+          "completed_at": "2026-12-02T20:13:35Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-02T20:13:35Z",
+          "completed_at": "2026-12-02T20:13:37Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-02T20:13:37Z",
+          "completed_at": "2026-12-02T20:13:38Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-02T20:13:38Z",
+          "completed_at": "2026-12-02T20:13:39Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-02T20:13:39Z",
+          "completed_at": "2026-12-02T20:13:40Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-02T20:13:40Z",
+          "completed_at": "2026-12-02T20:13:40Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-02T20:13:40Z",
+          "completed_at": "2026-12-02T20:13:41Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-02T20:13:41Z",
+          "completed_at": "2026-12-02T20:13:43Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-02T20:13:43Z",
+          "completed_at": "2026-12-02T20:13:43Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:13:43Z",
+          "completed_at": "2026-12-02T20:13:45Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-12-02T20:13:45Z",
+          "completed_at": "2026-12-02T20:13:45Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 38,
+          "started_at": "2026-12-02T20:13:45Z",
+          "completed_at": "2026-12-02T20:13:45Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-12-02T20:13:45Z",
+          "completed_at": "2026-12-02T20:13:45Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:13:45Z",
+          "completed_at": "2026-12-02T20:13:45Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:13:45Z",
+          "completed_at": "2026-12-02T20:13:45Z"
+        }
+      ]
+    },
+    {
+      "id": 143746498066,
+      "name": "ubuntu (2, ubuntu)",
+      "attempt": 1,
+      "conclusion": "success",
+      "created_at": "2026-12-02T20:10:54Z",
+      "started_at": "2026-12-02T20:10:57Z",
+      "completed_at": "2026-12-02T20:12:18Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:10:58Z",
+          "completed_at": "2026-12-02T20:10:59Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:10:59Z",
+          "completed_at": "2026-12-02T20:11:01Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:11:01Z",
+          "completed_at": "2026-12-02T20:11:01Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:11:01Z",
+          "completed_at": "2026-12-02T20:11:02Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-02T20:11:02Z",
+          "completed_at": "2026-12-02T20:11:02Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-02T20:11:02Z",
+          "completed_at": "2026-12-02T20:11:03Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-02T20:11:03Z",
+          "completed_at": "2026-12-02T20:11:04Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-02T20:11:04Z",
+          "completed_at": "2026-12-02T20:11:08Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-02T20:11:08Z",
+          "completed_at": "2026-12-02T20:11:08Z"
+        },
+        {
+          "name": "Install Chromium and system dependencies (control only)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-02T20:11:08Z",
+          "completed_at": "2026-12-02T20:12:01Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-02T20:12:01Z",
+          "completed_at": "2026-12-02T20:12:02Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-02T20:12:02Z",
+          "completed_at": "2026-12-02T20:12:04Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-02T20:12:04Z",
+          "completed_at": "2026-12-02T20:12:05Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-02T20:12:05Z",
+          "completed_at": "2026-12-02T20:12:07Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-02T20:12:07Z",
+          "completed_at": "2026-12-02T20:12:07Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-02T20:12:07Z",
+          "completed_at": "2026-12-02T20:12:07Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-02T20:12:07Z",
+          "completed_at": "2026-12-02T20:12:08Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-02T20:12:08Z",
+          "completed_at": "2026-12-02T20:12:10Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-02T20:12:10Z",
+          "completed_at": "2026-12-02T20:12:10Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:12:10Z",
+          "completed_at": "2026-12-02T20:12:12Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-12-02T20:12:12Z",
+          "completed_at": "2026-12-02T20:12:12Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 38,
+          "started_at": "2026-12-02T20:12:12Z",
+          "completed_at": "2026-12-02T20:12:12Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-12-02T20:12:12Z",
+          "completed_at": "2026-12-02T20:12:13Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:12:13Z",
+          "completed_at": "2026-12-02T20:12:13Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:12:13Z",
+          "completed_at": "2026-12-02T20:12:13Z"
+        }
+      ]
+    },
+    {
+      "id": 143746498113,
+      "name": "prebuilt (2, container)",
+      "attempt": 1,
+      "conclusion": "success",
+      "created_at": "2026-12-02T20:10:54Z",
+      "started_at": "2026-12-02T20:10:57Z",
+      "completed_at": "2026-12-02T20:12:04Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:10:58Z",
+          "completed_at": "2026-12-02T20:11:02Z"
+        },
+        {
+          "name": "Initialize containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:11:02Z",
+          "completed_at": "2026-12-02T20:11:29Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:11:29Z",
+          "completed_at": "2026-12-02T20:11:34Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:11:34Z",
+          "completed_at": "2026-12-02T20:11:34Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-02T20:11:34Z",
+          "completed_at": "2026-12-02T20:11:40Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-02T20:11:40Z",
+          "completed_at": "2026-12-02T20:11:41Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-02T20:11:41Z",
+          "completed_at": "2026-12-02T20:11:43Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-02T20:11:43Z",
+          "completed_at": "2026-12-02T20:11:44Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-02T20:11:44Z",
+          "completed_at": "2026-12-02T20:11:49Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-02T20:11:49Z",
+          "completed_at": "2026-12-02T20:11:49Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-02T20:11:49Z",
+          "completed_at": "2026-12-02T20:11:50Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-02T20:11:50Z",
+          "completed_at": "2026-12-02T20:11:52Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-02T20:11:52Z",
+          "completed_at": "2026-12-02T20:11:53Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-02T20:11:53Z",
+          "completed_at": "2026-12-02T20:11:54Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-02T20:11:54Z",
+          "completed_at": "2026-12-02T20:11:55Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-02T20:11:55Z",
+          "completed_at": "2026-12-02T20:11:55Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-02T20:11:55Z",
+          "completed_at": "2026-12-02T20:11:56Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-02T20:11:56Z",
+          "completed_at": "2026-12-02T20:11:58Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-02T20:11:58Z",
+          "completed_at": "2026-12-02T20:11:58Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:11:58Z",
+          "completed_at": "2026-12-02T20:12:00Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-12-02T20:12:00Z",
+          "completed_at": "2026-12-02T20:12:00Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-12-02T20:12:00Z",
+          "completed_at": "2026-12-02T20:12:00Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 38,
+          "started_at": "2026-12-02T20:12:00Z",
+          "completed_at": "2026-12-02T20:12:00Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-12-02T20:12:00Z",
+          "completed_at": "2026-12-02T20:12:01Z"
+        },
+        {
+          "name": "Stop containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:12:01Z",
+          "completed_at": "2026-12-02T20:12:01Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:12:01Z",
+          "completed_at": "2026-12-02T20:12:01Z"
+        }
+      ]
+    },
+    {
+      "id": 143746498117,
+      "name": "ubuntu (5, ubuntu)",
+      "attempt": 1,
+      "conclusion": "success",
+      "created_at": "2026-12-02T20:10:54Z",
+      "started_at": "2026-12-02T20:13:52Z",
+      "completed_at": "2026-12-02T20:14:50Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:13:53Z",
+          "completed_at": "2026-12-02T20:13:55Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:13:55Z",
+          "completed_at": "2026-12-02T20:13:56Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:13:56Z",
+          "completed_at": "2026-12-02T20:13:57Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:13:57Z",
+          "completed_at": "2026-12-02T20:13:58Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-02T20:13:58Z",
+          "completed_at": "2026-12-02T20:13:58Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-02T20:13:58Z",
+          "completed_at": "2026-12-02T20:14:00Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-02T20:14:00Z",
+          "completed_at": "2026-12-02T20:14:00Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-02T20:14:00Z",
+          "completed_at": "2026-12-02T20:14:08Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-02T20:14:08Z",
+          "completed_at": "2026-12-02T20:14:08Z"
+        },
+        {
+          "name": "Install Chromium and system dependencies (control only)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-02T20:14:08Z",
+          "completed_at": "2026-12-02T20:14:35Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-02T20:14:35Z",
+          "completed_at": "2026-12-02T20:14:37Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-02T20:14:37Z",
+          "completed_at": "2026-12-02T20:14:40Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-02T20:14:40Z",
+          "completed_at": "2026-12-02T20:14:41Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-02T20:14:41Z",
+          "completed_at": "2026-12-02T20:14:42Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-02T20:14:42Z",
+          "completed_at": "2026-12-02T20:14:43Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-02T20:14:43Z",
+          "completed_at": "2026-12-02T20:14:43Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-02T20:14:43Z",
+          "completed_at": "2026-12-02T20:14:45Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-02T20:14:45Z",
+          "completed_at": "2026-12-02T20:14:47Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-02T20:14:47Z",
+          "completed_at": "2026-12-02T20:14:47Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:14:47Z",
+          "completed_at": "2026-12-02T20:14:48Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-12-02T20:14:48Z",
+          "completed_at": "2026-12-02T20:14:48Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 38,
+          "started_at": "2026-12-02T20:14:48Z",
+          "completed_at": "2026-12-02T20:14:48Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-12-02T20:14:48Z",
+          "completed_at": "2026-12-02T20:14:48Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:14:48Z",
+          "completed_at": "2026-12-02T20:14:49Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:14:49Z",
+          "completed_at": "2026-12-02T20:14:49Z"
+        }
+      ]
+    },
+    {
+      "id": 143746498157,
+      "name": "prebuilt (3, container)",
+      "attempt": 1,
+      "conclusion": "success",
+      "created_at": "2026-12-02T20:10:54Z",
+      "started_at": "2026-12-02T20:12:00Z",
+      "completed_at": "2026-12-02T20:12:54Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:12:00Z",
+          "completed_at": "2026-12-02T20:12:02Z"
+        },
+        {
+          "name": "Initialize containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:12:02Z",
+          "completed_at": "2026-12-02T20:12:30Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:12:30Z",
+          "completed_at": "2026-12-02T20:12:32Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:12:32Z",
+          "completed_at": "2026-12-02T20:12:32Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-02T20:12:32Z",
+          "completed_at": "2026-12-02T20:12:33Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-02T20:12:33Z",
+          "completed_at": "2026-12-02T20:12:33Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-02T20:12:33Z",
+          "completed_at": "2026-12-02T20:12:34Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-02T20:12:34Z",
+          "completed_at": "2026-12-02T20:12:34Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-02T20:12:34Z",
+          "completed_at": "2026-12-02T20:12:37Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-02T20:12:37Z",
+          "completed_at": "2026-12-02T20:12:37Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-02T20:12:37Z",
+          "completed_at": "2026-12-02T20:12:38Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-02T20:12:38Z",
+          "completed_at": "2026-12-02T20:12:40Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-02T20:12:40Z",
+          "completed_at": "2026-12-02T20:12:41Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-02T20:12:41Z",
+          "completed_at": "2026-12-02T20:12:42Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-02T20:12:42Z",
+          "completed_at": "2026-12-02T20:12:44Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-02T20:12:44Z",
+          "completed_at": "2026-12-02T20:12:44Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-02T20:12:44Z",
+          "completed_at": "2026-12-02T20:12:45Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-02T20:12:45Z",
+          "completed_at": "2026-12-02T20:12:47Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-02T20:12:47Z",
+          "completed_at": "2026-12-02T20:12:47Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:12:47Z",
+          "completed_at": "2026-12-02T20:12:49Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-12-02T20:12:49Z",
+          "completed_at": "2026-12-02T20:12:49Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-12-02T20:12:49Z",
+          "completed_at": "2026-12-02T20:12:49Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 38,
+          "started_at": "2026-12-02T20:12:49Z",
+          "completed_at": "2026-12-02T20:12:50Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-12-02T20:12:50Z",
+          "completed_at": "2026-12-02T20:12:50Z"
+        },
+        {
+          "name": "Stop containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:12:50Z",
+          "completed_at": "2026-12-02T20:12:51Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:12:51Z",
+          "completed_at": "2026-12-02T20:12:51Z"
+        }
+      ]
+    },
+    {
+      "id": 143746498172,
+      "name": "prebuilt (1, container)",
+      "attempt": 1,
+      "conclusion": "success",
+      "created_at": "2026-12-02T20:10:54Z",
+      "started_at": "2026-12-02T20:10:57Z",
+      "completed_at": "2026-12-02T20:11:58Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:10:58Z",
+          "completed_at": "2026-12-02T20:11:00Z"
+        },
+        {
+          "name": "Initialize containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:11:00Z",
+          "completed_at": "2026-12-02T20:11:31Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:11:31Z",
+          "completed_at": "2026-12-02T20:11:34Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:11:34Z",
+          "completed_at": "2026-12-02T20:11:35Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-02T20:11:35Z",
+          "completed_at": "2026-12-02T20:11:35Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-02T20:11:35Z",
+          "completed_at": "2026-12-02T20:11:35Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-02T20:11:35Z",
+          "completed_at": "2026-12-02T20:11:37Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-02T20:11:37Z",
+          "completed_at": "2026-12-02T20:11:37Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-02T20:11:37Z",
+          "completed_at": "2026-12-02T20:11:39Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-02T20:11:39Z",
+          "completed_at": "2026-12-02T20:11:40Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-02T20:11:40Z",
+          "completed_at": "2026-12-02T20:11:40Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-02T20:11:40Z",
+          "completed_at": "2026-12-02T20:11:42Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-02T20:11:42Z",
+          "completed_at": "2026-12-02T20:11:43Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-02T20:11:43Z",
+          "completed_at": "2026-12-02T20:11:45Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-02T20:11:45Z",
+          "completed_at": "2026-12-02T20:11:47Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-02T20:11:47Z",
+          "completed_at": "2026-12-02T20:11:47Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-02T20:11:47Z",
+          "completed_at": "2026-12-02T20:11:48Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-02T20:11:48Z",
+          "completed_at": "2026-12-02T20:11:50Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-02T20:11:50Z",
+          "completed_at": "2026-12-02T20:11:50Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:11:50Z",
+          "completed_at": "2026-12-02T20:11:51Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-12-02T20:11:51Z",
+          "completed_at": "2026-12-02T20:11:52Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-12-02T20:11:52Z",
+          "completed_at": "2026-12-02T20:11:52Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 38,
+          "started_at": "2026-12-02T20:11:52Z",
+          "completed_at": "2026-12-02T20:11:52Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-12-02T20:11:52Z",
+          "completed_at": "2026-12-02T20:11:52Z"
+        },
+        {
+          "name": "Stop containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:11:52Z",
+          "completed_at": "2026-12-02T20:11:53Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:11:53Z",
+          "completed_at": "2026-12-02T20:11:53Z"
+        }
+      ]
+    },
+    {
+      "id": 143746498174,
+      "name": "prebuilt (5, container)",
+      "attempt": 1,
+      "conclusion": "success",
+      "created_at": "2026-12-02T20:10:54Z",
+      "started_at": "2026-12-02T20:12:56Z",
+      "completed_at": "2026-12-02T20:13:55Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:12:57Z",
+          "completed_at": "2026-12-02T20:12:59Z"
+        },
+        {
+          "name": "Initialize containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:12:59Z",
+          "completed_at": "2026-12-02T20:13:30Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:13:30Z",
+          "completed_at": "2026-12-02T20:13:32Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:13:32Z",
+          "completed_at": "2026-12-02T20:13:32Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-02T20:13:32Z",
+          "completed_at": "2026-12-02T20:13:33Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-02T20:13:33Z",
+          "completed_at": "2026-12-02T20:13:33Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-02T20:13:33Z",
+          "completed_at": "2026-12-02T20:13:34Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-02T20:13:34Z",
+          "completed_at": "2026-12-02T20:13:35Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-02T20:13:35Z",
+          "completed_at": "2026-12-02T20:13:37Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-02T20:13:37Z",
+          "completed_at": "2026-12-02T20:13:37Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-02T20:13:37Z",
+          "completed_at": "2026-12-02T20:13:38Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-02T20:13:38Z",
+          "completed_at": "2026-12-02T20:13:40Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-02T20:13:40Z",
+          "completed_at": "2026-12-02T20:13:42Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-02T20:13:42Z",
+          "completed_at": "2026-12-02T20:13:43Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-02T20:13:43Z",
+          "completed_at": "2026-12-02T20:13:44Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-02T20:13:44Z",
+          "completed_at": "2026-12-02T20:13:44Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 17,
+          "started_at": "2026-12-02T20:13:44Z",
+          "completed_at": "2026-12-02T20:13:45Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 18,
+          "started_at": "2026-12-02T20:13:45Z",
+          "completed_at": "2026-12-02T20:13:47Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 19,
+          "started_at": "2026-12-02T20:13:47Z",
+          "completed_at": "2026-12-02T20:13:47Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:13:47Z",
+          "completed_at": "2026-12-02T20:13:49Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 36,
+          "started_at": "2026-12-02T20:13:49Z",
+          "completed_at": "2026-12-02T20:13:49Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-12-02T20:13:49Z",
+          "completed_at": "2026-12-02T20:13:50Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 38,
+          "started_at": "2026-12-02T20:13:50Z",
+          "completed_at": "2026-12-02T20:13:50Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-12-02T20:13:50Z",
+          "completed_at": "2026-12-02T20:13:50Z"
+        },
+        {
+          "name": "Stop containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:13:50Z",
+          "completed_at": "2026-12-02T20:13:53Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:13:53Z",
+          "completed_at": "2026-12-02T20:13:53Z"
+        }
+      ]
+    },
+    {
+      "id": 143746498214,
+      "name": "ubuntu (1, ubuntu)",
+      "attempt": 1,
+      "conclusion": "failure",
+      "created_at": "2026-12-02T20:10:54Z",
+      "started_at": "2026-12-02T20:10:57Z",
+      "completed_at": "2026-12-02T20:12:16Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:10:58Z",
+          "completed_at": "2026-12-02T20:11:01Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:11:01Z",
+          "completed_at": "2026-12-02T20:11:06Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:11:06Z",
+          "completed_at": "2026-12-02T20:11:06Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:11:06Z",
+          "completed_at": "2026-12-02T20:11:09Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-02T20:11:09Z",
+          "completed_at": "2026-12-02T20:11:10Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 6,
+          "started_at": "2026-12-02T20:11:10Z",
+          "completed_at": "2026-12-02T20:11:12Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 7,
+          "started_at": "2026-12-02T20:11:12Z",
+          "completed_at": "2026-12-02T20:11:12Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 8,
+          "started_at": "2026-12-02T20:11:12Z",
+          "completed_at": "2026-12-02T20:11:17Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 9,
+          "started_at": "2026-12-02T20:11:17Z",
+          "completed_at": "2026-12-02T20:11:18Z"
+        },
+        {
+          "name": "Install Chromium and system dependencies (control only)",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 10,
+          "started_at": "2026-12-02T20:11:18Z",
+          "completed_at": "2026-12-02T20:12:00Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 11,
+          "started_at": "2026-12-02T20:12:00Z",
+          "completed_at": "2026-12-02T20:12:03Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 12,
+          "started_at": "2026-12-02T20:12:03Z",
+          "completed_at": "2026-12-02T20:12:05Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 13,
+          "started_at": "2026-12-02T20:12:05Z",
+          "completed_at": "2026-12-02T20:12:06Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 14,
+          "started_at": "2026-12-02T20:12:06Z",
+          "completed_at": "2026-12-02T20:12:07Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 15,
+          "started_at": "2026-12-02T20:12:07Z",
+          "completed_at": "2026-12-02T20:12:08Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 16,
+          "started_at": "2026-12-02T20:12:08Z",
+          "completed_at": "2026-12-02T20:12:08Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 17,
+          "started_at": "2026-12-02T20:12:08Z",
+          "completed_at": "2026-12-02T20:12:09Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-12-02T20:12:09Z",
+          "completed_at": "2026-12-02T20:12:09Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 19,
+          "started_at": "2026-12-02T20:12:09Z",
+          "completed_at": "2026-12-02T20:12:09Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:12:09Z",
+          "completed_at": "2026-12-02T20:12:11Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 37,
+          "started_at": "2026-12-02T20:12:11Z",
+          "completed_at": "2026-12-02T20:12:11Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 38,
+          "started_at": "2026-12-02T20:12:11Z",
+          "completed_at": "2026-12-02T20:12:11Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 39,
+          "started_at": "2026-12-02T20:12:11Z",
+          "completed_at": "2026-12-02T20:12:11Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:12:11Z",
+          "completed_at": "2026-12-02T20:12:11Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:12:11Z",
+          "completed_at": "2026-12-02T20:12:11Z"
+        }
+      ]
+    }
+  ],
+  "replacement": {
+    "id": 143755078478,
+    "name": "ubuntu (1, ubuntu)",
+    "attempt": 2,
+    "conclusion": "success",
+    "created_at": "2026-12-02T20:23:21Z",
+    "started_at": "2026-12-02T20:23:23Z",
+    "completed_at": "2026-12-02T20:24:03Z",
+    "steps": [
+      {
+        "name": "Set up job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 1,
+        "started_at": "2026-12-02T20:23:24Z",
+        "completed_at": "2026-12-02T20:23:25Z"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 2,
+        "started_at": "2026-12-02T20:23:25Z",
+        "completed_at": "2026-12-02T20:23:26Z"
+      },
+      {
+        "name": "Run actions/setup-python@v5",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 3,
+        "started_at": "2026-12-02T20:23:26Z",
+        "completed_at": "2026-12-02T20:23:26Z"
+      },
+      {
+        "name": "Run actions/setup-node@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 4,
+        "started_at": "2026-12-02T20:23:26Z",
+        "completed_at": "2026-12-02T20:23:27Z"
+      },
+      {
+        "name": "Verify source and runtime",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 5,
+        "started_at": "2026-12-02T20:23:27Z",
+        "completed_at": "2026-12-02T20:23:27Z"
+      },
+      {
+        "name": "Build and verify exact release",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 6,
+        "started_at": "2026-12-02T20:23:27Z",
+        "completed_at": "2026-12-02T20:23:28Z"
+      },
+      {
+        "name": "Verify R1 immutable research package",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 7,
+        "started_at": "2026-12-02T20:23:28Z",
+        "completed_at": "2026-12-02T20:23:28Z"
+      },
+      {
+        "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 8,
+        "started_at": "2026-12-02T20:23:28Z",
+        "completed_at": "2026-12-02T20:23:31Z"
+      },
+      {
+        "name": "Validate R1 schema",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 9,
+        "started_at": "2026-12-02T20:23:31Z",
+        "completed_at": "2026-12-02T20:23:32Z"
+      },
+      {
+        "name": "Install Chromium and system dependencies (control only)",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 10,
+        "started_at": "2026-12-02T20:23:32Z",
+        "completed_at": "2026-12-02T20:23:50Z"
+      },
+      {
+        "name": "Verify browser version and launch",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 11,
+        "started_at": "2026-12-02T20:23:50Z",
+        "completed_at": "2026-12-02T20:23:51Z"
+      },
+      {
+        "name": "R1 offline browser regression",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 12,
+        "started_at": "2026-12-02T20:23:51Z",
+        "completed_at": "2026-12-02T20:23:53Z"
+      },
+      {
+        "name": "Validate extracted unified library toolkit",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 13,
+        "started_at": "2026-12-02T20:23:53Z",
+        "completed_at": "2026-12-02T20:23:54Z"
+      },
+      {
+        "name": "Resource page browser navigation and download",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 14,
+        "started_at": "2026-12-02T20:23:54Z",
+        "completed_at": "2026-12-02T20:23:55Z"
+      },
+      {
+        "name": "Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 15,
+        "started_at": "2026-12-02T20:23:55Z",
+        "completed_at": "2026-12-02T20:23:56Z"
+      },
+      {
+        "name": "Assert compatibility revision",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 16,
+        "started_at": "2026-12-02T20:23:56Z",
+        "completed_at": "2026-12-02T20:23:56Z"
+      },
+      {
+        "name": "Validate compatibility resource navigation",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 17,
+        "started_at": "2026-12-02T20:23:56Z",
+        "completed_at": "2026-12-02T20:23:57Z"
+      },
+      {
+        "name": "Verify exact review and navigation",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 18,
+        "started_at": "2026-12-02T20:23:57Z",
+        "completed_at": "2026-12-02T20:23:59Z"
+      },
+      {
+        "name": "Export verified public source-stage package",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 19,
+        "started_at": "2026-12-02T20:23:59Z",
+        "completed_at": "2026-12-02T20:23:59Z"
+      },
+      {
+        "name": "Run actions/upload-artifact@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 20,
+        "started_at": "2026-12-02T20:23:59Z",
+        "completed_at": "2026-12-02T20:24:00Z"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 37,
+        "started_at": "2026-12-02T20:24:00Z",
+        "completed_at": "2026-12-02T20:24:00Z"
+      },
+      {
+        "name": "Post Run actions/setup-node@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 38,
+        "started_at": "2026-12-02T20:24:00Z",
+        "completed_at": "2026-12-02T20:24:00Z"
+      },
+      {
+        "name": "Post Run actions/setup-python@v5",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 39,
+        "started_at": "2026-12-02T20:24:00Z",
+        "completed_at": "2026-12-02T20:24:00Z"
+      },
+      {
+        "name": "Post Run actions/checkout@v4",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 40,
+        "started_at": "2026-12-02T20:24:00Z",
+        "completed_at": "2026-12-02T20:24:00Z"
+      },
+      {
+        "name": "Complete job",
+        "status": "completed",
+        "conclusion": "success",
+        "number": 41,
+        "started_at": "2026-12-02T20:24:00Z",
+        "completed_at": "2026-12-02T20:24:00Z"
+      }
+    ]
+  },
+  "superseded_run": 46959966293,
+  "superseded_jobs": [
+    {
+      "id": 143744880058,
+      "name": "image",
+      "attempt": 1,
+      "conclusion": "success",
+      "created_at": "2026-12-02T20:08:34Z",
+      "started_at": "2026-12-02T20:08:36Z",
+      "completed_at": "2026-12-02T20:09:06Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:08:37Z",
+          "completed_at": "2026-12-02T20:08:37Z"
+        },
+        {
+          "name": "Resolve official image digest",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:08:37Z",
+          "completed_at": "2026-12-02T20:09:05Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:09:05Z",
+          "completed_at": "2026-12-02T20:09:05Z"
+        }
+      ]
+    },
+    {
+      "id": 143745259375,
+      "name": "prebuilt (3, container)",
+      "attempt": 1,
+      "conclusion": "failure",
+      "created_at": "2026-12-02T20:09:07Z",
+      "started_at": "2026-12-02T20:09:45Z",
+      "completed_at": "2026-12-02T20:10:17Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:09:46Z",
+          "completed_at": "2026-12-02T20:09:47Z"
+        },
+        {
+          "name": "Initialize containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:09:47Z",
+          "completed_at": "2026-12-02T20:10:11Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:10:11Z",
+          "completed_at": "2026-12-02T20:10:12Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:10:12Z",
+          "completed_at": "2026-12-02T20:10:13Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-02T20:10:13Z",
+          "completed_at": "2026-12-02T20:10:13Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 6,
+          "started_at": "2026-12-02T20:10:13Z",
+          "completed_at": "2026-12-02T20:10:13Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-02T20:10:13Z",
+          "completed_at": "2026-12-02T20:10:13Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-02T20:10:13Z",
+          "completed_at": "2026-12-02T20:10:13Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-12-02T20:10:13Z",
+          "completed_at": "2026-12-02T20:10:13Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 10,
+          "started_at": "2026-12-02T20:10:13Z",
+          "completed_at": "2026-12-02T20:10:13Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-12-02T20:10:13Z",
+          "completed_at": "2026-12-02T20:10:13Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 12,
+          "started_at": "2026-12-02T20:10:13Z",
+          "completed_at": "2026-12-02T20:10:13Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 13,
+          "started_at": "2026-12-02T20:10:13Z",
+          "completed_at": "2026-12-02T20:10:13Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 14,
+          "started_at": "2026-12-02T20:10:13Z",
+          "completed_at": "2026-12-02T20:10:13Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-02T20:10:13Z",
+          "completed_at": "2026-12-02T20:10:13Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-12-02T20:10:13Z",
+          "completed_at": "2026-12-02T20:10:13Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-12-02T20:10:13Z",
+          "completed_at": "2026-12-02T20:10:13Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-12-02T20:10:13Z",
+          "completed_at": "2026-12-02T20:10:13Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 19,
+          "started_at": "2026-12-02T20:10:13Z",
+          "completed_at": "2026-12-02T20:10:13Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:10:13Z",
+          "completed_at": "2026-12-02T20:10:14Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 37,
+          "started_at": "2026-12-02T20:10:14Z",
+          "completed_at": "2026-12-02T20:10:14Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 38,
+          "started_at": "2026-12-02T20:10:14Z",
+          "completed_at": "2026-12-02T20:10:14Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-12-02T20:10:14Z",
+          "completed_at": "2026-12-02T20:10:14Z"
+        },
+        {
+          "name": "Stop containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:10:14Z",
+          "completed_at": "2026-12-02T20:10:14Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:10:14Z",
+          "completed_at": "2026-12-02T20:10:14Z"
+        }
+      ]
+    },
+    {
+      "id": 143745259418,
+      "name": "prebuilt (1, container)",
+      "attempt": 1,
+      "conclusion": "failure",
+      "created_at": "2026-12-02T20:09:07Z",
+      "started_at": "2026-12-02T20:09:09Z",
+      "completed_at": "2026-12-02T20:09:42Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:09:10Z",
+          "completed_at": "2026-12-02T20:09:11Z"
+        },
+        {
+          "name": "Initialize containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:09:11Z",
+          "completed_at": "2026-12-02T20:09:36Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:09:36Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 6,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 10,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 12,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 13,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 14,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 19,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 37,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 38,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Stop containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:40Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:09:40Z",
+          "completed_at": "2026-12-02T20:09:40Z"
+        }
+      ]
+    },
+    {
+      "id": 143745259455,
+      "name": "prebuilt (4, container)",
+      "attempt": 1,
+      "conclusion": "failure",
+      "created_at": "2026-12-02T20:09:07Z",
+      "started_at": "2026-12-02T20:10:00Z",
+      "completed_at": "2026-12-02T20:10:36Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:10:01Z",
+          "completed_at": "2026-12-02T20:10:05Z"
+        },
+        {
+          "name": "Initialize containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:10:05Z",
+          "completed_at": "2026-12-02T20:10:24Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:10:24Z",
+          "completed_at": "2026-12-02T20:10:29Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:10:29Z",
+          "completed_at": "2026-12-02T20:10:30Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-02T20:10:30Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 6,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 10,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 12,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 13,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 14,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 19,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 37,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 38,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:34Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-12-02T20:10:34Z",
+          "completed_at": "2026-12-02T20:10:35Z"
+        },
+        {
+          "name": "Stop containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:10:35Z",
+          "completed_at": "2026-12-02T20:10:35Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:10:35Z",
+          "completed_at": "2026-12-02T20:10:35Z"
+        }
+      ]
+    },
+    {
+      "id": 143745259471,
+      "name": "ubuntu (3, ubuntu)",
+      "attempt": 1,
+      "conclusion": "failure",
+      "created_at": "2026-12-02T20:09:07Z",
+      "started_at": "2026-12-02T20:09:18Z",
+      "completed_at": "2026-12-02T20:09:25Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:09:19Z",
+          "completed_at": "2026-12-02T20:09:20Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:09:20Z",
+          "completed_at": "2026-12-02T20:09:21Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:09:21Z",
+          "completed_at": "2026-12-02T20:09:21Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:09:21Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 5,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 6,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Install Chromium and system dependencies (control only)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 10,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 12,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 13,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 14,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 19,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 38,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 39,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:22Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:09:22Z",
+          "completed_at": "2026-12-02T20:09:23Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:09:23Z",
+          "completed_at": "2026-12-02T20:09:23Z"
+        }
+      ]
+    },
+    {
+      "id": 143745259504,
+      "name": "ubuntu (2, ubuntu)",
+      "attempt": 1,
+      "conclusion": "failure",
+      "created_at": "2026-12-02T20:09:07Z",
+      "started_at": "2026-12-02T20:09:09Z",
+      "completed_at": "2026-12-02T20:09:16Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:09:10Z",
+          "completed_at": "2026-12-02T20:09:11Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:09:11Z",
+          "completed_at": "2026-12-02T20:09:12Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:09:12Z",
+          "completed_at": "2026-12-02T20:09:12Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:09:12Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 5,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 6,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Install Chromium and system dependencies (control only)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 10,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 12,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 13,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 14,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 19,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 38,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 39,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        }
+      ]
+    },
+    {
+      "id": 143745259536,
+      "name": "ubuntu (4, ubuntu)",
+      "attempt": 1,
+      "conclusion": "failure",
+      "created_at": "2026-12-02T20:09:07Z",
+      "started_at": "2026-12-02T20:09:19Z",
+      "completed_at": "2026-12-02T20:09:41Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:09:20Z",
+          "completed_at": "2026-12-02T20:09:24Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:09:24Z",
+          "completed_at": "2026-12-02T20:09:31Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:09:31Z",
+          "completed_at": "2026-12-02T20:09:31Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:09:31Z",
+          "completed_at": "2026-12-02T20:09:36Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 5,
+          "started_at": "2026-12-02T20:09:36Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 6,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Install Chromium and system dependencies (control only)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 10,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 12,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 13,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 14,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 19,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 38,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 39,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:38Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:09:38Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:09:39Z",
+          "completed_at": "2026-12-02T20:09:39Z"
+        }
+      ]
+    },
+    {
+      "id": 143745259556,
+      "name": "prebuilt (5, container)",
+      "attempt": 1,
+      "conclusion": "failure",
+      "created_at": "2026-12-02T20:09:07Z",
+      "started_at": "2026-12-02T20:10:19Z",
+      "completed_at": "2026-12-02T20:10:54Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:10:20Z",
+          "completed_at": "2026-12-02T20:10:21Z"
+        },
+        {
+          "name": "Initialize containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:10:21Z",
+          "completed_at": "2026-12-02T20:10:48Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:10:48Z",
+          "completed_at": "2026-12-02T20:10:50Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:10:50Z",
+          "completed_at": "2026-12-02T20:10:50Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-02T20:10:50Z",
+          "completed_at": "2026-12-02T20:10:50Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 6,
+          "started_at": "2026-12-02T20:10:50Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 10,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 12,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 13,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 14,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 19,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 37,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 38,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Stop containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:10:51Z",
+          "completed_at": "2026-12-02T20:10:51Z"
+        }
+      ]
+    },
+    {
+      "id": 143745259636,
+      "name": "ubuntu (1, ubuntu)",
+      "attempt": 1,
+      "conclusion": "failure",
+      "created_at": "2026-12-02T20:09:07Z",
+      "started_at": "2026-12-02T20:09:09Z",
+      "completed_at": "2026-12-02T20:09:16Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:09:10Z",
+          "completed_at": "2026-12-02T20:09:11Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:09:11Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:13Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:09:13Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 5,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 6,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Install Chromium and system dependencies (control only)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 10,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 12,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 13,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 14,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 19,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 38,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 39,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:14Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:09:14Z",
+          "completed_at": "2026-12-02T20:09:15Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:09:15Z",
+          "completed_at": "2026-12-02T20:09:15Z"
+        }
+      ]
+    },
+    {
+      "id": 143745259681,
+      "name": "ubuntu (5, ubuntu)",
+      "attempt": 1,
+      "conclusion": "failure",
+      "created_at": "2026-12-02T20:09:07Z",
+      "started_at": "2026-12-02T20:09:26Z",
+      "completed_at": "2026-12-02T20:09:33Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:09:27Z",
+          "completed_at": "2026-12-02T20:09:28Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:09:28Z",
+          "completed_at": "2026-12-02T20:09:29Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:09:29Z",
+          "completed_at": "2026-12-02T20:09:29Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:09:29Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 5,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 6,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Install Chromium and system dependencies (control only)",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 10,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 12,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 13,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 14,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 19,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 38,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 39,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:09:30Z",
+          "completed_at": "2026-12-02T20:09:30Z"
+        }
+      ]
+    },
+    {
+      "id": 143745259930,
+      "name": "prebuilt (2, container)",
+      "attempt": 1,
+      "conclusion": "failure",
+      "created_at": "2026-12-02T20:09:07Z",
+      "started_at": "2026-12-02T20:09:10Z",
+      "completed_at": "2026-12-02T20:09:58Z",
+      "steps": [
+        {
+          "name": "Set up job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 1,
+          "started_at": "2026-12-02T20:09:11Z",
+          "completed_at": "2026-12-02T20:09:15Z"
+        },
+        {
+          "name": "Initialize containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 2,
+          "started_at": "2026-12-02T20:09:15Z",
+          "completed_at": "2026-12-02T20:09:41Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 3,
+          "started_at": "2026-12-02T20:09:41Z",
+          "completed_at": "2026-12-02T20:09:47Z"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 4,
+          "started_at": "2026-12-02T20:09:47Z",
+          "completed_at": "2026-12-02T20:09:48Z"
+        },
+        {
+          "name": "Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 5,
+          "started_at": "2026-12-02T20:09:48Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Verify source and runtime",
+          "status": "completed",
+          "conclusion": "failure",
+          "number": 6,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Build and verify exact release",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 7,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Verify R1 immutable research package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 8,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Run python -m pip install -r tools/requirements.txt jsonschema==4.25.1",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 9,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Validate R1 schema",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 10,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Verify browser version and launch",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 11,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "R1 offline browser regression",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 12,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Validate extracted unified library toolkit",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 13,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Resource page browser navigation and download",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 14,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 15,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Assert compatibility revision",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 16,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Validate compatibility resource navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 17,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Verify exact review and navigation",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 18,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Export verified public source-stage package",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 19,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Run actions/upload-artifact@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 20,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Post Run actions/setup-node@v4",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 37,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "status": "completed",
+          "conclusion": "skipped",
+          "number": 38,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 39,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:54Z"
+        },
+        {
+          "name": "Stop containers",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 40,
+          "started_at": "2026-12-02T20:09:54Z",
+          "completed_at": "2026-12-02T20:09:55Z"
+        },
+        {
+          "name": "Complete job",
+          "status": "completed",
+          "conclusion": "success",
+          "number": 41,
+          "started_at": "2026-12-02T20:09:55Z",
+          "completed_at": "2026-12-02T20:09:55Z"
+        }
+      ]
+    }
+  ],
+  "invalid_workflow_run": 46957602217,
+  "limitations": [
+    "Retry job API step statuses were inconsistent with completed successful job; full logs independently confirmed mandatory checks.",
+    "Discovery latency and human time not systematically instrumented.",
+    "No controlled warm cache or randomized order; two independent matrices allow up to four concurrent jobs.",
+    "No separate vulnerability scan or image signature verification; no security certification.",
+    "No production adoption."
+  ]
+}
