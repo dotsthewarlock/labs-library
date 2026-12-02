@@ -7,6 +7,7 @@ Choose mandatory gates during SPEC based on risk. Record actual environment and 
 - [ ] Define mandatory tests and deployment method; check essential prerequisites cheaply before expensive setup. Bound supporting experiments by expected cycle benefit and stopping condition when relevant.
 
 ## Candidate
+- [ ] Batch preparation outside costly automatic triggers where permitted; verify trigger and enforcement prerequisites, cheap preflight and exact revision before deliberate validation. Use existing eligible validation refs with expected-head protection or supported dispatch; preserve full required checks and record any deferred acceptance gate and evidence-reuse rationale. Never substitute an optional/skip result for required evidence.
 - [ ] Structural integrity: syntax, imports/exports, references, dependencies.
 - [ ] Domain correctness: invariants, calculations, edge cases and regression tests.
 - [ ] Integration: persistence, backup/restore, module/service contracts and error recovery.
