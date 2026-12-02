@@ -1,2 +1,26 @@
 # R1 publication evidence
-Versioned source snapshot prepared; R1 acceptance remains pending actual CI, promotion, deployment and served-byte evidence. This living file is intentionally outside the immutable release package. See the current research candidate and Actions. No R2.
+
+**ACCEPTED — 2026-12-02.** R1 catalogue v1.0.0 is published and independently verified. This living evidence file is intentionally excluded from the immutable release package. R2–R6 not started.
+
+## Exact release and evidence
+- Source: `3ba7c9b6ca31ef5522fe02188573aff4bcc1a2da`; validated and promoted release: `b5b17a6c134770f1dde22a114bdcd6cfcd3c60b8`.
+- [Catalogue](https://dotsthewarlock.github.io/labs-library/research/) · [ZIP](https://dotsthewarlock.github.io/labs-library/research/archives/labs-research-catalogue-v1.0.0.zip) · [SHA-256](https://dotsthewarlock.github.io/labs-library/research/archives/labs-research-catalogue-v1.0.0.zip.sha256).
+- ZIP: 6,272,636 bytes; SHA-256 `402ebde3ec67dc7f6471f3fc95b7be31df4beaf96794d9ddfac504ee58a8b2b8`; 24 members, 22 manifest records, 23 internal checksums. Independent deterministic rebuild matched exactly.
+- [R1 validation](https://github.com/dotsthewarlock/labs-library/actions/runs/46938722104) and [existing library compatibility validation](https://github.com/dotsthewarlock/labs-library/actions/runs/46938722114): both passed at the exact release revision.
+- [Pages deployment](https://github.com/dotsthewarlock/labs-library/actions/runs/46939257956): success, exact release revision.
+- [Independent live HTTPS verification](https://github.com/dotsthewarlock/labs-library/actions/runs/46939779035), job 143670890310: success; all nine served hashes matched (research page, catalogue JSON, release ZIP, five source downloads, protected library ZIP). The live verifier is isolated on a read-only branch, not in main.
+- Actual offline Chromium file navigation: 320×700 dark, 390×844 light, 1280×900 light; search/reset and all five filters exercised, no external requests or horizontal overflow.
+
+## Inventory, acquisition and rights
+88 original records and 95 source references preserved, independently compared against original checkpoint: 69 verified-reference records, 3 fully acquired, 3 partial, 12 gated, 1 unresolved. Artifact-level dispositions: 75 verified references (metadata, not full-text acquisitions), 5 acquired, 13 access-limited, 2 unresolved. No duplicate canonical URL/revision identified; original related IDs retained. 60 priority A, 28 B.
+- [Original proof](https://github.com/dotsthewarlock/labs-library/actions/runs/46934536307), artifact 15634752683, reused without rerun. [Bounded collection](https://github.com/dotsthewarlock/labs-library/actions/runs/46935886753), artifact 15637467159, probed all 95 references; six additional verification checks. Four readable PDFs (92 pages, version-specific CC BY 4.0), and one pinned Apache-2.0 two-file SkillsBench subset (LICENSE and pyproject.toml only). Attribution and exact hashes recorded in source provenance; no third-party code executed.
+- EV-11 companion repository and EV-14 current documentation remain unresolved (404); limitations on source-level reproducibility and implementation verification are explicit. EV-12 remains reference-only because of the IEEE submission notice despite its CC BY label. Access-limited references are not presumed nonexistent.
+- Original checkpoint ZIP preserved byte-for-byte separately in the user-supplied and returned recovery bundle; public discovery is a reconstructed structured record, not a verbatim transcript. Original ZIP SHA-256 `11f1b63eb16032ab1c5ff25f4ad7db451a8b165c5e873bc727c381442dff8bab`. Recovery bundle SHA-256 `8e113a46d049043255ad358a4b43581b2f92f2d7502e7c2d12a08002021f5820`.
+
+## Scope and implementation decisions
+Prior library baseline `f759feb852a4b98ead09f9bf1665a8304c0239fe`: 52 existing files byte-identical; only .gitignore changed with two narrow research ZIP exceptions. 28 added files (27 research files plus read-only validation workflow). Research total 12,542,408 bytes at release, maximum file 6,272,636 bytes; within 50 MiB aggregate/10 MiB per-file bounds. Protected Labs head `9e3d1c4a4a78b920d7e7767b8deffc8cf3f80755` unchanged. Existing archive bytes unchanged, including live library ZIP SHA-256 `b14c7b45ce052b8316ace6ce2e384ee6c93a0dff5621c1e417b43d88defaf4ae`.
+Collection runner read-only. Because local network access and direct binary connector upload were unavailable, a separate controlled staging workflow ([run 46937029468](https://github.com/dotsthewarlock/labs-library/actions/runs/46937029468)) transferred previously verified artifacts using the ephemeral GitHub token; writes limited to the isolated staging branch. Temporary write-enabled workflow removed before production. Two unpublished candidate repackages corrected links/status/metadata and evidence-type filtering; retained in history. No published archive overwritten. Production promotion used expected-head concurrency protection.
+No consolidation, library behavior change, Decathlon change, library adoption, research synthesis or R2 work.
+
+## Acceptance
+All required R1 collection, integrity, provenance, rights/disposition, offline usability, compatibility, publication and served-byte verification gates passed with the explicit source-access limitations above. Acceptance applies to the bounded research catalogue, not exhaustive acquisition, independent reproduction of the cited research, or ratification of its recommendations.
