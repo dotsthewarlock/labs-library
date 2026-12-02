@@ -1,0 +1,2 @@
+# Research roadmap
+R0: 88 provisional discovery records preserved. R1: candidate collection/metadata/archive; mandatory validation, promotion and live verification required. R2: independent source review NOT STARTED. R3: Labs audit strategy NOT STARTED. R4: comparative audit NOT STARTED. R5: improvement specifications NOT STARTED. R6: authorized implementation/ratification NOT STARTED. No application or library behavior change. Verify actual run and served archive before claiming accepted.

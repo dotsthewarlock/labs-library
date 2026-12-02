@@ -6,3 +6,5 @@ playwright-report/
 test-results/
 *.zip
 !archives/labs-library-v*.zip
+!research/archives/labs-research-catalogue-v*.zip
+!research/sources/EV-10-source-subset.zip
