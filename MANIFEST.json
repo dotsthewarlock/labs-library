@@ -1,0 +1,298 @@
+{
+  "assets": [
+    {
+      "id": "workflow.ai-first",
+      "maturity": "validated",
+      "provenance": {
+        "commit": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+        "path": "workflow/STANDARD.md",
+        "repository": "dotsthewarlock/labs"
+      },
+      "version": "1.3"
+    },
+    {
+      "id": "toolkit.validation",
+      "maturity": "validated",
+      "provenance": {
+        "commit": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+        "path": "tools/",
+        "repository": "dotsthewarlock/labs"
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "storage.local-json",
+      "maturity": "reference",
+      "provenance": {
+        "commit": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+        "path": "shared/storage.js",
+        "repository": "dotsthewarlock/labs"
+      },
+      "version": "960268338232e6f37ef481fcbbdc1d81b35125d7"
+    },
+    {
+      "id": "ui.dom-primitives",
+      "maturity": "reference",
+      "provenance": {
+        "commit": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+        "path": "shared/ui.js",
+        "repository": "dotsthewarlock/labs"
+      },
+      "version": "960268338232e6f37ef481fcbbdc1d81b35125d7"
+    },
+    {
+      "id": "design.m3-foundation",
+      "maturity": "reference",
+      "provenance": {
+        "commit": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+        "path": "shared/m3.css",
+        "repository": "dotsthewarlock/labs"
+      },
+      "version": "960268338232e6f37ef481fcbbdc1d81b35125d7"
+    },
+    {
+      "id": "recipe.local-first",
+      "maturity": "reference",
+      "provenance": {
+        "commit": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+        "path": "decathlon/",
+        "repository": "dotsthewarlock/labs"
+      },
+      "version": "960268338232e6f37ef481fcbbdc1d81b35125d7"
+    },
+    {
+      "id": "starter.static-example",
+      "maturity": "validated",
+      "provenance": {
+        "commit": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+        "path": "tools/example/",
+        "repository": "dotsthewarlock/labs"
+      },
+      "version": "1.0"
+    }
+  ],
+  "canonical_repository": "dotsthewarlock/labs-library",
+  "catalogue_schema": 1,
+  "compatibility": {
+    "runtime": "Optional browser reference modules; caller owns data and design",
+    "toolkit": "Python 3.11+, Node 22+, pinned Playwright Chromium; development only"
+  },
+  "files": [
+    {
+      "bytes": 1324,
+      "path": "ADOPTION.md",
+      "sha256": "f149b04d9495154b4a8ebdf048f84e95f3bc99316ed52dd4ff61d50901e96d5a"
+    },
+    {
+      "bytes": 1968,
+      "path": "AGENTS.md",
+      "sha256": "aa492d0468d90c239d6f18ecc206efafcb3624e5d93ed1634f3f1b24be8db2ea"
+    },
+    {
+      "bytes": 7313,
+      "path": "CATALOGUE.json",
+      "sha256": "292ae624c5515ddac8bb6903e1ced7575473a4eae64b4183d5b869c961ca600c"
+    },
+    {
+      "bytes": 1218,
+      "path": "CHANGELOG.md",
+      "sha256": "960ffb67faa529006ec598bb2f0e45880ff25fee19b815506d5477effd796b08"
+    },
+    {
+      "bytes": 1029,
+      "path": "CONTRIBUTING.md",
+      "sha256": "2062a40b6ee4c4c79303930ec173682c44537941d6257569cfcf59d6a738a421"
+    },
+    {
+      "bytes": 4916,
+      "path": "PROVENANCE.md",
+      "sha256": "eca3f3da02aac14c0ebcb147e83011de908fb80f164164d46ced41a24eca5239"
+    },
+    {
+      "bytes": 1638,
+      "path": "README.md",
+      "sha256": "e3a30f097f57c48cb70343a390d19e4e569c59cb1cac3f96ec271f64790c9a02"
+    },
+    {
+      "bytes": 1428,
+      "path": "START-HERE.md",
+      "sha256": "8ede8f90b5afafddafdec2c5c85738a903ce43018c1550b5fc968fda7478ec5a"
+    },
+    {
+      "bytes": 557,
+      "path": "components/README.md",
+      "sha256": "91ef7919ab83d5491a63fd1948a6e5eda22186abe18deb195fa1fc0a476f00ab"
+    },
+    {
+      "bytes": 967,
+      "path": "components/storage.js",
+      "sha256": "7d272693160d4ee510486a97d70cadd7a0e0f63a2efd72e5f66c49acb529de23"
+    },
+    {
+      "bytes": 4114,
+      "path": "components/ui.js",
+      "sha256": "782e31d9c448fb378862e4209f87c5ac5d23ddd62cf3d21162a21784d246c184"
+    },
+    {
+      "bytes": 456,
+      "path": "design/README.md",
+      "sha256": "cacced31879eca05240ef45cbdaaacdf8a373dea920af5628c6546c48fc6ebc3"
+    },
+    {
+      "bytes": 7203,
+      "path": "design/m3.css",
+      "sha256": "a408519dca18c632ba8ee0ba684eaf8897346298e83be2e066b24dbd8ccf740c"
+    },
+    {
+      "bytes": 295,
+      "path": "recipes/README.md",
+      "sha256": "58cabe77cdc1be3520bfde2a59fc22001b1c661fddbb2ca7cc3277a47254db0c"
+    },
+    {
+      "bytes": 1018,
+      "path": "recipes/local-first.md",
+      "sha256": "92093f73caf63d41ef329861f02138ffb7b06626fdb00bb40d987d448e7c88bd"
+    },
+    {
+      "bytes": 504,
+      "path": "starters/README.md",
+      "sha256": "bb009351743773ee2b08f844bf56fbb09999e62ed9d5ac766f40cc145a6d4cc1"
+    },
+    {
+      "bytes": 2101,
+      "path": "tools/ADOPTION.md",
+      "sha256": "1ea48769845502448fa88254ad986fd23163a7c58fdcb235f30b2257e3cc7445"
+    },
+    {
+      "bytes": 1908,
+      "path": "tools/CI-EXAMPLE.yml",
+      "sha256": "08b4b828589a386376118a67dcd74f48bfca916427c41f5bdf16bf89e33d5a05"
+    },
+    {
+      "bytes": 2680,
+      "path": "tools/README.md",
+      "sha256": "10fc9f363bf7d7c4d4477a2eccb4516b83186aa580fcc3816bea61713f44af5d"
+    },
+    {
+      "bytes": 4,
+      "path": "tools/VERSION",
+      "sha256": "5717e7c840171019a4eeab5b79a7f894a4986eaff93d04ec5b12c9a189f594bf"
+    },
+    {
+      "bytes": 210,
+      "path": "tools/example/app.js",
+      "sha256": "d5ef3d500c04d338cfb50a7dff1a628bee3912549f6861cc1dabef83bbf60afb"
+    },
+    {
+      "bytes": 326,
+      "path": "tools/example/index.html",
+      "sha256": "52b2a5f92e258bd6726f0c0c90679e46fd3f71d7f4c36e2c0358baf4872d2b28"
+    },
+    {
+      "bytes": 186,
+      "path": "tools/example/tests.html",
+      "sha256": "7383d6219075ac6192082c09d10a2f50852d53cfe995f3514272ac1dc2c796ba"
+    },
+    {
+      "bytes": 95,
+      "path": "tools/example/tests.js",
+      "sha256": "fb270b390977c22580de4ad21e8bf578097315a59baa17ca9eb87eed04405f43"
+    },
+    {
+      "bytes": 193,
+      "path": "tools/profiles/decathlon.json",
+      "sha256": "9eb53feb6553d16982a0d6e5e421f90c2cc8548e145cc54f0051fb45a1888864"
+    },
+    {
+      "bytes": 170,
+      "path": "tools/profiles/example.json",
+      "sha256": "229eaf999bb0f5197a051fab76afb188f5dac5d2a4cfdf3b1242b62667dc3b78"
+    },
+    {
+      "bytes": 74,
+      "path": "tools/requirements.txt",
+      "sha256": "a883f0ff40fa752594efe60a9eb742410f766f353adfd70568a604ab6ff1495b"
+    },
+    {
+      "bytes": 8125,
+      "path": "tools/smoke.py",
+      "sha256": "717a267eea7387f59ce07927c1f2a2b9dbab0e599d61a659052312005098a41b"
+    },
+    {
+      "bytes": 6685,
+      "path": "tools/toolkit.py",
+      "sha256": "2538f1a9825877afa89813b111fd6469abbea87461521b2eaeab9d3f0894345b"
+    },
+    {
+      "bytes": 768,
+      "path": "workflow/CHANGELOG.md",
+      "sha256": "79f100b3ed823e5ae0d09361712cec604422e9dd2edf4397f2162047f18c3d92"
+    },
+    {
+      "bytes": 2827,
+      "path": "workflow/DECATHLON-CASE.md",
+      "sha256": "8d29211ccf251e6b0e1765fb4bcd02c8b77f887bc7d1fd440323a9c9c0453aad"
+    },
+    {
+      "bytes": 4634,
+      "path": "workflow/GPT-INSTRUCTIONS.md",
+      "sha256": "7337e457665d463212da411745cb5b5e9ccce45e76d55875fff3664efd07bbe6"
+    },
+    {
+      "bytes": 2800,
+      "path": "workflow/LABS-PROFILE.md",
+      "sha256": "baea9633c28b0f76f0daf5bbe57aaaa33a0378d64e79280625a3f82ba81bc3ae"
+    },
+    {
+      "bytes": 3911,
+      "path": "workflow/LIBRARY-CHARTER.md",
+      "sha256": "015ee9d17f43369424574cbd03792422eabf68b31e67a786c0b1b1fa7c10cfc8"
+    },
+    {
+      "bytes": 1715,
+      "path": "workflow/PROJECT-PROFILE.md",
+      "sha256": "4de55c68a42a906618e89fdabda52dfbfe1d0bd977658c4d56e81f90f4802129"
+    },
+    {
+      "bytes": 4671,
+      "path": "workflow/PROMPTS.md",
+      "sha256": "38a9ee9256f70bd84a08a5a0cd87c039842ca70069b011d5af061432d7838045"
+    },
+    {
+      "bytes": 1206,
+      "path": "workflow/README.md",
+      "sha256": "40c6a87ff309a75aae84d384212d613793d3f389832b8dcdfd24d21b274bd535"
+    },
+    {
+      "bytes": 3880,
+      "path": "workflow/RELEASE-CHECKLIST.md",
+      "sha256": "bd0d5b58828e0b8993823a3dc91ebed7945f7d028ec20dde8eed8d240f90b822"
+    },
+    {
+      "bytes": 2466,
+      "path": "workflow/REVIEW.md",
+      "sha256": "54d26fc76ecd3c3da70dc71291d20f3c4f5790f0095af5ef65923176b29f6e52"
+    },
+    {
+      "bytes": 5340,
+      "path": "workflow/ROADMAP.md",
+      "sha256": "6699afde2cbedf35db400e1367e8bb3980e01c29169172ea2caa500e180d360c"
+    },
+    {
+      "bytes": 12492,
+      "path": "workflow/STANDARD.md",
+      "sha256": "b413883efcd6acbeb76493779aabebb99f5b8f7082e640f82a300844271aa3b3"
+    }
+  ],
+  "library_version": "1.0.0",
+  "limitations": [
+    "P2a repository release snapshot; live Pages and canonical transition separately verified",
+    "Reference components are not independently ratified",
+    "No application refactor or P3-P5 work",
+    "No license grant inferred"
+  ],
+  "package_source_commit": "9c54ff5c9417683a7a0fae853b8066c4d6378bf1",
+  "schema_version": 1,
+  "toolkit_version": "1.0",
+  "workflow_version": "1.3"
+}
