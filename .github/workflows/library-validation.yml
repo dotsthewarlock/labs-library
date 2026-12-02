@@ -21,6 +21,7 @@ jobs:
           ref=$(docker image inspect "$image" --format '{{index .RepoDigests 0}}')
           [[ "$ref" =~ ^mcr.microsoft.com/playwright/python@sha256:[0-9a-f]{64}$ ]]
           test "$(docker image inspect "$image" --format '{{.Architecture}}')" = amd64
+          test "$ref" = 'mcr.microsoft.com/playwright/python@sha256:3de745b23fc4b33fccbcb3f592ee52dd5c80ce79f19f839c825ce23364e403c1'
           echo "reference=$ref" >> "$GITHUB_OUTPUT"
           echo "Verified official image: $ref"
   ubuntu:
@@ -50,11 +51,12 @@ jobs:
           node-version: '22'
       - name: Verify source and runtime
         run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
           test "$(git rev-parse HEAD)" = '5fa2f5455e8b60f8ceae6dac1977b758a2b72b22'
           python --version
           node --version
           python -c 'import sys; assert sys.version_info[:2]==(3,12)'
-          test "$(node -p 'process.versions.node.split(\".\")[0]')" = 22
+          test "$(node -p 'process.versions.node.split(".")[0]')" = 22
       - name: Build and verify exact release
         shell: bash
         run: |
@@ -122,7 +124,9 @@ jobs:
           path: compat-checkout
           persist-credentials: false
       - name: Assert compatibility revision
-        run: test "$(git -C compat-checkout rev-parse HEAD)" = '9e3d1c4a4a78b920d7e7767b8deffc8cf3f80755'
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE/compat-checkout"
+          test "$(git -C compat-checkout rev-parse HEAD)" = '9e3d1c4a4a78b920d7e7767b8deffc8cf3f80755'
       - name: Validate compatibility resource navigation
         run: |
           mkdir -p /tmp/library-site/labs
@@ -242,11 +246,12 @@ jobs:
           node-version: '22'
       - name: Verify source and runtime
         run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
           test "$(git rev-parse HEAD)" = '5fa2f5455e8b60f8ceae6dac1977b758a2b72b22'
           python --version
           node --version
           python -c 'import sys; assert sys.version_info[:2]==(3,12)'
-          test "$(node -p 'process.versions.node.split(\".\")[0]')" = 22
+          test "$(node -p 'process.versions.node.split(".")[0]')" = 22
       - name: Build and verify exact release
         shell: bash
         run: |
@@ -312,7 +317,9 @@ jobs:
           path: compat-checkout
           persist-credentials: false
       - name: Assert compatibility revision
-        run: test "$(git -C compat-checkout rev-parse HEAD)" = '9e3d1c4a4a78b920d7e7767b8deffc8cf3f80755'
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE/compat-checkout"
+          test "$(git -C compat-checkout rev-parse HEAD)" = '9e3d1c4a4a78b920d7e7767b8deffc8cf3f80755'
       - name: Validate compatibility resource navigation
         run: |
           mkdir -p /tmp/library-site/labs
