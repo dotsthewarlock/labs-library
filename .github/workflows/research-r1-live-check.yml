@@ -1,0 +1,55 @@
+name: R1 served-byte verification
+on:
+  push:
+    branches: ['research-r1-live-check']
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.ref_name == 'research-r1-live-check'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify exact publicly served page and archive against validated checkout
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import hashlib, json, pathlib, urllib.request, urllib.parse, time, zipfile, io
+          root=pathlib.Path("research"); base="https://dotsthewarlock.github.io/labs-library/"
+          def sha(b):return hashlib.sha256(b).hexdigest()
+          class Redirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,req,fp,code,msg,headers,newurl):
+                  p=urllib.parse.urlsplit(newurl)
+                  assert p.scheme=="https" and p.hostname=="dotsthewarlock.github.io" and not p.username and not p.password
+                  return super().redirect_request(req,fp,code,msg,headers,newurl)
+          opener=urllib.request.build_opener(Redirect())
+          def get(url):
+              with opener.open(urllib.request.Request(url,headers={"Cache-Control":"no-cache","User-Agent":"Labs-R1-Live-Verification"}),timeout=20) as r:
+                  assert r.status==200
+                  b=r.read(10*1024*1024+1)
+                  assert len(b)<=10*1024*1024
+                  return b
+          def match(url,expected):
+              for i in range(4):
+                  try:
+                      b=get(url); assert sha(b)==expected,(url,sha(b),expected)
+                      print("PASS served",url,len(b),sha(b));return b
+                  except Exception:
+                      if i==3:raise
+                      time.sleep(3)
+          match(base+"research/","e73f1ce703a36febb610e99afa063de353fbac385baccb3384224bf0ee2a75ba")
+          match(base+"research/CATALOGUE.json","1539806622c651c5349ddec9a4e4a44efc7b01adb49d2fe8054b163be06c1872")
+          b=match(base+"research/archives/labs-research-catalogue-v1.0.0.zip","402ebde3ec67dc7f6471f3fc95b7be31df4beaf96794d9ddfac504ee58a8b2b8")
+          assert b==(root/"archives/labs-research-catalogue-v1.0.0.zip").read_bytes()
+          with zipfile.ZipFile(io.BytesIO(b)) as z:assert z.testzip() is None and len(z.namelist())==24
+          c=json.loads((root/"CATALOGUE.json").read_text())
+          for r in c["records"]:
+              for a in r["artifacts"]:
+                  if a["archive_path"]:match(base+"research/"+a["archive_path"],a["sha256"])
+          match(base+"archives/labs-library-v1.0.0.zip","b14c7b45ce052b8316ace6ce2e384ee6c93a0dff5621c1e417b43d88defaf4ae")
+          print("PASS research page, catalogue, release ZIP, five source downloads, protected library ZIP")
+          PY
