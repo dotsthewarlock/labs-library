@@ -1,0 +1,2458 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-02",
+  "r1_release": "b5b17a6c134770f1dde22a114bdcd6cfcd3c60b8",
+  "r1_archive_sha256": "402ebde3ec67dc7f6471f3fc95b7be31df4beaf96794d9ddfac504ee58a8b2b8",
+  "library_baseline": "0dd4d0949153051e6c9d911a465ac27faddfce42",
+  "protected_labs_baseline": "9e3d1c4a4a78b920d7e7767b8deffc8cf3f80755",
+  "total_records": 88,
+  "total_artifacts": 95,
+  "record_counts": {
+    "targeted_source_review": 35,
+    "catalogue_screened_not_deepened": 32,
+    "deep_core_review": 7,
+    "access_limited_or_unresolved": 14
+  },
+  "priority_A_counts": {
+    "targeted_source_review": 34,
+    "catalogue_screened_not_deepened": 18,
+    "deep_core_review": 7,
+    "access_limited_or_unresolved": 1
+  },
+  "method": "Every immutable R1 record screened by relevance, evidence type, existing access, duplication/overlap and marginal review value. Deep = methods/results/limitations assessed from archived full text or selected substantive sections of full online paper, not every appendix. Targeted = directly inspected named sections, abstract, or source documentation; no inference beyond those sections. Other records screened from R1 metadata, no claim of new access or full-source read. R1 classifications unchanged; all companion artifacts accounted for. No external code run.",
+  "records": [
+    {
+      "id": "CE-01",
+      "priority": "A",
+      "category": "Compound engineering",
+      "original_title": "Compound Engineering",
+      "title": "Compound Engineering",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/EveryInc/compound-engineering-plugin",
+          "immutable_url": "https://github.com/EveryInc/compound-engineering-plugin/tree/2346bcd68bb2958fc6404e894ecf1f98ceb44e45",
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Pinned source documentation, not full plugin execution.",
+      "inspection": {
+        "url": "https://github.com/EveryInc/compound-engineering-plugin/blob/2346bcd68bb2958fc6404e894ecf1f98ceb44e45/README.md",
+        "locator": "README introductory workflow; blob eafd383af222177a85007791df188fd04f37d5c3",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F13"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "CE-02",
+      "priority": "A",
+      "category": "Compound engineering",
+      "original_title": "Compound Engineering strategy",
+      "title": "Compound Engineering strategy",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/EveryInc/compound-engineering-plugin/blob/main/STRATEGY.md",
+          "immutable_url": "https://github.com/EveryInc/compound-engineering-plugin/blob/2346bcd68bb2958fc6404e894ecf1f98ceb44e45/STRATEGY.md",
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Same project as CE-01; explicitly no usage analytics, external efficacy unmeasured.",
+      "inspection": {
+        "url": "https://github.com/EveryInc/compound-engineering-plugin/blob/2346bcd68bb2958fc6404e894ecf1f98ceb44e45/STRATEGY.md",
+        "locator": "Purpose, positioning, boundaries, metrics; blob df6a609d72f1bfd6fdd74f82a91baee6c20175dc",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F13"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "CE-03",
+      "priority": "A",
+      "category": "Compound engineering",
+      "original_title": "Compound Engineering Gets an Upgrade",
+      "title": "Compound Engineering Gets an Upgrade",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://every.to/p/compound-engineering-gets-an-upgrade",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Same project update; CE-01/02 provide pinned core workflow and explicit measurement limitations. No independent efficacy inference.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "CE-04",
+      "priority": "A",
+      "category": "Compound engineering",
+      "original_title": "The Folder Is the Agent",
+      "title": "The Folder Is the Agent",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://every.to/source-code/the-folder-is-the-agent-rerun",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Practitioner case/essay on repository-as-agent; CE-02 and HE-01 cover persistent context; no separate inspection.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "CE-05",
+      "priority": "B",
+      "category": "Compound engineering",
+      "original_title": "The AI Sandwich",
+      "title": "Transcript: ‘The AI Sandwich: Where Humans Excel in an AI World’ ",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://every.to/podcast/transcript-the-ai-sandwich-where-humans-excel-in-an-ai-world",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Interview transcript; lower evidentiary priority than controlled studies and direct docs.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "CE-06",
+      "priority": "A",
+      "category": "Compound engineering",
+      "original_title": "Agentic Context Engineering",
+      "title": "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://www.microsoft.com/en-us/research/publication/agentic-context-engineering-evolving-contexts-for-self-improving-language-models/",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Modular contextual updates; abstract-only benchmark evidence, not Labs-specific.",
+      "inspection": {
+        "url": "https://www.microsoft.com/en-us/research/publication/agentic-context-engineering-evolving-contexts-for-self-improving-language-models/",
+        "locator": "Publisher abstract; ICLR 2026 listing",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F13"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "CE-07",
+      "priority": "A",
+      "category": "Compound engineering",
+      "original_title": "Agentic Engineering Patterns",
+      "title": "Agentic Engineering Patterns - Simon Willison's Weblog",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://simonwillison.net/guides/agentic-engineering-patterns/",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Practitioner index, not deep article review; leads for tests, reuse, anti-patterns.",
+      "inspection": {
+        "url": "https://simonwillison.net/guides/agentic-engineering-patterns/",
+        "locator": "Guide table of contents and named patterns",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F13"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "CE-08",
+      "priority": "A",
+      "category": "Compound engineering",
+      "original_title": "Addy Osmani Agent Skills",
+      "title": "Addy Osmani Agent Skills",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/addyosmani/agent-skills",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Skills collection; inspect specific skill when a real operation requires it, not all listed assets.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "HE-01",
+      "priority": "A",
+      "category": "Harness engineering",
+      "original_title": "Harness engineering: leveraging Codex in an agent-first world",
+      "title": "Harness engineering: leveraging Codex in an agent-first world",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://openai.com/index/harness-engineering/",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Vendor case study, maps vs monolithic instructions, architecture enforcement.",
+      "inspection": {
+        "url": "https://openai.com/index/harness-engineering/",
+        "locator": "We made repository knowledge the system of record; architecture section; 2026-02-11",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F10"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "HE-02",
+      "priority": "A",
+      "category": "Harness engineering",
+      "original_title": "Anatomy of Harness Engineering",
+      "title": "The Anatomy of Harness Engineering: How to Evaluate, Iterate, and Guard AI Coding Agents- Google Developers Blog",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://developers.googleblog.com/en/the-anatomy-of-harness-engineering-how-to-evaluate-iterate-and-guard-ai-coding-agents/",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Vendor harness guidance, overlaps controlled component studies HE-06/08 and case studies HE-01/03/04.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "HE-03",
+      "priority": "A",
+      "category": "Harness engineering",
+      "original_title": "Harness design for long-running application development",
+      "title": "Harness design for long-running apps",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://www.anthropic.com/research/harness-design-long-running-apps",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Generator/evaluator iteration, measurable cost, no universal control.",
+      "inspection": {
+        "url": "https://www.anthropic.com/research/harness-design-long-running-apps",
+        "locator": "Introduction and updated harness results / DAW example; 2026-03-24",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F10"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "HE-04",
+      "priority": "A",
+      "category": "Harness engineering",
+      "original_title": "Effective harnesses for long-running agents",
+      "title": "Effective harnesses for long-running agents",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Progress files, clean startup and real UI tests; vendor case.",
+      "inspection": {
+        "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
+        "locator": "Environment management, getting up to speed; 2025-11-26",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F10"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "HE-05",
+      "priority": "A",
+      "category": "Harness engineering",
+      "original_title": "Rebuilding the Global Town Square",
+      "title": "Rebuilding the global town square from scratch",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://blog.x.com/en/engineering/rebuilding-the-global-town-square-from-scratch",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Large-system vendor case, weak direct transfer to personal static prototyping; no productivity inference.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "HE-06",
+      "priority": "A",
+      "category": "Harness engineering",
+      "original_title": "An Empirical Study of Harness Design for Coding Agents",
+      "title": "An Empirical Study of Harness Design for Coding Agents",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://arxiv.org/abs/2609.20804",
+          "immutable_url": "https://arxiv.org/abs/2609.20804v1",
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "176 matched settings; model/budget-dependent planning, tools and compaction.",
+      "inspection": {
+        "url": "https://arxiv.org/html/2609.20804v1",
+        "locator": "Abstract and §§2–4 structure, named results; v1",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F09"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "HE-07",
+      "priority": "A",
+      "category": "Harness engineering",
+      "original_title": "Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents -- A Source-Code Study of Eleven Systems",
+      "title": "Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents -- A Source-Code Study of Eleven Systems",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://arxiv.org/abs/2609.00006",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Eleven-system source taxonomy identified; outline inspected only, not its actual code analysis. Secondary to matched ablations for causal claims.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "HE-08",
+      "priority": "A",
+      "category": "Harness engineering",
+      "original_title": "Beyond the Model: Demystifying Harness Effects in Software Engineering Agents",
+      "title": "Beyond the Model: Demystifying Harness Effects in Software Engineering Agents",
+      "r1_status": "acquired_public",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "acquired_public",
+          "original_url": "https://arxiv.org/abs/2609.32459",
+          "immutable_url": "https://arxiv.org/abs/2609.32459v1",
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "deep_core_review",
+      "rationale": "Matched harnesses, tasks, model capability and component ablations; repository generation versus repair.",
+      "inspection": {
+        "url": "https://arxiv.org/html/2609.32459v1",
+        "locator": "Archived v1 PDF §§3–5,7–8, Tables 4–7",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F09"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "HE-09",
+      "priority": "B",
+      "category": "Harness engineering",
+      "original_title": "AI Harness Engineering: A Runtime Substrate for Foundation-Model Software Agents",
+      "title": "AI Harness Engineering: A Runtime Substrate for Foundation-Model Software Agents",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://arxiv.org/abs/2605.13357",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "General harness architecture paper; not necessary to estimate marginal component utility for this review.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "HE-10",
+      "priority": "A",
+      "category": "Harness engineering",
+      "original_title": "Coding-Agent Harness Study",
+      "title": "Coding-Agent Harness Study",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/SteveVitali/coding-agent-harness-study",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Additional harness study repository; not inspected at a stable revision; HE-06/08/11 anchor pairing evidence.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "HE-11",
+      "priority": "A",
+      "category": "Harness engineering",
+      "original_title": "Pairing Matters: Lightweight Coding Agents",
+      "title": "Pairing Matters: Performance, Failures, and Efficiency in Lightweight Coding Agents",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://arxiv.org/abs/2610.32131",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Full-factorial lightweight model/harness pairing; abstract-level results only.",
+      "inspection": {
+        "url": "https://arxiv.org/html/2610.32131v1",
+        "locator": "Abstract and introduction; v1",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F09"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "EV-01",
+      "priority": "A",
+      "category": "Behavioral evaluations",
+      "original_title": "Demystifying Evals for AI Agents",
+      "title": "Demystifying evals for AI agents",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Design guidance, no Labs-specific controlled outcome.",
+      "inspection": {
+        "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
+        "locator": "Evaluation structure, grader types, capability vs regression evals; 2026-01-09",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F07"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "EV-02",
+      "priority": "A",
+      "category": "Behavioral evaluations",
+      "original_title": "Testing Agent Skills Systematically with Evals",
+      "title": "Testing Agent Skills Systematically with Evals | OpenAI Developers",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://developers.openai.com/blog/eval-skills",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Direct demonstration of tool/event and output verification, not independent efficacy trial.",
+      "inspection": {
+        "url": "https://developers.openai.com/blog/eval-skills",
+        "locator": "Minimal runner and trace-based checks; inspected example",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F07"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "EV-03",
+      "priority": "A",
+      "category": "Behavioral evaluations",
+      "original_title": "Agent Improvement Loop",
+      "title": "Build an Agent Improvement Loop with Traces, Evals, and Codex",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://developers.openai.com/cookbook/examples/agents_sdk/agent_improvement_loop",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Cookbook reference opened; trace-grading term search inconclusive, not sufficient to make implementation claims. EV-02 and EV-01 support methodology.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "EV-04",
+      "priority": "A",
+      "category": "Behavioral evaluations",
+      "original_title": "Anthropic Skill Creator",
+      "title": "Anthropic Skill Creator",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Skill Creator implementation reference; not activated/read as instructions; empirical evaluation evidence preferred.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "EV-05",
+      "priority": "A",
+      "category": "Behavioral evaluations",
+      "original_title": "Promptfoo Coding Agent Evaluation Guide",
+      "title": "Promptfoo Coding Agent Evaluation Guide",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/promptfoo/promptfoo/blob/main/site/docs/guides/evaluate-coding-agents.md",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Coding-agent eval guide reference; overlapping methodology EV-01/02; current source not re-read in R2.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "EV-06",
+      "priority": "A",
+      "category": "Behavioral evaluations",
+      "original_title": "Vercel Evaluating AI Coding Agents",
+      "title": "How to evaluate AI coding agents in 5 criteria - Vercel",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://vercel.com/i/evaluating-ai-coding-agents",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Vendor five-criteria guide; overlaps benchmark and grader methods; no independent efficacy inference.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "EV-07",
+      "priority": "A",
+      "category": "Behavioral evaluations",
+      "original_title": "Do They Do as They Are Told?",
+      "title": "Do They Do as They Are Told? Investigating Coding Agents' Adherence to Explicit Instructions in Context Files",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://arxiv.org/abs/2611.13709",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "deep_core_review",
+      "rationale": "Instruction-to-commit observability, operationalization and compliance; no counterfactual.",
+      "inspection": {
+        "url": "https://arxiv.org/html/2611.13709v1",
+        "locator": "§§3.3–3.5, 4.3,6; v1",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F07"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "EV-08",
+      "priority": "B",
+      "category": "Behavioral evaluations",
+      "original_title": "Promptfoo",
+      "title": "Promptfoo",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/promptfoo/promptfoo",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Tool repository, not a controlled study; no need to install a full evaluation framework.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "EV-09",
+      "priority": "A",
+      "category": "Behavioral evaluations",
+      "original_title": "METR Developer Productivity Experiment Redesign",
+      "title": "We are Changing our Developer Productivity Experiment Design",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://metr.org/blog/2026-02-24-uplift-update/",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Human productivity and selection bias; not current causal estimate.",
+      "inspection": {
+        "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+        "locator": "Study redesign, selection effects and time measurement; 2026-02-24",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F12"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "EV-10",
+      "priority": "A",
+      "category": "Behavioral evaluations",
+      "original_title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+      "title": "SkillsBench — AI Agent Skills Benchmark & Evaluation",
+      "r1_status": "partial",
+      "artifact_count": 3,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://www.skillsbench.ai/",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        },
+        {
+          "artifact_index": 1,
+          "r1_status": "acquired_public",
+          "original_url": "https://arxiv.org/abs/2602.12670",
+          "immutable_url": "https://arxiv.org/abs/2602.12670v4",
+          "review_scope": "archived PDF core sections"
+        },
+        {
+          "artifact_index": 2,
+          "r1_status": "acquired_public",
+          "original_url": "https://github.com/benchflow-ai/skillsbench",
+          "immutable_url": "https://github.com/benchflow-ai/skillsbench/tree/9301fe0c48f96e7fa19abea223f50ed48f5fa8c5",
+          "review_scope": "R1 independently verified LICENSE and pyproject.toml only; no R2 code review"
+        }
+      ],
+      "screening_disposition": "deep_core_review",
+      "rationale": "Paired curated-skill results and task variation; website not separately inspected; subset is not grader code.",
+      "inspection": {
+        "url": "https://arxiv.org/html/2602.12670v4",
+        "locator": "Archived v4 PDF abstract, §§3–6.1, Table 2, Appendix F/I; pinned subset only LICENSE + pyproject.toml",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F05"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "EV-11",
+      "priority": "A",
+      "category": "Behavioral evaluations",
+      "original_title": "SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?",
+      "title": "SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?",
+      "r1_status": "partial",
+      "artifact_count": 2,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://arxiv.org/abs/2603.15401",
+          "immutable_url": "https://arxiv.org/abs/2603.15401v2",
+          "review_scope": "targeted paper review"
+        },
+        {
+          "artifact_index": 1,
+          "r1_status": "unresolved",
+          "original_url": "https://github.com/GeniusHTX/SWE-Skills-Bench",
+          "immutable_url": null,
+          "review_scope": "unresolved in R1; no recovered companion repo"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Requirement-driven paired skill evaluation; companion repo unavailable in R1, no code audit.",
+      "inspection": {
+        "url": "https://arxiv.org/html/2603.15401v2",
+        "locator": "§§1–3,5–6; v2",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F08"
+      ],
+      "access_gaps": [
+        {
+          "artifact_index": 1,
+          "status": "unresolved",
+          "url": "https://github.com/GeniusHTX/SWE-Skills-Bench",
+          "limitation": "GitHub URL returned 404; linked by the arXiv paper, repository identity/version remains unresolved. Paper retained as reference. Later source-level benchmark reproducibility cannot be assessed from this missing repository; use paper as primary reference until repository is recovered."
+        }
+      ]
+    },
+    {
+      "id": "EV-12",
+      "priority": "A",
+      "category": "Behavioral evaluations",
+      "original_title": "What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench",
+      "title": "What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://arxiv.org/abs/2611.33943",
+          "immutable_url": "https://arxiv.org/abs/2611.33943v2",
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "deep_core_review",
+      "rationale": "Independent reanalysis of earlier frozen SkillsBench exports; grading confounds and selection noise.",
+      "inspection": {
+        "url": "https://arxiv.org/html/2611.33943v2",
+        "locator": "§§II–VII, Tables/held-out tests and grader audit; v2",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F06",
+        "F15"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "EV-13",
+      "priority": "A",
+      "category": "Behavioral evaluations",
+      "original_title": "Empirical Study of Agent Skills Downstream Utility",
+      "title": "An Empirical Study of Agent Skills' Downstream Utility",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://arxiv.org/abs/2610.08875",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Task/operation fit, cross-harness reversal and organization; cost not outcome metric.",
+      "inspection": {
+        "url": "https://arxiv.org/html/2610.08875v2",
+        "locator": "§§3–4,5–6; v2",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F08"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "EV-14",
+      "priority": "A",
+      "category": "Behavioral evaluations",
+      "original_title": "BenchFlow Skill Evaluations",
+      "title": "BenchFlow Skill Evaluations",
+      "r1_status": "unresolved",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "unresolved",
+          "original_url": "https://github.com/benchflow-ai/benchflow/blob/main/docs/skill-eval.md",
+          "immutable_url": null,
+          "review_scope": "catalogue screening; no new access claim"
+        }
+      ],
+      "screening_disposition": "access_limited_or_unresolved",
+      "rationale": "R1 live path 404; historical indexed material inadequate for current code claims; unresolved.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": [
+        {
+          "artifact_index": 0,
+          "status": "unresolved",
+          "url": "https://github.com/benchflow-ai/benchflow/blob/main/docs/skill-eval.md",
+          "limitation": "GitHub live file lookup 404; indexed copy of Skill evals found, current path unresolved. Preserve reference; do not execute. Current implementation and evaluation contract cannot be audited from a stale indexed page; avoid adopting its instructions until live source is recovered."
+        }
+      ]
+    },
+    {
+      "id": "CT-01",
+      "priority": "A",
+      "category": "Context engineering",
+      "original_title": "AGENTS.md outperforms skills in our agent evals",
+      "title": "AGENTS.md outperforms skills in our agent evals",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Vendor Next.js 16 specific comparison; behavior tests and version-specific index.",
+      "inspection": {
+        "url": "https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals",
+        "locator": "Hardened eval suite, results, context bloat sections; 2026-01-27",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F03"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "CT-02",
+      "priority": "A",
+      "category": "Context engineering",
+      "original_title": "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?",
+      "title": "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?",
+      "r1_status": "acquired_public",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "acquired_public",
+          "original_url": "https://arxiv.org/abs/2602.11988",
+          "immutable_url": "https://arxiv.org/abs/2602.11988v3",
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "deep_core_review",
+      "rationale": "Matched issue repair; generic context cost and correctness; Python/one sample per agent.",
+      "inspection": {
+        "url": "https://arxiv.org/html/2602.11988v3",
+        "locator": "Archived PDF pp. 5–7, 11; §§3–5; Tables 2–3, Fig. 3; exact v3",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F01"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "CT-03",
+      "priority": "A",
+      "category": "Context engineering",
+      "original_title": "Do Context Files Help Coding Agents? A Two-Agent Ablation Study on Real Repositories",
+      "title": "Do Context Files Help Coding Agents? A Two-Agent Ablation Study on Real Repositories",
+      "r1_status": "acquired_public",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "acquired_public",
+          "original_url": "https://arxiv.org/abs/2607.27250",
+          "immutable_url": "https://arxiv.org/abs/2607.27250v1",
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "deep_core_review",
+      "rationale": "Repeated three-condition context injection; corpus/channel confounds and low power.",
+      "inspection": {
+        "url": "https://arxiv.org/html/2607.27250v1",
+        "locator": "Archived PDF §§3–6, Table 1, limitations, appendix C; exact v1",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F02"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "CT-04",
+      "priority": "A",
+      "category": "Context engineering",
+      "original_title": "Evidence-Based Template for Agent Instruction Files",
+      "title": "Toward an Evidence-Based Template for Agent Instruction Files: An Empirical Study of Adoption, Consistency, and Maintenance",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://arxiv.org/abs/2611.02383",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Repository mining and generation experiment; content alignment not task outcomes.",
+      "inspection": {
+        "url": "https://arxiv.org/html/2611.02383v2",
+        "locator": "Abstract and §§3,7,9 outline; v2",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F04"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "CT-05",
+      "priority": "A",
+      "category": "Context engineering",
+      "original_title": "Aider Repository Map",
+      "title": "Aider Repository Map",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/Aider-AI/aider/blob/main/aider/website/docs/repomap.md",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Mechanism only; current mutable ref with exact observed blob.",
+      "inspection": {
+        "url": "https://github.com/Aider-AI/aider/blob/main/aider/website/docs/repomap.md",
+        "locator": "Repository-map documentation, graph-ranking description; blob 900c31f1a369c2a2e88a08442699af62603a963e",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F14"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "CT-06",
+      "priority": "A",
+      "category": "Context engineering",
+      "original_title": "Effective Context Engineering",
+      "title": "Effective context engineering for AI agents",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Vendor design guidance; continuity versus lossy summarization.",
+      "inspection": {
+        "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
+        "locator": "Context retrieval, compaction and structured note-taking; 2025-09-29",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "CT-07",
+      "priority": "B",
+      "category": "Context engineering",
+      "original_title": "Code Execution with MCP",
+      "title": "Code execution with MCP for efficient agents",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://www.anthropic.com/engineering/code-execution-with-mcp",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "MCP-specific efficiency guide; relevance conditional on actual MCP workload, no integration needed for current review.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "CT-08",
+      "priority": "A",
+      "category": "Context engineering",
+      "original_title": "AGENTS.md specification",
+      "title": "AGENTS.md",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://agents.md/",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Specification, not efficacy trial.",
+      "inspection": {
+        "url": "https://agents.md/",
+        "locator": "Format purpose and agent portability documentation",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F04"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "CT-09",
+      "priority": "A",
+      "category": "Context engineering",
+      "original_title": "Agent Skills specification and source",
+      "title": "Agent Skills specification and source",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/agentskills/agentskills",
+          "immutable_url": "https://github.com/agentskills/agentskills/tree/83021e2be457a9b6679148719c1f6074f0ad975e",
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Same standards family as FW-11; no independent implementation claim.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "CT-10",
+      "priority": "A",
+      "category": "Context engineering",
+      "original_title": "Beyond Token Savings: Context Compression",
+      "title": "Beyond Token Savings: A Systematic Study of Context Compression in LLM Agents",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://arxiv.org/abs/2609.32961",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Controlled compaction policy analysis; latency/cost not equivalent to tokens.",
+      "inspection": {
+        "url": "https://arxiv.org/html/2609.32961",
+        "locator": "Abstract, §3 and §4 framing",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F11",
+        "F16"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "CT-11",
+      "priority": "A",
+      "category": "Context engineering",
+      "original_title": "Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents",
+      "title": "Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://arxiv.org/abs/2609.30725",
+          "immutable_url": "https://arxiv.org/abs/2609.30725v3",
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "deep_core_review",
+      "rationale": "Trajectory-level inefficiency, held-out interventions and amortized synthesis cost.",
+      "inspection": {
+        "url": "https://arxiv.org/html/2609.30725v3",
+        "locator": "§§2–4,6; Tables 3–4; Appendix A.4.2; v3",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F11",
+        "F16"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "CT-12",
+      "priority": "A",
+      "category": "Context engineering",
+      "original_title": "CompactionBench",
+      "title": "Benchmarking Long-Horizon Agent Context Compaction with CompactionBench",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/CompactionBench_preprint.pdf",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Production-scale traces and proposed compaction benchmark; no raw traces or replication.",
+      "inspection": {
+        "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/CompactionBench_preprint.pdf",
+        "locator": "p.1 abstract and introduction (page rendered); October 2026 preprint",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F11"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "FW-01",
+      "priority": "A",
+      "category": "Frameworks",
+      "original_title": "Superpowers",
+      "title": "Superpowers",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/obra/superpowers",
+          "immutable_url": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7",
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Pinned workflow description (design, plan, TDD, subagents); not actual eval.",
+      "inspection": {
+        "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md",
+        "locator": "How it works; blob c5bb59fdaf17ba154e803c549cd71a73ef36c24b",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F14"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "FW-02",
+      "priority": "A",
+      "category": "Frameworks",
+      "original_title": "OpenSpec",
+      "title": "OpenSpec",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/Fission-AI/OpenSpec",
+          "immutable_url": "https://github.com/Fission-AI/OpenSpec/tree/5ef1c351f2e66fff6a15a39d61b352746afd57b0",
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Persistent spec delta pattern, brownfield intent; no efficacy test.",
+      "inspection": {
+        "url": "https://github.com/Fission-AI/OpenSpec/blob/5ef1c351f2e66fff6a15a39d61b352746afd57b0/README.md",
+        "locator": "Philosophy, example change workflow; blob 2b0de6a451eada6930a01a7f2cf63d863e5759db",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F14"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "FW-03",
+      "priority": "A",
+      "category": "Frameworks",
+      "original_title": "GitHub Spec Kit",
+      "title": "GitHub Spec Kit",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/github/spec-kit",
+          "immutable_url": "https://github.com/github/spec-kit/tree/e43b5315c06a8ce4ddd0e4b8d992a7498050b4fc",
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Separate entry processes and reusable templates; documented affordance.",
+      "inspection": {
+        "url": "https://github.com/github/spec-kit/blob/e43b5315c06a8ce4ddd0e4b8d992a7498050b4fc/README.md",
+        "locator": "Choose your process, capabilities; blob a4ea4f520add603de250c59f96037f0eb7be46e5",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F14"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "FW-04",
+      "priority": "A",
+      "category": "Frameworks",
+      "original_title": "Mini-SWE-agent",
+      "title": "Mini-SWE-agent",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/SWE-agent/mini-swe-agent",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Current README, not execution; performance claims self-reported.",
+      "inspection": {
+        "url": "https://github.com/SWE-agent/mini-swe-agent/blob/main/README.md",
+        "locator": "Minimal agent description, v2 warning; blob 7db1d82dfa92eaa00adeb10c8681677a9e6ec639",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F10"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "FW-05",
+      "priority": "B",
+      "category": "Frameworks",
+      "original_title": "Aider",
+      "title": "Aider",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/Aider-AI/aider",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Aider mechanism represented by inspected CT-05; entire framework unnecessary.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "FW-06",
+      "priority": "B",
+      "category": "Frameworks",
+      "original_title": "Pi coding agent",
+      "title": "Pi coding agent",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/badlogic/pi-mono",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Redirected repo identity; harness implementation comparison deferred; no claim of equivalence.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "FW-07",
+      "priority": "B",
+      "category": "Frameworks",
+      "original_title": "OpenCode",
+      "title": "OpenCode",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/anomalyco/opencode",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Redirected OpenCode repo; HE-08 compares harness performance without relying on current README claims.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "FW-08",
+      "priority": "B",
+      "category": "Frameworks",
+      "original_title": "OpenHands",
+      "title": "OpenHands",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/OpenHands/OpenHands",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "OpenHands harness appears in EV-10 and HE-08; not independently assessed as framework.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "FW-09",
+      "priority": "A",
+      "category": "Frameworks",
+      "original_title": "OpenAI Codex",
+      "title": "OpenAI Codex",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/openai/codex",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Codex repo; platform-specific implementation beyond this review; HE-01 and EV-02 are targeted source evidence.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "FW-10",
+      "priority": "A",
+      "category": "Frameworks",
+      "original_title": "Anthropic Skills",
+      "title": "Anthropic Skills",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/anthropics/skills",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Third-party skills collection; no blanket adoption or trust inference.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "FW-11",
+      "priority": "A",
+      "category": "Frameworks",
+      "original_title": "Agent Skills standard",
+      "title": "Agent Skills Overview - Agent Skills",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://agentskills.io/",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Format contract; does not establish trust or performance.",
+      "inspection": {
+        "url": "https://agentskills.io/specification",
+        "locator": "Directory and frontmatter format, optional scripts and compatibility",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F04",
+        "F17"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "RS-01",
+      "priority": "A",
+      "category": "Research foundations",
+      "original_title": "From Code Completion to Agentic Development",
+      "title": "From Code Completion to Agentic Development: A Survey of AI Coding Agents, Ecosystems, and Evolving Software Engineering Practice",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://link.springer.com/article/10.1007/s41019-026-00371-9",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Broad survey; targeted empirical studies and documented cases selected instead; no survey conclusions used.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "RS-02",
+      "priority": "A",
+      "category": "Research foundations",
+      "original_title": "From Delegation to Action Approval",
+      "title": "From Delegation to Action Approval: An Exploratory Study of Developers' Practices in Collaborating with AI Coding Agents",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://arxiv.org/abs/2611.10058",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "203-user survey, bounded and observable autonomy; self-report, no causal estimate.",
+      "inspection": {
+        "url": "https://arxiv.org/html/2611.10058v1",
+        "locator": "Abstract/introduction, §6 threats and hypotheses; v1",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F12",
+        "F16"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "RS-03",
+      "priority": "B",
+      "category": "Research foundations",
+      "original_title": "METR November 2026 Capability Update",
+      "title": "METR November 2026 Capability Update",
+      "r1_status": "gated",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "gated",
+          "original_url": "https://metr.substack.com/p/2026-11-20-q4-2026-capability-update",
+          "immutable_url": null,
+          "review_scope": "catalogue screening; no new access claim"
+        }
+      ],
+      "screening_disposition": "access_limited_or_unresolved",
+      "rationale": "R1 access-limited November capability update; EV-09 provides directly read productivity methodology, not replacement current capability evidence.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": [
+        {
+          "artifact_index": 0,
+          "status": "gated",
+          "url": "https://metr.substack.com/p/2026-11-20-q4-2026-capability-update",
+          "limitation": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+        }
+      ]
+    },
+    {
+      "id": "RS-04",
+      "priority": "B",
+      "category": "Research foundations",
+      "original_title": "Anthropic Engineering Publications",
+      "title": "Engineering",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://www.anthropic.com/engineering",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Publication collection; selected relevant Anthropic articles reviewed individually, not whole index.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "RS-05",
+      "priority": "B",
+      "category": "Research foundations",
+      "original_title": "OpenAI Cookbook",
+      "title": "OpenAI Cookbook",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/openai/openai-cookbook",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Broad cookbook repository; no need to inspect unrelated examples.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "CM-01",
+      "priority": "B",
+      "category": "Community evidence",
+      "original_title": "Reducing Codex token usage",
+      "title": "Reducing Codex token usage",
+      "r1_status": "gated",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "gated",
+          "original_url": "https://www.reddit.com/r/codex/comments/1t6iulo/i_cut_codex_token_usage_50_with_one_agentsmd_rule/",
+          "immutable_url": null,
+          "review_scope": "catalogue screening; no new access claim"
+        }
+      ],
+      "screening_disposition": "access_limited_or_unresolved",
+      "rationale": "R1 access-limited token-saving anecdote; no numeric claim adopted; CT-11 directly measures cost patterns.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": [
+        {
+          "artifact_index": 0,
+          "status": "gated",
+          "url": "https://www.reddit.com/r/codex/comments/1t6iulo/i_cut_codex_token_usage_50_with_one_agentsmd_rule/",
+          "limitation": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+        }
+      ]
+    },
+    {
+      "id": "CM-02",
+      "priority": "B",
+      "category": "Community evidence",
+      "original_title": "Lightweight orchestration and scoped subagents",
+      "title": "Lightweight orchestration and scoped subagents",
+      "r1_status": "gated",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "gated",
+          "original_url": "https://www.reddit.com/r/codex/comments/1vcrwsi/for_those_who_dont_know_how_to_set_up_sol/",
+          "immutable_url": null,
+          "review_scope": "catalogue screening; no new access claim"
+        }
+      ],
+      "screening_disposition": "access_limited_or_unresolved",
+      "rationale": "R1 access-limited orchestration anecdote; HE-08 provides matched component evidence.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": [
+        {
+          "artifact_index": 0,
+          "status": "gated",
+          "url": "https://www.reddit.com/r/codex/comments/1vcrwsi/for_those_who_dont_know_how_to_set_up_sol/",
+          "limitation": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+        }
+      ]
+    },
+    {
+      "id": "CM-03",
+      "priority": "B",
+      "category": "Community evidence",
+      "original_title": "OpenAI Harness Engineering discussion",
+      "title": "OpenAI Harness Engineering discussion",
+      "r1_status": "gated",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "gated",
+          "original_url": "https://www.reddit.com/r/codex/comments/1r2pw9q/read_this_or_stay_behind/",
+          "immutable_url": null,
+          "review_scope": "catalogue screening; no new access claim"
+        }
+      ],
+      "screening_disposition": "access_limited_or_unresolved",
+      "rationale": "R1 access-limited discussion of HE-01; cannot establish independent consensus.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": [
+        {
+          "artifact_index": 0,
+          "status": "gated",
+          "url": "https://www.reddit.com/r/codex/comments/1r2pw9q/read_this_or_stay_behind/",
+          "limitation": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+        }
+      ]
+    },
+    {
+      "id": "CM-04",
+      "priority": "B",
+      "category": "Community evidence",
+      "original_title": "Avoiding unnecessary greenfield compatibility work",
+      "title": "Avoiding unnecessary greenfield compatibility work",
+      "r1_status": "gated",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "gated",
+          "original_url": "https://www.reddit.com/r/codex/comments/1uzndrp/a_simple_oneliner_in_agentsmd_saved_me_20k_lines/",
+          "immutable_url": null,
+          "review_scope": "catalogue screening; no new access claim"
+        }
+      ],
+      "screening_disposition": "access_limited_or_unresolved",
+      "rationale": "R1 access-limited anecdote about compatibility/line count; no quantitative inference.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": [
+        {
+          "artifact_index": 0,
+          "status": "gated",
+          "url": "https://www.reddit.com/r/codex/comments/1uzndrp/a_simple_oneliner_in_agentsmd_saved_me_20k_lines/",
+          "limitation": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+        }
+      ]
+    },
+    {
+      "id": "CM-05",
+      "priority": "B",
+      "category": "Community evidence",
+      "original_title": "Agent orchestration overhead",
+      "title": "Agent orchestration overhead",
+      "r1_status": "gated",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "gated",
+          "original_url": "https://www.reddit.com/r/codex/comments/1wffvur/codex_system_prompt_still_forces_agents_to_wake/",
+          "immutable_url": null,
+          "review_scope": "catalogue screening; no new access claim"
+        }
+      ],
+      "screening_disposition": "access_limited_or_unresolved",
+      "rationale": "R1 access-limited orchestration overhead discussion; use HE-08/CT-11 instead.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": [
+        {
+          "artifact_index": 0,
+          "status": "gated",
+          "url": "https://www.reddit.com/r/codex/comments/1wffvur/codex_system_prompt_still_forces_agents_to_wake/",
+          "limitation": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+        }
+      ]
+    },
+    {
+      "id": "CM-06",
+      "priority": "B",
+      "category": "Community evidence",
+      "original_title": "PROMPT.md and STATE.md",
+      "title": "PROMPT.md and STATE.md",
+      "r1_status": "gated",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "gated",
+          "original_url": "https://www.reddit.com/r/codex/comments/1vw6po6/a_simple_trick_that_made_long_ai_agent_tasks_way/",
+          "immutable_url": null,
+          "review_scope": "catalogue screening; no new access claim"
+        }
+      ],
+      "screening_disposition": "access_limited_or_unresolved",
+      "rationale": "R1 access-limited state-file anecdote; HE-04 documents a continuity approach.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": [
+        {
+          "artifact_index": 0,
+          "status": "gated",
+          "url": "https://www.reddit.com/r/codex/comments/1vw6po6/a_simple_trick_that_made_long_ai_agent_tasks_way/",
+          "limitation": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+        }
+      ]
+    },
+    {
+      "id": "CM-07",
+      "priority": "B",
+      "category": "Community evidence",
+      "original_title": "Measuring instruction-file sizes",
+      "title": "Measuring instruction-file sizes",
+      "r1_status": "gated",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "gated",
+          "original_url": "https://www.reddit.com/r/codex/comments/1xxx2lx/codex_silently_stops_loading_agentsmd_at_32_kib_i/",
+          "immutable_url": null,
+          "review_scope": "catalogue screening; no new access claim"
+        }
+      ],
+      "screening_disposition": "access_limited_or_unresolved",
+      "rationale": "R1 access-limited instruction-size claim; no platform limit asserted.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": [
+        {
+          "artifact_index": 0,
+          "status": "gated",
+          "url": "https://www.reddit.com/r/codex/comments/1xxx2lx/codex_silently_stops_loading_agentsmd_at_32_kib_i/",
+          "limitation": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+        }
+      ]
+    },
+    {
+      "id": "CM-08",
+      "priority": "B",
+      "category": "Community evidence",
+      "original_title": "Managing repository instructions",
+      "title": "Managing repository instructions",
+      "r1_status": "gated",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "gated",
+          "original_url": "https://www.reddit.com/r/codex/comments/1t248sh/managing_your_agentsmd/",
+          "immutable_url": null,
+          "review_scope": "catalogue screening; no new access claim"
+        }
+      ],
+      "screening_disposition": "access_limited_or_unresolved",
+      "rationale": "R1 access-limited instruction maintenance discussion; CT-04 provides observed divergence.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": [
+        {
+          "artifact_index": 0,
+          "status": "gated",
+          "url": "https://www.reddit.com/r/codex/comments/1t248sh/managing_your_agentsmd/",
+          "limitation": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+        }
+      ]
+    },
+    {
+      "id": "CM-09",
+      "priority": "B",
+      "category": "Community evidence",
+      "original_title": "Preventing agent overengineering",
+      "title": "Preventing agent overengineering",
+      "r1_status": "gated",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "gated",
+          "original_url": "https://www.reddit.com/r/codex/comments/1v5dn0i/what_prompts_or_agentsmd_rules_keep_codex_from/",
+          "immutable_url": null,
+          "review_scope": "catalogue screening; no new access claim"
+        }
+      ],
+      "screening_disposition": "access_limited_or_unresolved",
+      "rationale": "R1 access-limited overengineering discussion; no consensus claim.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": [
+        {
+          "artifact_index": 0,
+          "status": "gated",
+          "url": "https://www.reddit.com/r/codex/comments/1v5dn0i/what_prompts_or_agentsmd_rules_keep_codex_from/",
+          "limitation": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+        }
+      ]
+    },
+    {
+      "id": "CM-10",
+      "priority": "B",
+      "category": "Community evidence",
+      "original_title": "Proportional context retrieval and validation",
+      "title": "Proportional context retrieval and validation",
+      "r1_status": "gated",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "gated",
+          "original_url": "https://www.reddit.com/r/codex/comments/1w1j1qi/could_an_agentsmd_file_actually_reduce_codex/",
+          "immutable_url": null,
+          "review_scope": "catalogue screening; no new access claim"
+        }
+      ],
+      "screening_disposition": "access_limited_or_unresolved",
+      "rationale": "R1 access-limited retrieval-cost discussion; CT-11 stronger direct evidence.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": [
+        {
+          "artifact_index": 0,
+          "status": "gated",
+          "url": "https://www.reddit.com/r/codex/comments/1w1j1qi/could_an_agentsmd_file_actually_reduce_codex/",
+          "limitation": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+        }
+      ]
+    },
+    {
+      "id": "CM-11",
+      "priority": "B",
+      "category": "Community evidence",
+      "original_title": "Codex Workflow",
+      "title": "Codex Workflow",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/viettran-edgeAI/codex_workflow",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Community workflow repo; overlaps CE-02 and pinned FW-01–03; not separately adopted or audited.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "CM-12",
+      "priority": "B",
+      "category": "Community evidence",
+      "original_title": "Comparative skill evaluation across models",
+      "title": "Anthropic, OpenAI, or Cursor model for your agent skills? 7 learnings from running 880 evals (including Opus 4.7)",
+      "r1_status": "partial",
+      "artifact_count": 2,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "gated",
+          "original_url": "https://www.reddit.com/r/ClaudeAI/comments/1srpv7c/tested_9_models_with_and_without_agent_skills/",
+          "immutable_url": null,
+          "review_scope": "catalogue screening; no new access claim"
+        },
+        {
+          "artifact_index": 1,
+          "r1_status": "verified_reference",
+          "original_url": "https://tessl.io/blog/anthropic-openai-or-cursor-model-for-your-agent-skills-7-learnings-from-running-880-evals-including-opus-47/",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "access_limited_or_unresolved",
+      "rationale": "Reddit artifact access-limited; accompanying Tessl vendor evaluation reference available in R1 but not inspected in R2; no claim used.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": [
+        {
+          "artifact_index": 0,
+          "status": "gated",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1srpv7c/tested_9_models_with_and_without_agent_skills/",
+          "limitation": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+        }
+      ]
+    },
+    {
+      "id": "CM-13",
+      "priority": "B",
+      "category": "Community evidence",
+      "original_title": "November community-selected Codex skills",
+      "title": "November community-selected Codex skills",
+      "r1_status": "gated",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "gated",
+          "original_url": "https://www.reddit.com/r/codex/comments/1xwbaex/my_10_favorite_codex_skills_of_this_week_drop/",
+          "immutable_url": null,
+          "review_scope": "catalogue screening; no new access claim"
+        }
+      ],
+      "screening_disposition": "access_limited_or_unresolved",
+      "rationale": "R1 access-limited community-selected skills; popularity not efficacy.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": [
+        {
+          "artifact_index": 0,
+          "status": "gated",
+          "url": "https://www.reddit.com/r/codex/comments/1xwbaex/my_10_favorite_codex_skills_of_this_week_drop/",
+          "limitation": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+        }
+      ]
+    },
+    {
+      "id": "BM-01",
+      "priority": "A",
+      "category": "Benchmarks",
+      "original_title": "Harbor",
+      "title": "Harbor: A framework for evaluating and optimizing agents and models in container environments",
+      "r1_status": "verified_reference",
+      "artifact_count": 2,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/harbor-framework/harbor",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        },
+        {
+          "artifact_index": 1,
+          "r1_status": "verified_reference",
+          "original_url": "https://doi.org/10.5281/zenodo.20953922",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Benchmark framework description; companion archive not independently reviewed.",
+      "inspection": {
+        "url": "https://github.com/harbor-framework/harbor/blob/main/README.md",
+        "locator": "Purpose and versioned dataset invocation; blob 320dd4ed967c7583936783b19bed54b44f1330e9",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F15"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "BM-02",
+      "priority": "A",
+      "category": "Benchmarks",
+      "original_title": "Terminal-Bench",
+      "title": "Terminal-Bench",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/harbor-framework/terminal-bench/releases",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Terminal-Bench release index; HE-06 and CT-10 name different benchmark versions; no release claims or dataset comparison.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "BM-03",
+      "priority": "A",
+      "category": "Benchmarks",
+      "original_title": "SWE-bench Pro V2",
+      "title": "ScaleAI/SWE-bench_Pro · Datasets at Hugging Face",
+      "r1_status": "verified_reference",
+      "artifact_count": 2,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/scaleapi/SWE-bench_Pro-os/tree/main/v2",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        },
+        {
+          "artifact_index": 1,
+          "r1_status": "verified_reference",
+          "original_url": "https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "SWE-bench Pro v2 repo and dataset references; HE-08/CT-11 use reported Pro subsets; no claim about latest v2 comparability.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "BM-04",
+      "priority": "A",
+      "category": "Benchmarks",
+      "original_title": "SWE-bench-Live",
+      "title": "SWE-bench-Live",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/microsoft/SWE-bench-Live",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Continuously updated benchmark design; no dataset or grader execution.",
+      "inspection": {
+        "url": "https://github.com/microsoft/SWE-bench-Live/blob/main/README.md",
+        "locator": "Dataset/task creation, languages and environments; blob 4e909ce3d0922dbc02a00c6ccb04426a2d0b040e",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F15"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "BM-05",
+      "priority": "B",
+      "category": "Benchmarks",
+      "original_title": "SWE-rebench",
+      "title": "SWE-rebench",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/SWE-rebench",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Benchmark organization index; no directly relevant comparative intervention selected.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "BM-06",
+      "priority": "B",
+      "category": "Benchmarks",
+      "original_title": "Artificial Analysis Coding Agent Index methodology",
+      "title": "Artificial Analysis Coding Agent Index v2.1 Methodology | Artificial Analysis",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://artificialanalysis.ai/methodology/coding-agents-benchmarking",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "External methodology; heterogeneous task weighting and API pricing.",
+      "inspection": {
+        "url": "https://artificialanalysis.ai/methodology/coding-agents-benchmarking",
+        "locator": "Index v2.1 composition, efficiency metrics and missing telemetry",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F15"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "BM-07",
+      "priority": "A",
+      "category": "Benchmarks",
+      "original_title": "Harness Eval",
+      "title": "Harness Eval",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/natea/harness-eval",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Harness Eval repo; SC-02 reports its use but implementation and reproducibility not independently verified.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "BM-08",
+      "priority": "B",
+      "category": "Benchmarks",
+      "original_title": "Independent Agent Evaluation",
+      "title": "Agent evaluation",
+      "r1_status": "verified_reference",
+      "artifact_count": 2,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/c0ze/agent-evaluation",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        },
+        {
+          "artifact_index": 1,
+          "r1_status": "verified_reference",
+          "original_url": "https://c0ze.github.io/agent-evaluation/",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Independent evaluation project and website; no direct comparable outcomes inspected.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    },
+    {
+      "id": "SC-01",
+      "priority": "A",
+      "category": "Security",
+      "original_title": "OWASP Top 10 for Agentic Applications 2026",
+      "title": "Top 10 For Agentic Applications 2026",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://genai.owasp.org/top-10-for-agentic-applications-2026/",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Normative taxonomy, not incidence or efficacy estimate.",
+      "inspection": {
+        "url": "https://genai.owasp.org/top-10-for-agentic-applications-2026/",
+        "locator": "Published threat category overview",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F17"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "SC-02",
+      "priority": "A",
+      "category": "Security",
+      "original_title": "Scanning the Harness: Configuration Exposures in AI Coding-Agent Supply Chains",
+      "title": "Scanning the Harness: Configuration Exposures in AI Coding-Agent Supply Chains",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://arxiv.org/abs/2609.07360",
+          "immutable_url": "https://arxiv.org/abs/2609.07360v3",
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Static exposure measurements, not realized exploit rates.",
+      "inspection": {
+        "url": "https://arxiv.org/html/2609.07360v3",
+        "locator": "Abstract, study design and §6; v3",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F17"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "SC-03",
+      "priority": "A",
+      "category": "Security",
+      "original_title": "Beyond the Payload: Repository Poisoning",
+      "title": "Beyond the Payload: How User Invocation Shapes Coding Agent Vulnerability to Repository Poisoning",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://aclanthology.org/2026.emnlp-main.932/",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Abstract-only findings on repository poisoning/context; no payload details reproduced.",
+      "inspection": {
+        "url": "https://aclanthology.org/2026.emnlp-main.932/",
+        "locator": "Publisher abstract and proceedings identity",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F18"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "SC-04",
+      "priority": "A",
+      "category": "Security",
+      "original_title": "Coding Agents Propagate Vulnerabilities",
+      "title": "Coding Agents Propagate Vulnerabilities in Code Bases",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://arxiv.org/abs/2611.11455",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Intervention in existing source context; security effects, limited language/task scope.",
+      "inspection": {
+        "url": "https://arxiv.org/html/2611.11455v1",
+        "locator": "Abstract and introduction; v1",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F18"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "SC-05",
+      "priority": "A",
+      "category": "Security",
+      "original_title": "Cisco Skill Scanner",
+      "title": "Cisco Skill Scanner",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/cisco-ai-defense/skill-scanner",
+          "immutable_url": null,
+          "review_scope": "selected source sections; see record inspection scope (not every companion artifact)"
+        }
+      ],
+      "screening_disposition": "targeted_source_review",
+      "rationale": "Documented scanner capabilities, no scanner executed or accuracy independently tested.",
+      "inspection": {
+        "url": "https://github.com/cisco-ai-defense/skill-scanner/blob/main/README.md",
+        "locator": "Detection overview and best-effort warning; blob 623714e2009d4428820fb7a4971568f33439160e",
+        "checked_at": "2026-12-02"
+      },
+      "findings": [
+        "F17"
+      ],
+      "access_gaps": []
+    },
+    {
+      "id": "SC-06",
+      "priority": "B",
+      "category": "Security",
+      "original_title": "Security-first Agent Skills Catalogue",
+      "title": "Security-first Agent Skills Catalogue",
+      "r1_status": "verified_reference",
+      "artifact_count": 1,
+      "artifact_dispositions": [
+        {
+          "artifact_index": 0,
+          "r1_status": "verified_reference",
+          "original_url": "https://github.com/thirtysix/awesome-agent-skills",
+          "immutable_url": null,
+          "review_scope": "catalogue screening only"
+        }
+      ],
+      "screening_disposition": "catalogue_screened_not_deepened",
+      "rationale": "Security catalogue, not a verified safe allowlist; no third-party skill activated.",
+      "inspection": null,
+      "findings": [],
+      "access_gaps": []
+    }
+  ]
+}
