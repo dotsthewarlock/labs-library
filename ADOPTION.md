@@ -1,0 +1,6 @@
+# Optional asset adoption
+Identify the need, discover from CATALOGUE.json, retrieve only relevant source/docs, compare with local needs, select and validate. Choose immutable import (commit/version pinned; verify hosting and isolation), vendor (local copy), adapt/fork (local ownership), reference (pattern), replace or omit. No mandatory framework, UI, workflow or live dependencies; no mass update or automatic overwrite. Query strings do not pin mutable source. Prefer local copies for small static prototypes where appropriate.
+
+Record meaningful asset ID, source repo/commit/path, adopted revision, local path/mode and material deviations in existing project guidance; no tracking of trivial snippets. Before substantial milestones or related defects, assess relevant changes only when beneficial; upgrades require applicable authority and compatibility tests. Adapted copies may diverge. Preserve data and rollback. Public visibility is not license permission for unrelated third-party assets; assess provenance/rights before redistributing.
+
+Example: storage.local-json, source dotsthewarlock/labs@960268338232e6f37ef481fcbbdc1d81b35125d7:shared/storage.js, vendored to project/lib/storage.js; application owns schema/validation. This is illustrative, not an actual adoption. See START-HERE.md and tools/ADOPTION.md.

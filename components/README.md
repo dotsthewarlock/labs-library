@@ -1,0 +1,2 @@
+# Runtime reference components
+Byte-identical copies of Labs shared source (see PROVENANCE.md). storage.js: readLocal/writeLocal/download/backup; browser APIs and localStorage; caller owns keys, schema, error handling and restore. ui.js: DOM helpers, fields, dialogs, icons, copy, formatting; requires browser DOM and matching styles for appearance; CAD locale and Decathlon-oriented glyph names are existing assumptions. Do not call these independently ratified. Vendor/adapt/omit as needed. No imports from the application; no automatic consumer updates.

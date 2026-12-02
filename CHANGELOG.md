@@ -1,0 +1,3 @@
+# Library changelog
+## P1 foundation candidate (no unified version yet)
+Initial independent development workspace. Allowlisted copies from Labs 960268338232e6f37ef481fcbbdc1d81b35125d7: Workflow v1.3 (12 Markdown docs), Toolkit v1.0 (13 source/example files), three existing runtime/design assets as reference. Adds onboarding, catalogue, provenance, adoption/contribution, reference recipe and starter guidance and validation-only CI. No new runtime components or ratification claims; no unified ZIP or Pages deployment. P0 archive stays immutable in Labs. Unified library v1.0.0 reserved for P2. Actual acceptance and source identity are recorded in repository history and the living Labs roadmap.

@@ -1,0 +1,234 @@
+{
+  "schema_version": 1,
+  "stage": "P1 foundation",
+  "assets": [
+    {
+      "id": "workflow.ai-first",
+      "category": "workflow",
+      "description": "Optional AI development lifecycle and adaptive response conventions",
+      "keywords": [
+        "TRAJ",
+        "EVAL",
+        "SPEC",
+        "GO",
+        "authorization",
+        "roadmap"
+      ],
+      "version": "1.3",
+      "maturity": "validated",
+      "source": "workflow/STANDARD.md",
+      "documentation": "workflow/README.md",
+      "interface": "Markdown guidance and prompts",
+      "dependencies": [],
+      "environment": "AI-assisted development; actual platform capabilities",
+      "adoption": [
+        "reference",
+        "vendor",
+        "adapt"
+      ],
+      "evidence": [
+        "https://github.com/dotsthewarlock/labs/actions/runs/46923231533"
+      ],
+      "limitations": "Document validation; no guarantee of model compliance.",
+      "provenance": {
+        "repository": "dotsthewarlock/labs",
+        "commit": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+        "path": "workflow/STANDARD.md"
+      }
+    },
+    {
+      "id": "toolkit.validation",
+      "category": "toolkit",
+      "description": "Static structural and browser regression validation",
+      "keywords": [
+        "Playwright",
+        "Chromium",
+        "package",
+        "version"
+      ],
+      "version": "1.0",
+      "maturity": "validated",
+      "source": "tools/toolkit.py",
+      "documentation": "tools/README.md",
+      "interface": "check/browser/validate/version/package/verify-archive",
+      "dependencies": [
+        "tools/requirements.txt",
+        "Node 22",
+        "Chromium"
+      ],
+      "environment": "Python 3.12; development only",
+      "adoption": [
+        "vendor",
+        "adapt"
+      ],
+      "evidence": [
+        "https://github.com/dotsthewarlock/labs/actions/runs/46747439277"
+      ],
+      "limitations": "Decathlon adapter requires original checkout; example root tools/.",
+      "provenance": {
+        "repository": "dotsthewarlock/labs",
+        "commit": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+        "path": "tools/"
+      }
+    },
+    {
+      "id": "storage.local-json",
+      "category": "component",
+      "description": "Browser JSON persistence and backup transport",
+      "keywords": [
+        "localStorage",
+        "backup",
+        "download"
+      ],
+      "version": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+      "maturity": "reference",
+      "source": "components/storage.js",
+      "documentation": "components/README.md",
+      "interface": "readLocal/writeLocal/download/backup",
+      "dependencies": [],
+      "environment": "Browser DOM/storage; save picker optional",
+      "adoption": [
+        "import",
+        "vendor",
+        "adapt"
+      ],
+      "evidence": [
+        "https://github.com/dotsthewarlock/labs/actions/runs/46747439277"
+      ],
+      "limitations": "Caller owns schema, migration, errors and keys.",
+      "provenance": {
+        "repository": "dotsthewarlock/labs",
+        "commit": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+        "path": "shared/storage.js"
+      }
+    },
+    {
+      "id": "ui.dom-primitives",
+      "category": "component",
+      "description": "DOM helpers, controls, icons and dialogs",
+      "keywords": [
+        "UI",
+        "clipboard",
+        "forms",
+        "progress"
+      ],
+      "version": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+      "maturity": "reference",
+      "source": "components/ui.js",
+      "documentation": "components/README.md",
+      "interface": "Named ES module exports; see source",
+      "dependencies": [],
+      "environment": "Browser DOM, native dialog, clipboard; CSS for presentation",
+      "adoption": [
+        "import",
+        "vendor",
+        "adapt"
+      ],
+      "evidence": [
+        "https://github.com/dotsthewarlock/labs/actions/runs/46747439277"
+      ],
+      "limitations": "CAD formatter, glyph naming and CSS class assumptions.",
+      "provenance": {
+        "repository": "dotsthewarlock/labs",
+        "commit": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+        "path": "shared/ui.js"
+      }
+    },
+    {
+      "id": "design.m3-foundation",
+      "category": "design",
+      "description": "Optional M3-inspired styling and responsive layout",
+      "keywords": [
+        "CSS",
+        "theme",
+        "dialog",
+        "responsive"
+      ],
+      "version": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+      "maturity": "reference",
+      "source": "design/m3.css",
+      "documentation": "design/README.md",
+      "interface": "CSS tokens and classes",
+      "dependencies": [],
+      "environment": "Modern browser",
+      "adoption": [
+        "reference",
+        "vendor",
+        "adapt"
+      ],
+      "evidence": [
+        "https://github.com/dotsthewarlock/labs/actions/runs/46747439277"
+      ],
+      "limitations": "Global styles and application-derived layouts.",
+      "provenance": {
+        "repository": "dotsthewarlock/labs",
+        "commit": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+        "path": "shared/m3.css"
+      }
+    },
+    {
+      "id": "recipe.local-first",
+      "category": "recipe",
+      "description": "Local-first validated import/persistence/recovery pattern",
+      "keywords": [
+        "workspace",
+        "backup",
+        "restore"
+      ],
+      "version": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+      "maturity": "reference",
+      "source": "recipes/local-first.md",
+      "documentation": "recipes/README.md",
+      "interface": "Documented pattern",
+      "dependencies": [],
+      "environment": "Browser local-first applications where appropriate",
+      "adoption": [
+        "reference",
+        "adapt"
+      ],
+      "evidence": [
+        "https://github.com/dotsthewarlock/labs/actions/runs/46747439277"
+      ],
+      "limitations": "Domain schema and application workflow not generalized.",
+      "provenance": {
+        "repository": "dotsthewarlock/labs",
+        "commit": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+        "path": "decathlon/"
+      }
+    },
+    {
+      "id": "starter.static-example",
+      "category": "starter",
+      "description": "Minimal existing static toolkit example",
+      "keywords": [
+        "HTML",
+        "ES modules",
+        "test"
+      ],
+      "version": "1.0",
+      "maturity": "validated",
+      "source": "tools/example/index.html",
+      "documentation": "starters/README.md",
+      "interface": "Example entry and regression page",
+      "dependencies": [
+        "tools/example/app.js",
+        "tools/example/tests.js"
+      ],
+      "environment": "Modern browser; toolkit for tests",
+      "adoption": [
+        "reference",
+        "vendor",
+        "adapt"
+      ],
+      "evidence": [
+        "https://github.com/dotsthewarlock/labs/actions/runs/46747439277"
+      ],
+      "limitations": "Not a complete local-first starter.",
+      "provenance": {
+        "repository": "dotsthewarlock/labs",
+        "commit": "960268338232e6f37ef481fcbbdc1d81b35125d7",
+        "path": "tools/example/"
+      }
+    }
+  ]
+}

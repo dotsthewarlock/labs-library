@@ -1,0 +1,2 @@
+# Optional design foundation
+m3.css copied byte-for-byte from Labs shared CSS. Includes light/dark tokens, typography, buttons/forms/cards/dialogs, responsive drawer/inspection layout and interaction classes. Global body/main/heading rules and layout assumptions may conflict with a receiving app. Use as reference or adapt; M3 is not mandatory. Pair with compatible markup or UI helpers only where useful. No standalone cross-project design ratification.

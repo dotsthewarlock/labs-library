@@ -1,0 +1,12 @@
+# Workflow rationale and improvement roadmap
+The methodology combines the observed Decathlon development cycle with the user-supplied Master Architect Response & Handshake Standard (communication and coordination only). The original source is not required to operate this adapted package. Core ideas adopted: intent awareness, outcome-first evidence, scoped autonomy, explicit approval boundaries, durable records, proportional review, optional NEW/RESUME handoffs, closure/ownership and interactive next actions. Formal multi-role topology, timestamps, dispatch trackers and extra infrastructure are optional, not defaults.
+
+## Why it works
+Evidence plus source inspection reduces speculative designs. Design acceptance separates desired outcome from engineering details. Planning establishes risk, scope, tests and authority. Autonomous bounded execution removes approval interruptions while mandatory gates protect safety. Coherent publication and verified acceptance reduce rework. Small modules and stable contracts reduce AI context and retrieval cost. Technology, roles, data and release constraints remain project-specific.
+
+## Current direction
+Toolkit v1.0 addresses initial verification harness priority; evidence in ROADMAP.md. LIBRARY-CHARTER.md and ROADMAP.md define evolved direction and current phased plan.
+## Superseded proposals
+Single shared app repo -> independent library plus incubator; mandatory inheritance/common M3 -> optional selective adoption; permanent branches -> project folders/repos; automatic rebasing -> deliberate compatibility-aware adoption; binary prerequisite -> outcome-aware reporting; review solely through EVAL -> TRAJ plus implicit self-check; generic copy label -> explicit attachment/manual routing; fixed sequence -> roadmap-derived eligible default. Discussions were not implementation.
+## Efficiency and portability
+Measure milestone effort/time, repeat retrieval, rework, unnecessary approvals, escaped defects, recovery and context needed to resume. Catalogue then targeted source, reuse immutable evidence, prefer decision deltas. No quantified multi-project improvement claimed. Keep self-check implicit when aligned. STANDARD.md single behavior map, local profile and proportional gates. Receiving projects may deviate; project-specific profiles/case are examples. v1.2 separated EVAL/SPEC/GO; v1.3 extends rather than removes explicit authority. Documentary fixtures cannot guarantee actual model responses.

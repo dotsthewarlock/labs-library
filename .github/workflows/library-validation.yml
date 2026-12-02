@@ -1,0 +1,55 @@
+name: Library foundation validation
+on:
+  push:
+    branches: ['library-*']
+    paths: ['tools/**', 'components/**', 'design/**', 'workflow/**', 'recipes/**', 'starters/**', 'CATALOGUE.json', 'PROVENANCE.md', '.github/workflows/library-validation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate catalogue and provenance
+        run: |
+          python - <<'PY'
+          import json, pathlib, re, subprocess
+          root=pathlib.Path('.').resolve()
+          assets=json.loads((root/'CATALOGUE.json').read_text())['assets']
+          assert len(assets)==7 and len({a['id'] for a in assets})==7
+          for a in assets:
+              assert all(a.get(k) for k in ('id','category','version','maturity','source','documentation','interface','environment','adoption','evidence','limitations','provenance'))
+              for v in (a['source'],a['documentation']):
+                  p=(root/v).resolve()
+                  assert p.is_relative_to(root) and p.is_file(),v
+              assert a['maturity'] in ('candidate','reference','validated','ratified','deprecated')
+          rows=re.findall(r'^\| (\S+) \| (\S+) \| ([a-f0-9]{40}) \| (\d+) \|$', (root/'PROVENANCE.md').read_text(),re.M)
+          assert len(rows)==28
+          for source,dest,sha,size in rows:
+              p=(root/dest).resolve()
+              assert p.is_relative_to(root) and p.stat().st_size==int(size),dest
+              assert subprocess.check_output(['git','hash-object',str(p)],text=True).strip()==sha,dest
+          print('PASS catalogue: 7 entries; provenance: 28 byte-identical files')
+          PY
+      - run: python -m pip install -r tools/requirements.txt
+      - run: python -m playwright install --with-deps chromium
+      - name: Validate isolated independent toolkit example
+        run: |
+          mkdir -p /tmp/library-adopt
+          cp -r tools/. /tmp/library-adopt/
+          cd /tmp/library-adopt
+          python toolkit.py validate example --root . --screenshots /tmp/library-smoke
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: library-synthetic-smoke
+          path: /tmp/library-smoke
+          if-no-files-found: ignore

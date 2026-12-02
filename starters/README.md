@@ -1,0 +1,2 @@
+# Optional starter references
+[Toolkit example](../tools/example/index.html) is the existing minimal static test example (HTML/ES modules); use or adapt only when suitable. [Toolkit instructions](../tools/README.md) and [adoption](../tools/ADOPTION.md). From library root, `python tools/toolkit.py validate example --root tools` after installing the pinned development environment. The example demonstrates the toolkit contract, not a full local-first app. No new starter until separately authorized P4.
