@@ -41,3 +41,18 @@ P1 verified foundation: https://github.com/dotsthewarlock/labs-library/tree/79f9
 - workflow/LABS-PROFILE.md
 - workflow/ROADMAP.md
 Published canonical ownership is not transferred in P2a. No changes to existing Labs or historical standalone archives. No new license is granted.
+
+## P2c living guidance delta
+The v1.0.0 manifest and archive identify immutable package-source 9c54ff5c9417683a7a0fae853b8066c4d6378bf1 and release 2423cf26fbc842e2666c47fcc01fc0b242e2caf5. P2b verified Pages run 46927869564 and user-reported live download, with independently verified ZIP checksum b14c7b45ce052b8316ace6ce2e384ee6c93a0dff5621c1e417b43d88defaf4ae. The following allowlisted Markdown paths intentionally differ from the v1.0.0 package-source in P2c; original hashes remain in MANIFEST.json and P1 table. All other packaged source files, toolkit, runtime reference components and archives remain unchanged. Site/validation CI are living repository infrastructure outside the package. No new archive or license.
+- AGENTS.md
+- CHANGELOG.md
+- PROVENANCE.md
+- README.md
+- workflow/GPT-INSTRUCTIONS.md
+- workflow/LABS-PROFILE.md
+- workflow/LIBRARY-CHARTER.md
+- workflow/PROMPTS.md
+- workflow/README.md
+- workflow/RELEASE-CHECKLIST.md
+- workflow/ROADMAP.md
+- workflow/STANDARD.md

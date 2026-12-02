@@ -29,9 +29,13 @@ jobs:
             python - <<'PY'
           import json,pathlib,subprocess
           m=json.load(open("MANIFEST.json"))
+          allowed=set(["AGENTS.md","CHANGELOG.md","PROVENANCE.md","README.md","workflow/GPT-INSTRUCTIONS.md","workflow/LABS-PROFILE.md","workflow/LIBRARY-CHARTER.md","workflow/PROMPTS.md","workflow/README.md","workflow/RELEASE-CHECKLIST.md","workflow/ROADMAP.md","workflow/STANDARD.md"])
+          changed=set()
           for a in m["files"]:
-              assert pathlib.Path(a["path"]).read_bytes()==subprocess.check_output(["git","show",m["package_source_commit"]+":"+a["path"]]),a["path"]
-          print("PASS committed source correspondence",len(m["files"]))
+              if pathlib.Path(a["path"]).read_bytes()!=subprocess.check_output(["git","show",m["package_source_commit"]+":"+a["path"]]):
+                  changed.add(a["path"])
+          assert changed==allowed,(changed,allowed)
+          print("PASS immutable archive correspondence; living doc delta",len(changed),"protected",len(m["files"])-len(changed))
           PY
           else
             SOURCE=$(git rev-parse HEAD)
@@ -56,6 +60,18 @@ jobs:
           python tools/toolkit.py validate example --root tools --screenshots /tmp/library-smoke
       - name: Resource page browser navigation and download
         run: python release/check_site.py /tmp/library-site
+      - uses: actions/checkout@v4
+        with:
+          repository: dotsthewarlock/labs
+          ref: '9e3d1c4a4a78b920d7e7767b8deffc8cf3f80755'
+          path: compat-checkout
+          persist-credentials: false
+      - name: Validate compatibility resource navigation
+        run: |
+          mkdir -p /tmp/library-site/labs
+          cp -r compat-checkout/workflow compat-checkout/shared /tmp/library-site/labs/
+          cp compat-checkout/index.html /tmp/library-site/labs/
+          python release/check_compat.py /tmp/library-site
       - name: Export verified public source-stage package
         if: success()
         run: |

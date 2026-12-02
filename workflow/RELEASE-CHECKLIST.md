@@ -57,3 +57,5 @@ Review against STANDARD.md and PROMPTS.md; documentary fixtures do not guarantee
 - [ ] Canonical behavior map unique; active references/version consistent; historical case retained.
 - [ ] New archive matches included source byte-for-byte, CRC/SHA-256, extraction/readability and links verified; old archives unchanged.
 - [ ] Library release: stable IDs/provenance/maturity, compatibility, allowlist, clean independent adoption, immutable version and current link, actual served bytes; no private data or bundled dependencies. Separate publication and operational acceptance.
+
+- [ ] Action-oriented closure: exact required task and owner, actionable direct link or supported assistance control, sufficient completion evidence, AI next action, contextual functional panel and flexible recovery; no redundant confirmation or unsupported navigation. Distinguish living guidance from immutable release snapshot.

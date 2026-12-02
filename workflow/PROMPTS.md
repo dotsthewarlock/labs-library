@@ -45,3 +45,6 @@ STANDARD.md owns transition map. Templates are not consent; fill actual referenc
 - Checkpoint: GO - Resume [checkpoint] within unchanged explicit authority. Verify baseline first.
 - Verified milestone: choose actual next roadmap action, no repeated GO. DONE only verified scope.
 See RELEASE-CHECKLIST.md for scenario matrix. Switch intent updates exact heading/authority/destination/preview/action while shared context persists. Selection/edit/preview/copy never authorize or dispatch.
+
+## Action-oriented closure example
+User action: Open [exact settings URL], select [configuration], save; sufficient evidence [actual setting/outcome]. AI action: verify [authoritative evidence] and recommend next eligible intent. Attach evidence only when needed. Use one direct assistance link and adjacent outcome-aware follow-up; no GO until affected gate satisfied. If no intervention, show next authorization or read-only action and owner. See STANDARD.md for authoritative contract.

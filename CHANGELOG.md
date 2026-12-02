@@ -1,4 +1,7 @@
 # Library changelog
+## P2c — living documentation and ownership (post-v1.0.0 snapshot)
+Canonical ownership follows verified Pages release and downloaded archive evidence. Reconciles living roadmap, compatibility links, and v1.3 action-oriented closing summary (owner, task, direct link, sufficient evidence, contextual controls, recovery). Core behavior and all archive bytes remain unchanged. These living refinements are not packaged into v1.0.0; next version may include them under separate authority.
+
 ## v1.0.0 — P2a unified distribution
 Deterministic explicit allowlist, manifest, internal and external SHA-256, immutable unified ZIP and static resource page. Reconciles active library ownership/status guidance without changing Workflow v1.3 behavior, Toolkit v1.0 or runtime reference assets. Seven existing catalogue entries retain maturity; P1 evidence added for toolkit/example. Pages and published canonical cutover remain separately verified P2b/P2c gates. No application refactor or new asset ratification.
 
