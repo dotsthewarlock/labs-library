@@ -21,13 +21,13 @@
           "record_id": "CT-02",
           "url": "https://arxiv.org/html/2602.11988v3",
           "locator": "Archived PDF pp. 5–7, 11; §§3–5; Tables 2–3, Fig. 3; exact v3",
-          "inspection": "deep",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "deep"
         }
       ],
       "reported_evidence": "On SWE-bench Lite (300 tasks, 11 Python repos) and CTXbench (138 tasks, 12 repos), LLM-generated files reduced average resolution by 0.5 and 2 points respectively (p=.87/.37), while inference costs rose 20% and 23%. Developer files improved CTXbench by 2.4 points versus none (p=.21), and outperformed generated ones (p=.038).",
       "study_design": "Four model-agent configurations, matched none/generated/developer settings; one completion per agent-instance-condition; test-based outcomes.",
-      "evidence_strength": "moderate",
+      "evidence_strength": "limited",
       "limitations": "Python-centric, single sampled run per cell; failure to reject is not proof of zero effect; no long-horizon governance, continuity, security or human-time outcome.",
       "reproducibility": {
         "assessment": "Partial: explicit datasets/configurations and tables; no independent rerun; exact model/environment access needed.",
@@ -40,7 +40,8 @@
         "F02",
         "F03",
         "F04"
-      ]
+      ],
+      "evidence_strength_prior": "moderate"
     },
     {
       "id": "F02",
@@ -53,13 +54,13 @@
           "record_id": "CT-03",
           "url": "https://arxiv.org/html/2607.27250v1",
           "locator": "Archived PDF §§3–6, Table 1, limitations, appendix C; exact v1",
-          "inspection": "deep",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "deep"
         }
       ],
       "reported_evidence": "In 288 evaluated runs (291 total) over three Python repos, Claude (15 tasks) pass rates 53.3/55.6/55.6% and Codex (17 tasks) 58.8/56.9/52.9% for none/always/selective. No detectable strategy effect; Claude selective cache creation and one repo's full-suite test behavior were narrow process effects.",
       "study_design": "Three conditions, three repeats per evaluated task/condition, gold PR tests, task-clustered analysis and separate probe.",
-      "evidence_strength": "moderate",
+      "evidence_strength": "limited",
       "limitations": "Small 15–17 task clusters, MDE >30 pp; descriptive 10–15 pp equivalence not powered; selective wiki larger for two repos; injection channel differs between agents.",
       "reproducibility": {
         "assessment": "Partial: authors report harness and dataset release; no execution or dataset audit.",
@@ -71,7 +72,8 @@
       "contradiction_links": [
         "F01",
         "F03"
-      ]
+      ],
+      "evidence_strength_prior": "moderate"
     },
     {
       "id": "F03",
@@ -84,8 +86,8 @@
           "record_id": "CT-01",
           "url": "https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals",
           "locator": "Hardened eval suite, results, context bloat sections; 2026-01-27",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         }
       ],
       "reported_evidence": "Vendor Next.js 16 evaluations report 53% pass without docs, 53% with default skill, 79% with explicit skill prompt, 100% with embedded docs index. Index compressed from 40KB to 8KB while retaining pass rate.",
@@ -102,7 +104,8 @@
       "contradiction_links": [
         "F01",
         "F02"
-      ]
+      ],
+      "evidence_strength_prior": "limited"
     },
     {
       "id": "F04",
@@ -117,27 +120,27 @@
           "record_id": "CT-04",
           "url": "https://arxiv.org/html/2611.02383v2",
           "locator": "Abstract and §§3,7,9 outline; v2",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "CT-08",
           "url": "https://agents.md/",
           "locator": "Format purpose and agent portability documentation",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "FW-11",
           "url": "https://agentskills.io/specification",
           "locator": "Directory and frontmatter format, optional scripts and compatibility",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         }
       ],
       "reported_evidence": "CT-04 mines 3,387 files from 1,000 repositories: 16.1% of 386 manually examined matching-section pairs diverge; 19.4% of 278 generated category instances fully preserve developer intent. AGENTS.md and Agent Skills describe portable formats, not observed compliance.",
       "study_design": "Repository mining and exploratory instruction-generation assessment; separate normative format documentation.",
-      "evidence_strength": "moderate",
+      "evidence_strength": "limited",
       "limitations": "Popularity cohorts, manually sampled sections, structural/category and text alignment proxies; no downstream correctness evaluation. Client support and precedence vary.",
       "reproducibility": {
         "assessment": "Partial: CT-04 reports replication package; format docs directly readable; no independent mining or client tests.",
@@ -149,7 +152,8 @@
       "contradiction_links": [
         "F01",
         "F07"
-      ]
+      ],
+      "evidence_strength_prior": "moderate"
     },
     {
       "id": "F05",
@@ -162,13 +166,13 @@
           "record_id": "EV-10",
           "url": "https://arxiv.org/html/2602.12670v4",
           "locator": "Archived v4 PDF abstract, §§3–6.1, Table 2, Appendix F/I; pinned subset only LICENSE + pyproject.toml",
-          "inspection": "deep",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "deep"
         }
       ],
       "reported_evidence": "Latest v4 paired aggregate covers 87 tasks, eight domains and 18 model-harness configurations: mean 33.9% without versus 50.5% curated skills (+16.6 pp; configuration gains +4.1 to +25.7). Focused bundles often outperform exhaustive ones.",
       "study_design": "Matched conditions, deterministic verifiers, fixed 87×3 trial frame per Table 2 cell; coverage disclosed in Appendix I.",
-      "evidence_strength": "moderate",
+      "evidence_strength": "limited",
       "limitations": "Curated expertise-heavy tasks, terminal containers; length-matched control absent, contamination and harness interactions possible; task-level harm can occur. R1 subset does not contain graders.",
       "reproducibility": {
         "assessment": "Partial: full paper and two-file pinned subset inspected; dataset/trials not independently replayed; Appendix I coverage matters.",
@@ -180,7 +184,8 @@
       "contradiction_links": [
         "F06",
         "F08"
-      ]
+      ],
+      "evidence_strength_prior": "moderate"
     },
     {
       "id": "F06",
@@ -193,13 +198,13 @@
           "record_id": "EV-12",
           "url": "https://arxiv.org/html/2611.33943v2",
           "locator": "§§II–VII, Tables/held-out tests and grader audit; v2",
-          "inspection": "deep",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "deep"
         }
       ],
       "reported_evidence": "Reanalysis of 8,769 trials across 1,531 paired cells found hidden grading conventions, baseline built-in skill differences and unstable apparent losses. At 10% FDR across 83 observed tasks, 30 significant gains and no significant losses; apparent-loss cells still average -6.9 pp on held-out trials. High-baseline selected losses largely disappear on holdout.",
       "study_design": "Independent frozen-source audit, timeout-as-failure analysis, within-cell permutation, held-out trial scoring.",
-      "evidence_strength": "moderate",
+      "evidence_strength": "limited",
       "limitations": "Different earlier snapshots from v4; three trials per condition often insufficient, low power for small harm; three grading-gap tasks contribute ~17% of summed lift, not a proven adjustment to the final v4 estimate.",
       "reproducibility": {
         "assessment": "Partial: released tables/audit ledger/scripts reported; no independent replay or full grader inspection; reference only due to IEEE notice.",
@@ -211,7 +216,8 @@
       "contradiction_links": [
         "F05",
         "F08"
-      ]
+      ],
+      "evidence_strength_prior": "moderate"
     },
     {
       "id": "F07",
@@ -226,27 +232,27 @@
           "record_id": "EV-07",
           "url": "https://arxiv.org/html/2611.13709v1",
           "locator": "§§3.3–3.5, 4.3,6; v1",
-          "inspection": "deep",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "deep"
         },
         {
           "record_id": "EV-01",
           "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
           "locator": "Evaluation structure, grader types, capability vs regression evals; 2026-01-09",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "EV-02",
           "url": "https://developers.openai.com/blog/eval-skills",
           "locator": "Minimal runner and trace-based checks; inspected example",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         }
       ],
       "reported_evidence": "EV-07 reports mean per-instruction compliance 59.8% among 2,053 evaluated instructions; 54.4% always followed, 37.3% never followed in applicable commits. EV-01 distinguishes code/model/human graders; EV-02 demonstrates checking tool events and resulting files from saved traces.",
       "study_design": "Observational commit-context linkage and generated measurement proxies with calibration; two vendor methodological examples.",
-      "evidence_strength": "moderate",
+      "evidence_strength": "limited",
       "limitations": "Median three applicable commits, 26.3% only one; no counterfactual; optimistic compliance proxy and limited to observable instructions; not an estimate of approval or tool-call violations.",
       "reproducibility": {
         "assessment": "Partial: methods and examples accessible; no actual Labs trace eval or replay.",
@@ -258,7 +264,8 @@
       "contradiction_links": [
         "F04",
         "F12"
-      ]
+      ],
+      "evidence_strength_prior": "moderate"
     },
     {
       "id": "F08",
@@ -272,20 +279,20 @@
           "record_id": "EV-11",
           "url": "https://arxiv.org/html/2603.15401v2",
           "locator": "§§1–3,5–6; v2",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "EV-13",
           "url": "https://arxiv.org/html/2610.08875v2",
           "locator": "§§3–4,5–6; v2",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         }
       ],
       "reported_evidence": "EV-11 reports 40/98 skills reverse direction between two harnesses with the same model. EV-13 reports cross-configuration gain/loss reversals for 36.78% of tasks and lower relevance-ranked candidates beating the first in 23.19% of task/config groups; stage/dependency organization helps especially with many skills.",
       "study_design": "Paired requirement-driven skill benchmark; separate controlled selection/organization comparisons and trace analysis.",
-      "evidence_strength": "moderate",
+      "evidence_strength": "limited",
       "limitations": "EV-11 requirements generated from skills, few repeats, verifiers may favor implementation; companion repo unresolved. EV-13 reuses task verifiers, heuristic LLM labels; cost outside primary utility outcome.",
       "reproducibility": {
         "assessment": "Partial: papers read at v2; source-level EV-11 reproduction blocked and EV-13 not replayed.",
@@ -298,7 +305,8 @@
         "F05",
         "F06",
         "F10"
-      ]
+      ],
+      "evidence_strength_prior": "moderate"
     },
     {
       "id": "F09",
@@ -313,27 +321,27 @@
           "record_id": "HE-08",
           "url": "https://arxiv.org/html/2609.32459v1",
           "locator": "Archived v1 PDF §§3–5,7–8, Tables 4–7",
-          "inspection": "deep",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "deep"
         },
         {
           "record_id": "HE-06",
           "url": "https://arxiv.org/html/2609.20804v1",
           "locator": "Abstract and §§2–4 structure, named results; v1",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "HE-11",
           "url": "https://arxiv.org/html/2610.32131v1",
           "locator": "Abstract and introduction; v1",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         }
       ],
       "reported_evidence": "HE-08 on full 200-instance ProgramBench reports NanoHarness gains 42.88→50.25 and 45.14→51.35 for Qwen3.7-Max/DeepSeek-V4-Pro; task-specific delegation and tool registry help, general delegation and compression can hurt. HE-06 reports 176 matched settings with compaction more valuable under tight windows and conditional planning/tool effects. HE-11 abstract reports up to 44-point resolution spread across six harnesses × three lightweight models on 100 tasks.",
       "study_design": "Matched model/harness comparisons, incremental ablation; separate controlled component study; HE-11 abstract-level full factorial report.",
-      "evidence_strength": "moderate",
+      "evidence_strength": "limited",
       "limitations": "HE-08 open-weight families, benchmark/task-specific effects and non-additive components; HE-06 budget/model dependence; HE-11 only abstract/intro inspected. No evidence that a custom harness improves current ChatGPT interface.",
       "reproducibility": {
         "assessment": "Partial: HE-08 archived and explicit metrics; HE-06/11 published methods/results available in paper; none replayed; HE-11 raw records not inspected.",
@@ -345,7 +353,8 @@
       "contradiction_links": [
         "F10",
         "F11"
-      ]
+      ],
+      "evidence_strength_prior": "moderate"
     },
     {
       "id": "F10",
@@ -361,29 +370,29 @@
           "record_id": "HE-01",
           "url": "https://openai.com/index/harness-engineering/",
           "locator": "We made repository knowledge the system of record; architecture section; 2026-02-11",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "HE-03",
           "url": "https://www.anthropic.com/research/harness-design-long-running-apps",
           "locator": "Introduction and updated harness results / DAW example; 2026-03-24",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "HE-04",
           "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
           "locator": "Environment management, getting up to speed; 2025-11-26",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "FW-04",
           "url": "https://github.com/SWE-agent/mini-swe-agent/blob/main/README.md",
           "locator": "Minimal agent description, v2 warning; blob 7db1d82dfa92eaa00adeb10c8681677a9e6ec639",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         }
       ],
       "reported_evidence": "HE-01 uses short map plus durable docs and architecture enforcement; HE-04 uses progress, feature list, startup checks and interactive tests. HE-03 reports generator/evaluator iteration and a DAW run at 3h50m/$124.70 with real functionality gaps identified by QA. Mini-SWE-agent documents a much smaller loop.",
@@ -400,7 +409,8 @@
       "contradiction_links": [
         "F09",
         "F11"
-      ]
+      ],
+      "evidence_strength_prior": "limited"
     },
     {
       "id": "F11",
@@ -415,27 +425,27 @@
           "record_id": "CT-11",
           "url": "https://arxiv.org/html/2609.30725v3",
           "locator": "§§2–4,6; Tables 3–4; Appendix A.4.2; v3",
-          "inspection": "deep",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "deep"
         },
         {
           "record_id": "CT-10",
           "url": "https://arxiv.org/html/2609.32961",
           "locator": "Abstract, §3 and §4 framing",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "CT-12",
           "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/CompactionBench_preprint.pdf",
           "locator": "p.1 abstract and introduction (page rendered); October 2026 preprint",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         }
       ],
       "reported_evidence": "CT-11 finds overlapping retrieval, similar scripts and unchanged test reruns in 79–98% of tasks (6.86–22.75% of measured inference cost across four configurations); CodeGraph sometimes increases costs; amortizing synthesized skills removes most robust savings. CT-10 reports ~35,000 runs; some policies with ~1/3 tokens took 20–80% longer. CT-12 reports 7.8% of 13.5M Copilot sessions triggered compaction but accounted for 44.2% of tokens.",
       "study_design": "Trace analysis of 1,200 runs/300 tasks and held-out interventions; controlled compression experiments; production observational traces plus proposed compaction method.",
-      "evidence_strength": "moderate",
+      "evidence_strength": "limited",
       "limitations": "CT-11 monetary inference excludes runtime/hardware; some settings single run. CT-10 three open models and two benchmarks. CT-12 vendor traces not public replay here, abstract-level evidence; long-session confounding. Distinguish context compaction from final user-visible brevity.",
       "reproducibility": {
         "assessment": "Partial: published analyses, no raw trace replication; CT-12 only page one inspected.",
@@ -449,7 +459,8 @@
         "F09",
         "F12",
         "F16"
-      ]
+      ],
+      "evidence_strength_prior": "moderate"
     },
     {
       "id": "F12",
@@ -463,15 +474,15 @@
           "record_id": "RS-02",
           "url": "https://arxiv.org/html/2611.10058v1",
           "locator": "Abstract/introduction, §6 threats and hypotheses; v1",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "EV-09",
           "url": "https://metr.org/blog/2026-02-24-uplift-update/",
           "locator": "Study redesign, selection effects and time measurement; 2026-02-24",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         }
       ],
       "reported_evidence": "RS-02 survey of 203 active coding-agent users distinguishes code review from action approval; perceived workload savings coexist with demanding supervision. METR Feb 2026 redesign reports selection, pay and concurrent-agent time-measurement problems; its older Feb–Jun 2025 experiment found slowdown, not a current estimate.",
@@ -489,7 +500,8 @@
         "F07",
         "F11",
         "F16"
-      ]
+      ],
+      "evidence_strength_prior": "limited"
     },
     {
       "id": "F13",
@@ -505,29 +517,29 @@
           "record_id": "CE-01",
           "url": "https://github.com/EveryInc/compound-engineering-plugin/blob/2346bcd68bb2958fc6404e894ecf1f98ceb44e45/README.md",
           "locator": "README introductory workflow; blob eafd383af222177a85007791df188fd04f37d5c3",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "CE-02",
           "url": "https://github.com/EveryInc/compound-engineering-plugin/blob/2346bcd68bb2958fc6404e894ecf1f98ceb44e45/STRATEGY.md",
           "locator": "Purpose, positioning, boundaries, metrics; blob df6a609d72f1bfd6fdd74f82a91baee6c20175dc",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "CE-06",
           "url": "https://www.microsoft.com/en-us/research/publication/agentic-context-engineering-evolving-contexts-for-self-improving-language-models/",
           "locator": "Publisher abstract; ICLR 2026 listing",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "CE-07",
           "url": "https://simonwillison.net/guides/agentic-engineering-patterns/",
           "locator": "Guide table of contents and named patterns",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         }
       ],
       "reported_evidence": "Compound Engineering documents plan/build/review/learning capture across hosts; strategy explicitly acknowledges no telemetry and unobserved external efficacy. ACE publisher abstract describes modular incremental playbook updates and benchmark gains; Willison's guide index includes reuse and testing patterns.",
@@ -545,7 +557,8 @@
         "F04",
         "F05",
         "F11"
-      ]
+      ],
+      "evidence_strength_prior": "limited"
     },
     {
       "id": "F14",
@@ -561,29 +574,29 @@
           "record_id": "FW-01",
           "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md",
           "locator": "How it works; blob c5bb59fdaf17ba154e803c549cd71a73ef36c24b",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "FW-02",
           "url": "https://github.com/Fission-AI/OpenSpec/blob/5ef1c351f2e66fff6a15a39d61b352746afd57b0/README.md",
           "locator": "Philosophy, example change workflow; blob 2b0de6a451eada6930a01a7f2cf63d863e5759db",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "FW-03",
           "url": "https://github.com/github/spec-kit/blob/e43b5315c06a8ce4ddd0e4b8d992a7498050b4fc/README.md",
           "locator": "Choose your process, capabilities; blob a4ea4f520add603de250c59f96037f0eb7be46e5",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "CT-05",
           "url": "https://github.com/Aider-AI/aider/blob/main/aider/website/docs/repomap.md",
           "locator": "Repository-map documentation, graph-ranking description; blob 900c31f1a369c2a2e88a08442699af62603a963e",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         }
       ],
       "reported_evidence": "Pinned Superpowers README describes design signoff, plan, TDD and subagent review. OpenSpec describes persistent change requirements/design/tasks; Spec Kit distinguishes feature, repair and assessment entry points. Aider documents a selected symbol/dependency map.",
@@ -600,7 +613,8 @@
       "contradiction_links": [
         "F09",
         "F13"
-      ]
+      ],
+      "evidence_strength_prior": "limited"
     },
     {
       "id": "F15",
@@ -616,29 +630,29 @@
           "record_id": "BM-01",
           "url": "https://github.com/harbor-framework/harbor/blob/main/README.md",
           "locator": "Purpose and versioned dataset invocation; blob 320dd4ed967c7583936783b19bed54b44f1330e9",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "BM-04",
           "url": "https://github.com/microsoft/SWE-bench-Live/blob/main/README.md",
           "locator": "Dataset/task creation, languages and environments; blob 4e909ce3d0922dbc02a00c6ccb04426a2d0b040e",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "BM-06",
           "url": "https://artificialanalysis.ai/methodology/coding-agents-benchmarking",
           "locator": "Index v2.1 composition, efficiency metrics and missing telemetry",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "EV-12",
           "url": "https://arxiv.org/html/2611.33943v2",
           "locator": "§§II–VII, Tables/held-out tests and grader audit; v2",
-          "inspection": "deep",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "deep"
         }
       ],
       "reported_evidence": "Harbor describes containerized versioned benchmark infrastructure; SWE-bench-Live describes continuously updated multi-language/OS repair tasks. AA v2.1 averages three distinct benchmark domains and reports API-price costs and runtime, excluding missing metric telemetry rather than zeroing it.",
@@ -656,7 +670,8 @@
         "F06",
         "F08",
         "F11"
-      ]
+      ],
+      "evidence_strength_prior": "limited"
     },
     {
       "id": "F16",
@@ -671,22 +686,22 @@
           "record_id": "CT-10",
           "url": "https://arxiv.org/html/2609.32961",
           "locator": "Abstract, §3 and §4 framing",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "CT-11",
           "url": "https://arxiv.org/html/2609.30725v3",
           "locator": "§§2–4,6; Tables 3–4; Appendix A.4.2; v3",
-          "inspection": "deep",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "deep"
         },
         {
           "record_id": "RS-02",
           "url": "https://arxiv.org/html/2611.10058v1",
           "locator": "Abstract/introduction, §6 threats and hypotheses; v1",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         }
       ],
       "reported_evidence": "Sources demonstrate token/latency divergence, costly repetitive actions, and reported supervision burden. None directly tests the proposed concise final-response presentation against an exhaustive report for the same completed Labs task.",
@@ -703,7 +718,8 @@
       "contradiction_links": [
         "F11",
         "F12"
-      ]
+      ],
+      "evidence_strength_prior": "limited"
     },
     {
       "id": "F17",
@@ -719,34 +735,34 @@
           "record_id": "SC-01",
           "url": "https://genai.owasp.org/top-10-for-agentic-applications-2026/",
           "locator": "Published threat category overview",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "SC-02",
           "url": "https://arxiv.org/html/2609.07360v3",
           "locator": "Abstract, study design and §6; v3",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "SC-05",
           "url": "https://github.com/cisco-ai-defense/skill-scanner/blob/main/README.md",
           "locator": "Detection overview and best-effort warning; blob 623714e2009d4428820fb7a4971568f33439160e",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "FW-11",
           "url": "https://agentskills.io/specification",
           "locator": "Directory and frontmatter format, optional scripts and compatibility",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         }
       ],
       "reported_evidence": "SC-02 studies 3,171 repos (2,660 assembled setups/511 collections): selected three security exposure categories cover 409 setups (15.4%). The study also identifies a permission-semantics error shared by scanner and audit. OWASP categorizes goal hijack/tool misuse, privilege and supply chain risks; Skill Scanner documentation explicitly warns of incomplete coverage.",
       "study_design": "Static declarations with deterministic/mechanical, contextual and human review; normative threat catalogue and vendor tool documentation.",
-      "evidence_strength": "moderate",
+      "evidence_strength": "limited",
       "limitations": "Exposure not exploit; runtime consequences and scanner recall unmeasured; client/version-specific semantics. OWASP not probability estimates; scanner not run.",
       "reproducibility": {
         "assessment": "Partial: study and scanner documentation inspected; no tool execution or exploitation.",
@@ -758,7 +774,8 @@
       "contradiction_links": [
         "F07",
         "F18"
-      ]
+      ],
+      "evidence_strength_prior": "moderate"
     },
     {
       "id": "F18",
@@ -772,15 +789,15 @@
           "record_id": "SC-03",
           "url": "https://aclanthology.org/2026.emnlp-main.932/",
           "locator": "Publisher abstract and proceedings identity",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         },
         {
           "record_id": "SC-04",
           "url": "https://arxiv.org/html/2611.11455v1",
           "locator": "Abstract and introduction; v1",
-          "inspection": "targeted",
-          "checked_at": "2026-12-02"
+          "inspection": "inherited_unconfirmed",
+          "inspection_prior": "targeted"
         }
       ],
       "reported_evidence": "SC-03 published abstract reports task-dependent repository-poisoning vulnerability; SC-04 v1 abstract reports more vulnerable generated code when surrounding code is insecure, across 96 backend tasks and 20 paired C/C++ tasks. Security/style prompts affect but do not eliminate propagation.",
@@ -797,55 +814,13 @@
       "contradiction_links": [
         "F13",
         "F17"
-      ]
+      ],
+      "evidence_strength_prior": "limited"
     }
   ],
-  "recovery_verification": {
-    "date": "2026-12-02",
-    "method": "Independent targeted HTML passage inspection; not independent experimental reproduction. Partial checks only; remaining claims not accepted on this basis.",
-    "checks": [
-      {
-        "finding": "F01",
-        "source": "CT-02",
-        "status": "central_claim_corroborated",
-        "locator": "Section 4.2, Tables 2–3",
-        "assessment": "Cost increases 20/23%, resolution changes and all four p-values agree; developer comparison is not significant against none."
-      },
-      {
-        "finding": "F02",
-        "source": "CT-03",
-        "status": "central_claim_corroborated",
-        "locator": "Design, conclusion and limitations",
-        "assessment": "291 runs, 288 evaluated, narrow process effects and MDE above 30 pp confirmed; detailed per-agent rates not rechecked."
-      },
-      {
-        "finding": "F03",
-        "source": "CT-01",
-        "status": "central_claim_corroborated",
-        "locator": "Results table and compressed index discussion",
-        "assessment": "53/53/79/100% results and 8KB index confirmed; vendor suite not generalizable."
-      },
-      {
-        "finding": "F04",
-        "source": "CT-04",
-        "status": "retrieval_failed",
-        "locator": "Exact v2 HTML",
-        "assessment": "Endpoint inaccessible through retrieval interface; alternative routes outstanding."
-      },
-      {
-        "finding": "F05",
-        "source": "EV-10",
-        "status": "central_claim_corroborated",
-        "locator": "Abstract, Table 2 and findings",
-        "assessment": "87 tasks, 18 configurations, 33.9 to 50.5 and range 4.1–25.7 pp confirmed."
-      },
-      {
-        "finding": "F06",
-        "source": "EV-12",
-        "status": "central_claim_corroborated",
-        "locator": "Abstract and Table I",
-        "assessment": "8769 trials, 1531 cells, 83 tasks, 30 significant gains and no significant losses confirmed; held-out effect still requires inspection."
-      }
-    ]
+  "verification_status": {
+    "scope": "Pragmatic engineering guidance, authorized 2026-12-02; not a systematic review or independent replication.",
+    "provenance": "Inherited candidate source assessments and locators are research notes, not independently verified source inspections. Prior recovery corroboration assertions withdrawn because supporting retrieval evidence was not retained.",
+    "use": "Reported results are attributed leads; verify consequential numerical or implementation claims against primary sources before relying on them."
   }
 }

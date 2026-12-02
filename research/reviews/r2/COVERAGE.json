@@ -19,7 +19,7 @@
     "deep_core_review": 7,
     "access_limited_or_unresolved": 1
   },
-  "method": "Every immutable R1 record screened by relevance, evidence type, existing access, duplication/overlap and marginal review value. Deep = methods/results/limitations assessed from archived full text or selected substantive sections of full online paper, not every appendix. Targeted = directly inspected named sections, abstract, or source documentation; no inference beyond those sections. Other records screened from R1 metadata, no claim of new access or full-source read. R1 classifications unchanged; all companion artifacts accounted for. No external code run.",
+  "method": "Inherited R2 screening register; original screening dispositions and source locators retained as historical research notes, not independently confirmed source inspections. Pragmatic review uses these as leads; R1 classifications unchanged.",
   "records": [
     {
       "id": "CE-01",
@@ -43,7 +43,7 @@
       "inspection": {
         "url": "https://github.com/EveryInc/compound-engineering-plugin/blob/2346bcd68bb2958fc6404e894ecf1f98ceb44e45/README.md",
         "locator": "README introductory workflow; blob eafd383af222177a85007791df188fd04f37d5c3",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F13"
@@ -72,7 +72,7 @@
       "inspection": {
         "url": "https://github.com/EveryInc/compound-engineering-plugin/blob/2346bcd68bb2958fc6404e894ecf1f98ceb44e45/STRATEGY.md",
         "locator": "Purpose, positioning, boundaries, metrics; blob df6a609d72f1bfd6fdd74f82a91baee6c20175dc",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F13"
@@ -170,7 +170,7 @@
       "inspection": {
         "url": "https://www.microsoft.com/en-us/research/publication/agentic-context-engineering-evolving-contexts-for-self-improving-language-models/",
         "locator": "Publisher abstract; ICLR 2026 listing",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F13"
@@ -199,7 +199,7 @@
       "inspection": {
         "url": "https://simonwillison.net/guides/agentic-engineering-patterns/",
         "locator": "Guide table of contents and named patterns",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F13"
@@ -251,7 +251,7 @@
       "inspection": {
         "url": "https://openai.com/index/harness-engineering/",
         "locator": "We made repository knowledge the system of record; architecture section; 2026-02-11",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F10"
@@ -303,7 +303,7 @@
       "inspection": {
         "url": "https://www.anthropic.com/research/harness-design-long-running-apps",
         "locator": "Introduction and updated harness results / DAW example; 2026-03-24",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F10"
@@ -332,7 +332,7 @@
       "inspection": {
         "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents",
         "locator": "Environment management, getting up to speed; 2025-11-26",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F10"
@@ -384,7 +384,7 @@
       "inspection": {
         "url": "https://arxiv.org/html/2609.20804v1",
         "locator": "Abstract and §§2–4 structure, named results; v1",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F09"
@@ -436,7 +436,7 @@
       "inspection": {
         "url": "https://arxiv.org/html/2609.32459v1",
         "locator": "Archived v1 PDF §§3–5,7–8, Tables 4–7",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F09"
@@ -511,7 +511,7 @@
       "inspection": {
         "url": "https://arxiv.org/html/2610.32131v1",
         "locator": "Abstract and introduction; v1",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F09"
@@ -540,7 +540,7 @@
       "inspection": {
         "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents",
         "locator": "Evaluation structure, grader types, capability vs regression evals; 2026-01-09",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F07"
@@ -569,7 +569,7 @@
       "inspection": {
         "url": "https://developers.openai.com/blog/eval-skills",
         "locator": "Minimal runner and trace-based checks; inspected example",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F07"
@@ -690,7 +690,7 @@
       "inspection": {
         "url": "https://arxiv.org/html/2611.13709v1",
         "locator": "§§3.3–3.5, 4.3,6; v1",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F07"
@@ -742,7 +742,7 @@
       "inspection": {
         "url": "https://metr.org/blog/2026-02-24-uplift-update/",
         "locator": "Study redesign, selection effects and time measurement; 2026-02-24",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F12"
@@ -785,7 +785,7 @@
       "inspection": {
         "url": "https://arxiv.org/html/2602.12670v4",
         "locator": "Archived v4 PDF abstract, §§3–6.1, Table 2, Appendix F/I; pinned subset only LICENSE + pyproject.toml",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F05"
@@ -821,7 +821,7 @@
       "inspection": {
         "url": "https://arxiv.org/html/2603.15401v2",
         "locator": "§§1–3,5–6; v2",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F08"
@@ -857,7 +857,7 @@
       "inspection": {
         "url": "https://arxiv.org/html/2611.33943v2",
         "locator": "§§II–VII, Tables/held-out tests and grader audit; v2",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F06",
@@ -887,7 +887,7 @@
       "inspection": {
         "url": "https://arxiv.org/html/2610.08875v2",
         "locator": "§§3–4,5–6; v2",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F08"
@@ -946,7 +946,7 @@
       "inspection": {
         "url": "https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals",
         "locator": "Hardened eval suite, results, context bloat sections; 2026-01-27",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F03"
@@ -975,7 +975,7 @@
       "inspection": {
         "url": "https://arxiv.org/html/2602.11988v3",
         "locator": "Archived PDF pp. 5–7, 11; §§3–5; Tables 2–3, Fig. 3; exact v3",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F01"
@@ -1004,7 +1004,7 @@
       "inspection": {
         "url": "https://arxiv.org/html/2607.27250v1",
         "locator": "Archived PDF §§3–6, Table 1, limitations, appendix C; exact v1",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F02"
@@ -1033,7 +1033,7 @@
       "inspection": {
         "url": "https://arxiv.org/html/2611.02383v2",
         "locator": "Abstract and §§3,7,9 outline; v2",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F04"
@@ -1062,7 +1062,7 @@
       "inspection": {
         "url": "https://github.com/Aider-AI/aider/blob/main/aider/website/docs/repomap.md",
         "locator": "Repository-map documentation, graph-ranking description; blob 900c31f1a369c2a2e88a08442699af62603a963e",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F14"
@@ -1091,7 +1091,7 @@
       "inspection": {
         "url": "https://www.anthropic.com/research/effective-context-engineering-for-ai-agents",
         "locator": "Context retrieval, compaction and structured note-taking; 2025-09-29",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [],
       "access_gaps": []
@@ -1141,7 +1141,7 @@
       "inspection": {
         "url": "https://agents.md/",
         "locator": "Format purpose and agent portability documentation",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F04"
@@ -1193,7 +1193,7 @@
       "inspection": {
         "url": "https://arxiv.org/html/2609.32961",
         "locator": "Abstract, §3 and §4 framing",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F11",
@@ -1223,7 +1223,7 @@
       "inspection": {
         "url": "https://arxiv.org/html/2609.30725v3",
         "locator": "§§2–4,6; Tables 3–4; Appendix A.4.2; v3",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F11",
@@ -1253,7 +1253,7 @@
       "inspection": {
         "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/CompactionBench_preprint.pdf",
         "locator": "p.1 abstract and introduction (page rendered); October 2026 preprint",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F11"
@@ -1282,7 +1282,7 @@
       "inspection": {
         "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/README.md",
         "locator": "How it works; blob c5bb59fdaf17ba154e803c549cd71a73ef36c24b",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F14"
@@ -1311,7 +1311,7 @@
       "inspection": {
         "url": "https://github.com/Fission-AI/OpenSpec/blob/5ef1c351f2e66fff6a15a39d61b352746afd57b0/README.md",
         "locator": "Philosophy, example change workflow; blob 2b0de6a451eada6930a01a7f2cf63d863e5759db",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F14"
@@ -1340,7 +1340,7 @@
       "inspection": {
         "url": "https://github.com/github/spec-kit/blob/e43b5315c06a8ce4ddd0e4b8d992a7498050b4fc/README.md",
         "locator": "Choose your process, capabilities; blob a4ea4f520add603de250c59f96037f0eb7be46e5",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F14"
@@ -1369,7 +1369,7 @@
       "inspection": {
         "url": "https://github.com/SWE-agent/mini-swe-agent/blob/main/README.md",
         "locator": "Minimal agent description, v2 warning; blob 7db1d82dfa92eaa00adeb10c8681677a9e6ec639",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F10"
@@ -1536,7 +1536,7 @@
       "inspection": {
         "url": "https://agentskills.io/specification",
         "locator": "Directory and frontmatter format, optional scripts and compatibility",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F04",
@@ -1589,7 +1589,7 @@
       "inspection": {
         "url": "https://arxiv.org/html/2611.10058v1",
         "locator": "Abstract/introduction, §6 threats and hypotheses; v1",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F12",
@@ -2092,7 +2092,7 @@
       "inspection": {
         "url": "https://github.com/harbor-framework/harbor/blob/main/README.md",
         "locator": "Purpose and versioned dataset invocation; blob 320dd4ed967c7583936783b19bed54b44f1330e9",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F15"
@@ -2174,7 +2174,7 @@
       "inspection": {
         "url": "https://github.com/microsoft/SWE-bench-Live/blob/main/README.md",
         "locator": "Dataset/task creation, languages and environments; blob 4e909ce3d0922dbc02a00c6ccb04426a2d0b040e",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F15"
@@ -2226,7 +2226,7 @@
       "inspection": {
         "url": "https://artificialanalysis.ai/methodology/coding-agents-benchmarking",
         "locator": "Index v2.1 composition, efficiency metrics and missing telemetry",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F15"
@@ -2308,7 +2308,7 @@
       "inspection": {
         "url": "https://genai.owasp.org/top-10-for-agentic-applications-2026/",
         "locator": "Published threat category overview",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F17"
@@ -2337,7 +2337,7 @@
       "inspection": {
         "url": "https://arxiv.org/html/2609.07360v3",
         "locator": "Abstract, study design and §6; v3",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F17"
@@ -2366,7 +2366,7 @@
       "inspection": {
         "url": "https://aclanthology.org/2026.emnlp-main.932/",
         "locator": "Publisher abstract and proceedings identity",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F18"
@@ -2395,7 +2395,7 @@
       "inspection": {
         "url": "https://arxiv.org/html/2611.11455v1",
         "locator": "Abstract and introduction; v1",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F18"
@@ -2424,7 +2424,7 @@
       "inspection": {
         "url": "https://github.com/cisco-ai-defense/skill-scanner/blob/main/README.md",
         "locator": "Detection overview and best-effort warning; blob 623714e2009d4428820fb7a4971568f33439160e",
-        "checked_at": "2026-12-02"
+        "verification": "inherited_unconfirmed"
       },
       "findings": [
         "F17"

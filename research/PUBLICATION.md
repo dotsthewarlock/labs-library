@@ -1,6 +1,6 @@
 # R1 publication evidence
 
-**ACCEPTED — 2026-12-02.** R1 catalogue v1.0.0 is published and independently verified. This living evidence file is intentionally excluded from the immutable release package. R2 independent review: see [living review](reviews/r2/REVIEW.md) and its [coverage](reviews/r2/COVERAGE.json) / [evidence](reviews/r2/EVIDENCE.json). R3–R6 not started. R1 evidence and immutable archive remain unchanged.
+**ACCEPTED — 2026-12-02.** R1 catalogue v1.0.0 is published and independently verified. This living evidence file is intentionally excluded from the immutable release package. R2 pragmatic engineering review (candidate; publication verification pending): see [living review](reviews/r2/REVIEW.md) and its [coverage](reviews/r2/COVERAGE.json) / [evidence](reviews/r2/EVIDENCE.json). R3–R6 not started. R1 evidence and immutable archive remain unchanged.
 
 ## Exact release and evidence
 - Source: `3ba7c9b6ca31ef5522fe02188573aff4bcc1a2da`; validated and promoted release: `b5b17a6c134770f1dde22a114bdcd6cfcd3c60b8`.
