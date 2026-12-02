@@ -1,4 +1,6 @@
 name: Library release validation
+# Prepare on prep-* (outside these push filters); advance a matching validation branch once per coherent batch.
+# Preserve the full validate job and existing trigger contracts; do not use skipped checks as acceptance.
 on:
   push:
     branches: ['library-*', 'm1-maintenance-candidate']
@@ -63,6 +65,11 @@ jobs:
           git archive HEAD | tar -x -C /tmp/library-site/labs-library
           cp -r /tmp/library-release/. /tmp/library-site/labs-library/
           echo "SOURCE_SHA=$SOURCE" >> "$GITHUB_ENV"
+      - name: Cheap preflight before dependency and browser installation
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          python tools/toolkit.py check example --root tools
+          (cd /tmp/library-adopt && python tools/toolkit.py check example --root tools)
       - name: Install maintained dependencies in clean environment
         run: |
           python -m venv /tmp/labs-validate
@@ -137,9 +144,9 @@ jobs:
       - name: Validate extracted unified library toolkit
         run: |
           cd /tmp/library-adopt
-          python tools/toolkit.py validate example --root tools --screenshots /tmp/library-smoke
+          python tools/toolkit.py browser example --root tools --screenshots /tmp/library-smoke
       - name: Validate maintained portable toolkit
-        run: python tools/toolkit.py validate example --root tools --screenshots /tmp/library-maintained-smoke
+        run: python tools/toolkit.py browser example --root tools --screenshots /tmp/library-maintained-smoke
       - name: Verify research archive and browser navigation
         run: |
           python research/validation/package.py verify
