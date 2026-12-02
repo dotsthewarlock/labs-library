@@ -43,5 +43,11 @@ else:
                 p=root/a["archive_path"]; assert p.is_file() and sha(p.read_bytes())==a["sha256"] and p.stat().st_size==a["bytes"] and a["license"] and a["review"]
             else:assert a["archive_path"] is None and a["sha256"] is None and a["bytes"] is None
     assert c["artifact_counts"]["acquired_public"]==5
+    assert all(r.get("discovered_at")=="2026-12-02" and all(a.get("discovered_at")=="2026-12-02" for a in r["artifacts"]) for r in c["records"])
+    from collections import Counter
+    assert dict(Counter(r["acquisition_status"] for r in c["records"]))==c["record_counts"]
+    assert dict(Counter(a["status"] for r in c["records"] for a in r["artifacts"]))==c["artifact_counts"]
+    assert len({a["sha256"] for r in c["records"] for a in r["artifacts"] if a["sha256"]})==5
+    assert all(a["status"]!="not_attempted" for r in c["records"] for a in r["artifacts"])
     assert subprocess.check_output(["git","diff","--name-only","f759feb852a4b98ead09f9bf1665a8304c0239fe","HEAD"],cwd=root.parent).decode()
 print("PASS deterministic archive",len(data),sha(data),len(d),"members")

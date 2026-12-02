@@ -15,4 +15,4 @@ The four PDFs have version-specific CC BY 4.0 declarations; full readable text a
 - EV-14:0 — GitHub live file lookup 404; indexed copy of Skill evals found, current path unresolved. Preserve reference; do not execute.
 
 ## Validation/publication
-This source is a candidate. Exact archive, browser checks, protected tree comparison, publication and live bytes require separate actual CI evidence. No acceptance claimed by this report.
+This is the versioned acquisition evidence snapshot. Exact archive, browser checks, protected tree comparison, publication and live bytes require separate actual CI evidence; see living PUBLICATION.md. The EV-11 missing repo prevents source-level reproducibility assessment; EV-14 stale indexed page does not establish a current eval implementation. These are explicit R2 limitations, not missing IDs.

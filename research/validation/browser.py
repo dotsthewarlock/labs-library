@@ -14,6 +14,8 @@ with tempfile.TemporaryDirectory() as d:
             page.on("request",lambda r:external.append(r.url) if r.url.startswith(("http:","https:")) else None)
             page.goto(pagepath.as_uri(),wait_until="load")
             assert page.locator("article").count()==88
+            assert page.evaluate("document.documentElement.scrollWidth<=innerWidth+1")
+            assert page.get_by_role("link",name="Online release ZIP").get_attribute("href").startswith("https://")
             page.locator("#q").fill("CT-02");assert page.locator("article").count()==1
             page.locator("#reset").click();assert page.locator("article").count()==88
             for f in ("category","priority","evidence","access","status"):

@@ -32,3 +32,12 @@ jobs:
       - run: python -m pip install -r tools/requirements.txt
       - run: python -m playwright install --with-deps chromium
       - run: python research/validation/browser.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r1-validated-release
+          path: |
+            research/archives/labs-research-catalogue-v1.0.0.zip
+            research/archives/labs-research-catalogue-v1.0.0.zip.sha256
+            research/MANIFEST.json
+          if-no-files-found: error
+          retention-days: 7

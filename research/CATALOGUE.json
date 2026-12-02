@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "release_version": "1.0.0",
-  "status": "release_candidate_pending_validation_and_publication",
+  "status": "versioned_evidence_snapshot",
   "baseline": "f759feb852a4b98ead09f9bf1665a8304c0239fe",
   "protected_labs": "9e3d1c4a4a78b920d7e7767b8deffc8cf3f80755",
   "checkpoint_sha256": "11f1b63eb16032ab1c5ff25f4ad7db451a8b165c5e873bc727c381442dff8bab",
@@ -55,10 +55,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CE-02",
@@ -104,10 +107,13 @@
             "revision": "2346bcd68bb2958fc6404e894ecf1f98ceb44e45",
             "blob": "df6a609d72f1bfd6fdd74f82a91baee6c20175dc"
           },
-          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CE-03",
@@ -145,10 +151,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CE-04",
@@ -186,10 +195,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CE-05",
@@ -227,10 +239,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CE-06",
@@ -282,10 +297,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CE-07",
@@ -323,10 +341,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CE-08",
@@ -364,10 +385,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "HE-01",
@@ -405,10 +429,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "HE-02",
@@ -446,10 +473,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "HE-03",
@@ -487,10 +517,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "HE-04",
@@ -528,10 +561,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "HE-05",
@@ -579,10 +615,13 @@
             "method": "Publisher indexed primary article",
             "reference": "https://blog.x.com/en/engineering/rebuilding-the-global-town-square-from-scratch"
           },
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "HE-06",
@@ -630,10 +669,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "HE-07",
@@ -676,10 +718,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "HE-08",
@@ -736,10 +781,13 @@
             "pdf_pages": 15,
             "scope": "complete pinned PDF; independently text-readable and version identified",
             "changes": "none"
-          }
+          },
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": "2026-09-26"
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "HE-09",
@@ -780,10 +828,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "HE-10",
@@ -821,10 +872,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "HE-11",
@@ -866,10 +920,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "EV-01",
@@ -907,10 +964,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "EV-02",
@@ -948,10 +1008,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "EV-03",
@@ -989,10 +1052,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "EV-04",
@@ -1032,10 +1098,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "EV-05",
@@ -1080,10 +1149,13 @@
             "reference": "https://github.com/promptfoo/promptfoo/blob/main/site/docs/guides/evaluate-coding-agents.md",
             "blob": "aa990e63871ef005df72efb9a9e0dbcb75303aa9"
           },
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "EV-06",
@@ -1121,10 +1193,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "EV-07",
@@ -1167,10 +1242,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "EV-08",
@@ -1208,10 +1286,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "EV-09",
@@ -1249,10 +1330,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "EV-10",
@@ -1294,7 +1378,9 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         },
         {
           "artifact_index": 1,
@@ -1409,7 +1495,9 @@
             "pdf_pages": 42,
             "scope": "complete pinned PDF; independently text-readable and version identified",
             "changes": "none"
-          }
+          },
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": "2026-06-14"
         },
         {
           "artifact_index": 2,
@@ -1453,10 +1541,13 @@
             "pyproject.toml": {
               "git_blob_sha": "916197a5674bf42f3444986f4f9055a8fcd9a79d"
             }
-          }
+          },
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "EV-11",
@@ -1502,7 +1593,9 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": "2026-10-27"
         },
         {
           "artifact_index": 1,
@@ -1528,10 +1621,13 @@
           "probe_status": "unavailable_response",
           "http_status": 404,
           "supplementary_verification": null,
-          "limitations": "GitHub URL returned 404; linked by the arXiv paper, repository identity/version remains unresolved. Paper retained as reference."
+          "limitations": "GitHub URL returned 404; linked by the arXiv paper, repository identity/version remains unresolved. Paper retained as reference. Later source-level benchmark reproducibility cannot be assessed from this missing repository; use paper as primary reference until repository is recovered.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "EV-12",
@@ -1572,10 +1668,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "CC BY 4.0 version page, but IEEE submission/copyright notice requires additional rights review; deliberately reference-only."
+          "limitations": "CC BY 4.0 version page, but IEEE submission/copyright notice requires additional rights review; deliberately reference-only.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": "2026-11-28"
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "EV-13",
@@ -1620,10 +1719,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "EV-14",
@@ -1665,10 +1767,13 @@
             "reference": "https://github.com/benchflow-ai/benchflow/blob/main/docs/skill-eval.md",
             "title": "Skill evals"
           },
-          "limitations": "GitHub live file lookup 404; indexed copy of Skill evals found, current path unresolved. Preserve reference; do not execute."
+          "limitations": "GitHub live file lookup 404; indexed copy of Skill evals found, current path unresolved. Preserve reference; do not execute. Current implementation and evaluation contract cannot be audited from a stale indexed page; avoid adopting its instructions until live source is recovered.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CT-01",
@@ -1706,10 +1811,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CT-02",
@@ -1763,10 +1871,13 @@
             "pdf_pages": 24,
             "scope": "complete pinned PDF; independently text-readable and version identified",
             "changes": "none"
-          }
+          },
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": "2026-09-29"
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CT-03",
@@ -1816,10 +1927,13 @@
             "pdf_pages": 11,
             "scope": "complete pinned PDF; independently text-readable and version identified",
             "changes": "none"
-          }
+          },
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": "2026-07-28"
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CT-04",
@@ -1862,10 +1976,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CT-05",
@@ -1910,10 +2027,13 @@
             "reference": "https://github.com/Aider-AI/aider/blob/main/aider/website/docs/repomap.md",
             "blob": "900c31f1a369c2a2e88a08442699af62603a963e"
           },
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CT-06",
@@ -1951,10 +2071,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CT-07",
@@ -1992,10 +2115,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CT-08",
@@ -2033,10 +2159,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CT-09",
@@ -2074,10 +2203,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CT-10",
@@ -2120,10 +2252,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CT-11",
@@ -2168,10 +2303,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": "2026-10-12"
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CT-12",
@@ -2232,10 +2370,13 @@
             "method": "Publisher PDF page 1 metadata",
             "reference": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/CompactionBench_preprint.pdf"
           },
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "FW-01",
@@ -2273,10 +2414,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "FW-02",
@@ -2314,10 +2458,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "FW-03",
@@ -2355,10 +2502,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "FW-04",
@@ -2396,10 +2546,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "FW-05",
@@ -2437,10 +2590,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "FW-06",
@@ -2478,10 +2634,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established. Redirected repository identity recorded; original discovery URL preserved."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established. Redirected repository identity recorded; original discovery URL preserved.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "FW-07",
@@ -2519,10 +2678,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established. Redirected repository identity recorded; original discovery URL preserved."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established. Redirected repository identity recorded; original discovery URL preserved.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "FW-08",
@@ -2560,10 +2722,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "FW-09",
@@ -2601,10 +2766,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "FW-10",
@@ -2642,10 +2810,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "FW-11",
@@ -2685,10 +2856,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "RS-01",
@@ -2736,10 +2910,13 @@
             "method": "Publisher indexed article",
             "reference": "https://link.springer.com/article/10.1007/s41019-026-00371-9"
           },
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "RS-02",
@@ -2783,10 +2960,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "RS-03",
@@ -2824,10 +3004,13 @@
           "probe_status": "gated_or_rate_limited",
           "http_status": 403,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "RS-04",
@@ -2865,10 +3048,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "RS-05",
@@ -2906,10 +3092,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CM-01",
@@ -2947,10 +3136,13 @@
           "probe_status": "gated_or_rate_limited",
           "http_status": 403,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CM-02",
@@ -2988,10 +3180,13 @@
           "probe_status": "gated_or_rate_limited",
           "http_status": 403,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CM-03",
@@ -3029,10 +3224,13 @@
           "probe_status": "gated_or_rate_limited",
           "http_status": 403,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CM-04",
@@ -3070,10 +3268,13 @@
           "probe_status": "gated_or_rate_limited",
           "http_status": 403,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CM-05",
@@ -3111,10 +3312,13 @@
           "probe_status": "gated_or_rate_limited",
           "http_status": 403,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CM-06",
@@ -3152,10 +3356,13 @@
           "probe_status": "gated_or_rate_limited",
           "http_status": 403,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CM-07",
@@ -3193,10 +3400,13 @@
           "probe_status": "gated_or_rate_limited",
           "http_status": 403,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CM-08",
@@ -3234,10 +3444,13 @@
           "probe_status": "gated_or_rate_limited",
           "http_status": 403,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CM-09",
@@ -3275,10 +3488,13 @@
           "probe_status": "gated_or_rate_limited",
           "http_status": 403,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CM-10",
@@ -3316,10 +3532,13 @@
           "probe_status": "gated_or_rate_limited",
           "http_status": 403,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CM-11",
@@ -3357,10 +3576,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CM-12",
@@ -3400,7 +3622,9 @@
           "probe_status": "gated_or_rate_limited",
           "http_status": 403,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         },
         {
           "artifact_index": 1,
@@ -3426,10 +3650,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "CM-13",
@@ -3467,10 +3694,13 @@
           "probe_status": "gated_or_rate_limited",
           "http_status": 403,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. Not independently verified; preserve lead and retry if material to R2. Access failure does not establish nonexistence.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "BM-01",
@@ -3508,7 +3738,9 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         },
         {
           "artifact_index": 1,
@@ -3536,10 +3768,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "BM-02",
@@ -3577,10 +3812,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "BM-03",
@@ -3618,7 +3856,9 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         },
         {
           "artifact_index": 1,
@@ -3644,10 +3884,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "BM-04",
@@ -3685,10 +3928,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "BM-05",
@@ -3726,10 +3972,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "BM-06",
@@ -3767,10 +4016,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "BM-07",
@@ -3808,10 +4060,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "BM-08",
@@ -3849,7 +4104,9 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         },
         {
           "artifact_index": 1,
@@ -3875,10 +4132,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "SC-01",
@@ -3916,10 +4176,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "SC-02",
@@ -3962,10 +4225,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "SC-03",
@@ -4010,10 +4276,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "SC-04",
@@ -4056,10 +4325,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "SC-05",
@@ -4097,10 +4369,13 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     },
     {
       "id": "SC-06",
@@ -4138,10 +4413,14 @@
           "probe_status": "response_with_metadata",
           "http_status": 200,
           "supplementary_verification": null,
-          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established."
+          "limitations": "Metadata or reference identity only; no full-source evaluation. Unpinned mutable reference. No local bytes; selected bounded collection prioritizes four complementary empirical papers and one pinned subset. Rights or utility of other copies not established.",
+          "discovered_at": "2026-12-02",
+          "observed_revision_date": null
         }
       ],
-      "audit_status": "not_started_R2"
+      "audit_status": "not_started_R2",
+      "discovered_at": "2026-12-02"
     }
-  ]
+  ],
+  "publication_status": "See living research/PUBLICATION.md and exact GitHub Actions evidence; snapshot itself does not establish acceptance."
 }
