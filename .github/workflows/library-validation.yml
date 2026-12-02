@@ -88,6 +88,41 @@ jobs:
               if ids: findings.append((p,ids))
           assert not findings,("Advisories require applicability assessment",findings)
           PY
+      - name: Inventory advisories in pinned action runtime dependencies
+        run: |
+          python - <<'PY'
+          import json, pathlib, re, urllib.request
+          paths=[pathlib.Path(".github/workflows/library-validation.yml"),pathlib.Path(".github/workflows/research-r1-validation.yml"),pathlib.Path("tools/CI-EXAMPLE.yml")]
+          refs=set()
+          for path in paths:
+              for name,ref in re.findall(r"uses:\s+(actions/[\w-]+)@([^\s#]+)",path.read_text()):
+                  assert re.fullmatch(r"[0-9a-f]{40}",ref),(name,ref)
+                  refs.add((name,ref))
+          assert len(refs)==4,refs
+          owners={}
+          for name,ref in sorted(refs):
+              url=f"https://raw.githubusercontent.com/{name}/{ref}/package-lock.json"
+              with urllib.request.urlopen(url,timeout=30) as response:
+                  lock=json.load(response)
+              entries={(v.get("name") or p.split("node_modules/")[-1],v["version"]) for p,v in lock["packages"].items() if p and not v.get("dev",False)}
+              assert entries,(name,ref)
+              print("ACTION LOCK",name,ref,len(entries))
+              for entry in entries:
+                  owners.setdefault(entry,set()).add(name)
+          keys=sorted(owners)
+          queries=[{"package":{"ecosystem":"npm","name":n},"version":v} for n,v in keys]
+          req=urllib.request.Request("https://api.osv.dev/v1/querybatch",data=json.dumps({"queries":queries}).encode(),headers={"Content-Type":"application/json"})
+          with urllib.request.urlopen(req,timeout=60) as response:
+              results=json.load(response)["results"]
+          assert len(results)==len(keys),"Incomplete action advisory response"
+          found=0
+          for key,result in zip(keys,results):
+              ids=[v["id"] for v in result.get("vulns",[])]
+              if ids:
+                  found+=1
+                  print("ACTION ADVISORY",key,sorted(owners[key]),ids)
+          print("ACTION INVENTORY",len(keys),"distinct runtime package versions;",found,"with advisories; separate applicability review required")
+          PY
       - run: python -m playwright install --with-deps chromium
       - name: Verify browser identity
         run: |
