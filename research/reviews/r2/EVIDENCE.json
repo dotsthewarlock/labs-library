@@ -799,5 +799,53 @@
         "F17"
       ]
     }
-  ]
+  ],
+  "recovery_verification": {
+    "date": "2026-12-02",
+    "method": "Independent targeted HTML passage inspection; not independent experimental reproduction. Partial checks only; remaining claims not accepted on this basis.",
+    "checks": [
+      {
+        "finding": "F01",
+        "source": "CT-02",
+        "status": "central_claim_corroborated",
+        "locator": "Section 4.2, Tables 2–3",
+        "assessment": "Cost increases 20/23%, resolution changes and all four p-values agree; developer comparison is not significant against none."
+      },
+      {
+        "finding": "F02",
+        "source": "CT-03",
+        "status": "central_claim_corroborated",
+        "locator": "Design, conclusion and limitations",
+        "assessment": "291 runs, 288 evaluated, narrow process effects and MDE above 30 pp confirmed; detailed per-agent rates not rechecked."
+      },
+      {
+        "finding": "F03",
+        "source": "CT-01",
+        "status": "central_claim_corroborated",
+        "locator": "Results table and compressed index discussion",
+        "assessment": "53/53/79/100% results and 8KB index confirmed; vendor suite not generalizable."
+      },
+      {
+        "finding": "F04",
+        "source": "CT-04",
+        "status": "retrieval_failed",
+        "locator": "Exact v2 HTML",
+        "assessment": "Endpoint inaccessible through retrieval interface; alternative routes outstanding."
+      },
+      {
+        "finding": "F05",
+        "source": "EV-10",
+        "status": "central_claim_corroborated",
+        "locator": "Abstract, Table 2 and findings",
+        "assessment": "87 tasks, 18 configurations, 33.9 to 50.5 and range 4.1–25.7 pp confirmed."
+      },
+      {
+        "finding": "F06",
+        "source": "EV-12",
+        "status": "central_claim_corroborated",
+        "locator": "Abstract and Table I",
+        "assessment": "8769 trials, 1531 cells, 83 tasks, 30 significant gains and no significant losses confirmed; held-out effect still requires inspection."
+      }
+    ]
+  }
 }
