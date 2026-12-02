@@ -1,0 +1,1098 @@
+{
+  "checkpoint_sha256": "11f1b63eb16032ab1c5ff25f4ad7db451a8b165c5e873bc727c381442dff8bab",
+  "origin": "Reconstructed table from transfer handoff; original ZIP independently preserved separately; no new source claims",
+  "records": [
+    {
+      "id": "CE-01",
+      "title": "Compound Engineering",
+      "priority": "A",
+      "original_status": "verified_reference",
+      "category": "Compound engineering",
+      "artifacts": [
+        {
+          "url": "https://github.com/EveryInc/compound-engineering-plugin",
+          "pinned": "https://github.com/EveryInc/compound-engineering-plugin/tree/2346bcd68bb2958fc6404e894ecf1f98ceb44e45"
+        }
+      ]
+    },
+    {
+      "id": "CE-02",
+      "title": "Compound Engineering strategy",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Compound engineering",
+      "artifacts": [
+        {
+          "url": "https://github.com/EveryInc/compound-engineering-plugin/blob/main/STRATEGY.md"
+        }
+      ]
+    },
+    {
+      "id": "CE-03",
+      "title": "Compound Engineering Gets an Upgrade",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Compound engineering",
+      "artifacts": [
+        {
+          "url": "https://every.to/p/compound-engineering-gets-an-upgrade"
+        }
+      ]
+    },
+    {
+      "id": "CE-04",
+      "title": "The Folder Is the Agent",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Compound engineering",
+      "artifacts": [
+        {
+          "url": "https://every.to/source-code/the-folder-is-the-agent-rerun"
+        }
+      ]
+    },
+    {
+      "id": "CE-05",
+      "title": "The AI Sandwich",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Compound engineering",
+      "artifacts": [
+        {
+          "url": "https://every.to/podcast/transcript-the-ai-sandwich-where-humans-excel-in-an-ai-world"
+        }
+      ]
+    },
+    {
+      "id": "CE-06",
+      "title": "Agentic Context Engineering",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Compound engineering",
+      "artifacts": [
+        {
+          "url": "https://www.microsoft.com/en-us/research/publication/agentic-context-engineering-evolving-contexts-for-self-improving-language-models/"
+        }
+      ]
+    },
+    {
+      "id": "CE-07",
+      "title": "Agentic Engineering Patterns",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Compound engineering",
+      "artifacts": [
+        {
+          "url": "https://simonwillison.net/guides/agentic-engineering-patterns/"
+        }
+      ]
+    },
+    {
+      "id": "CE-08",
+      "title": "Addy Osmani Agent Skills",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Compound engineering",
+      "artifacts": [
+        {
+          "url": "https://github.com/addyosmani/agent-skills"
+        }
+      ]
+    },
+    {
+      "id": "HE-01",
+      "title": "Harness engineering: leveraging Codex in an agent-first world",
+      "priority": "A",
+      "original_status": "verified_reference",
+      "category": "Harness engineering",
+      "artifacts": [
+        {
+          "url": "https://openai.com/index/harness-engineering/"
+        }
+      ]
+    },
+    {
+      "id": "HE-02",
+      "title": "Anatomy of Harness Engineering",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Harness engineering",
+      "artifacts": [
+        {
+          "url": "https://developers.googleblog.com/en/the-anatomy-of-harness-engineering-how-to-evaluate-iterate-and-guard-ai-coding-agents/"
+        }
+      ]
+    },
+    {
+      "id": "HE-03",
+      "title": "Harness design for long-running application development",
+      "priority": "A",
+      "original_status": "verified_reference",
+      "category": "Harness engineering",
+      "artifacts": [
+        {
+          "url": "https://www.anthropic.com/research/harness-design-long-running-apps"
+        }
+      ]
+    },
+    {
+      "id": "HE-04",
+      "title": "Effective harnesses for long-running agents",
+      "priority": "A",
+      "original_status": "verified_reference",
+      "category": "Harness engineering",
+      "artifacts": [
+        {
+          "url": "https://www.anthropic.com/research/effective-harnesses-for-long-running-agents"
+        }
+      ]
+    },
+    {
+      "id": "HE-05",
+      "title": "Rebuilding the Global Town Square",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Harness engineering",
+      "artifacts": [
+        {
+          "url": "https://blog.x.com/en/engineering/rebuilding-the-global-town-square-from-scratch"
+        }
+      ]
+    },
+    {
+      "id": "HE-06",
+      "title": "An Empirical Study of Harness Design for Coding Agents",
+      "priority": "A",
+      "original_status": "verified_reference",
+      "category": "Harness engineering",
+      "artifacts": [
+        {
+          "url": "https://arxiv.org/abs/2609.20804",
+          "pinned": "https://arxiv.org/abs/2609.20804v1"
+        }
+      ]
+    },
+    {
+      "id": "HE-07",
+      "title": "Harness Engineering: Anatomy, Architecture, and Evolution of Coding Agents -- A Source-Code Study of Eleven Systems",
+      "priority": "A",
+      "original_status": "verified_reference",
+      "category": "Harness engineering",
+      "artifacts": [
+        {
+          "url": "https://arxiv.org/abs/2609.00006"
+        }
+      ]
+    },
+    {
+      "id": "HE-08",
+      "title": "Beyond the Model: Demystifying Harness Effects in Software Engineering Agents",
+      "priority": "A",
+      "original_status": "verified_reference",
+      "category": "Harness engineering",
+      "artifacts": [
+        {
+          "url": "https://arxiv.org/abs/2609.32459",
+          "pinned": "https://arxiv.org/abs/2609.32459v1"
+        }
+      ]
+    },
+    {
+      "id": "HE-09",
+      "title": "AI Harness Engineering: A Runtime Substrate for Foundation-Model Software Agents",
+      "priority": "B",
+      "original_status": "verified_reference",
+      "category": "Harness engineering",
+      "artifacts": [
+        {
+          "url": "https://arxiv.org/abs/2605.13357"
+        }
+      ]
+    },
+    {
+      "id": "HE-10",
+      "title": "Coding-Agent Harness Study",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Harness engineering",
+      "artifacts": [
+        {
+          "url": "https://github.com/SteveVitali/coding-agent-harness-study"
+        }
+      ]
+    },
+    {
+      "id": "HE-11",
+      "title": "Pairing Matters: Lightweight Coding Agents",
+      "priority": "A",
+      "original_status": "unresolved",
+      "category": "Harness engineering",
+      "artifacts": [
+        {
+          "url": "https://arxiv.org/abs/2610.32131"
+        }
+      ]
+    },
+    {
+      "id": "EV-01",
+      "title": "Demystifying Evals for AI Agents",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Behavioral evaluations",
+      "artifacts": [
+        {
+          "url": "https://www.anthropic.com/research/demystifying-evals-for-ai-agents"
+        }
+      ]
+    },
+    {
+      "id": "EV-02",
+      "title": "Testing Agent Skills Systematically with Evals",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Behavioral evaluations",
+      "artifacts": [
+        {
+          "url": "https://developers.openai.com/blog/eval-skills"
+        }
+      ]
+    },
+    {
+      "id": "EV-03",
+      "title": "Agent Improvement Loop",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Behavioral evaluations",
+      "artifacts": [
+        {
+          "url": "https://developers.openai.com/cookbook/examples/agents_sdk/agent_improvement_loop"
+        }
+      ]
+    },
+    {
+      "id": "EV-04",
+      "title": "Anthropic Skill Creator",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Behavioral evaluations",
+      "artifacts": [
+        {
+          "url": "https://github.com/anthropics/skills/tree/main/skills/skill-creator"
+        }
+      ]
+    },
+    {
+      "id": "EV-05",
+      "title": "Promptfoo Coding Agent Evaluation Guide",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Behavioral evaluations",
+      "artifacts": [
+        {
+          "url": "https://github.com/promptfoo/promptfoo/blob/main/site/docs/guides/evaluate-coding-agents.md"
+        }
+      ]
+    },
+    {
+      "id": "EV-06",
+      "title": "Vercel Evaluating AI Coding Agents",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Behavioral evaluations",
+      "artifacts": [
+        {
+          "url": "https://vercel.com/i/evaluating-ai-coding-agents"
+        }
+      ]
+    },
+    {
+      "id": "EV-07",
+      "title": "Do They Do as They Are Told?",
+      "priority": "A",
+      "original_status": "unresolved",
+      "category": "Behavioral evaluations",
+      "artifacts": [
+        {
+          "url": "https://arxiv.org/abs/2611.13709"
+        }
+      ]
+    },
+    {
+      "id": "EV-08",
+      "title": "Promptfoo",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Behavioral evaluations",
+      "artifacts": [
+        {
+          "url": "https://github.com/promptfoo/promptfoo"
+        }
+      ]
+    },
+    {
+      "id": "EV-09",
+      "title": "METR Developer Productivity Experiment Redesign",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Behavioral evaluations",
+      "artifacts": [
+        {
+          "url": "https://metr.org/blog/2026-02-24-uplift-update/"
+        }
+      ]
+    },
+    {
+      "id": "EV-10",
+      "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+      "priority": "A",
+      "original_status": "partial_reference",
+      "category": "Behavioral evaluations",
+      "artifacts": [
+        {
+          "url": "https://www.skillsbench.ai/"
+        },
+        {
+          "url": "https://arxiv.org/abs/2602.12670",
+          "pinned": "https://arxiv.org/abs/2602.12670v4"
+        },
+        {
+          "url": "https://github.com/benchflow-ai/skillsbench",
+          "pinned": "https://github.com/benchflow-ai/skillsbench/tree/9301fe0c48f96e7fa19abea223f50ed48f5fa8c5"
+        }
+      ]
+    },
+    {
+      "id": "EV-11",
+      "title": "SWE-Skills-Bench: Do Agent Skills Actually Help in Real-World Software Engineering?",
+      "priority": "A",
+      "original_status": "partial_reference",
+      "category": "Behavioral evaluations",
+      "artifacts": [
+        {
+          "url": "https://arxiv.org/abs/2603.15401",
+          "pinned": "https://arxiv.org/abs/2603.15401v2"
+        },
+        {
+          "url": "https://github.com/GeniusHTX/SWE-Skills-Bench"
+        }
+      ]
+    },
+    {
+      "id": "EV-12",
+      "title": "What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench",
+      "priority": "A",
+      "original_status": "verified_reference",
+      "category": "Behavioral evaluations",
+      "artifacts": [
+        {
+          "url": "https://arxiv.org/abs/2611.33943",
+          "pinned": "https://arxiv.org/abs/2611.33943v2"
+        }
+      ]
+    },
+    {
+      "id": "EV-13",
+      "title": "Empirical Study of Agent Skills Downstream Utility",
+      "priority": "A",
+      "original_status": "unresolved",
+      "category": "Behavioral evaluations",
+      "artifacts": [
+        {
+          "url": "https://arxiv.org/abs/2610.08875"
+        }
+      ]
+    },
+    {
+      "id": "EV-14",
+      "title": "BenchFlow Skill Evaluations",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Behavioral evaluations",
+      "artifacts": [
+        {
+          "url": "https://github.com/benchflow-ai/benchflow/blob/main/docs/skill-eval.md"
+        }
+      ]
+    },
+    {
+      "id": "CT-01",
+      "title": "AGENTS.md outperforms skills in our agent evals",
+      "priority": "A",
+      "original_status": "verified_reference",
+      "category": "Context engineering",
+      "artifacts": [
+        {
+          "url": "https://vercel.com/blog/agents-md-outperforms-skills-in-our-agent-evals"
+        }
+      ]
+    },
+    {
+      "id": "CT-02",
+      "title": "Evaluating AGENTS.md: Are Repository-Level Context Files Helpful for Coding Agents?",
+      "priority": "A",
+      "original_status": "verified_reference",
+      "category": "Context engineering",
+      "artifacts": [
+        {
+          "url": "https://arxiv.org/abs/2602.11988",
+          "pinned": "https://arxiv.org/abs/2602.11988v3"
+        }
+      ]
+    },
+    {
+      "id": "CT-03",
+      "title": "Do Context Files Help Coding Agents? A Two-Agent Ablation Study on Real Repositories",
+      "priority": "A",
+      "original_status": "verified_reference",
+      "category": "Context engineering",
+      "artifacts": [
+        {
+          "url": "https://arxiv.org/abs/2607.27250",
+          "pinned": "https://arxiv.org/abs/2607.27250v1"
+        }
+      ]
+    },
+    {
+      "id": "CT-04",
+      "title": "Evidence-Based Template for Agent Instruction Files",
+      "priority": "A",
+      "original_status": "unresolved",
+      "category": "Context engineering",
+      "artifacts": [
+        {
+          "url": "https://arxiv.org/abs/2611.02383"
+        }
+      ]
+    },
+    {
+      "id": "CT-05",
+      "title": "Aider Repository Map",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Context engineering",
+      "artifacts": [
+        {
+          "url": "https://github.com/Aider-AI/aider/blob/main/aider/website/docs/repomap.md"
+        }
+      ]
+    },
+    {
+      "id": "CT-06",
+      "title": "Effective Context Engineering",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Context engineering",
+      "artifacts": [
+        {
+          "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+        }
+      ]
+    },
+    {
+      "id": "CT-07",
+      "title": "Code Execution with MCP",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Context engineering",
+      "artifacts": [
+        {
+          "url": "https://www.anthropic.com/engineering/code-execution-with-mcp"
+        }
+      ]
+    },
+    {
+      "id": "CT-08",
+      "title": "AGENTS.md specification",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Context engineering",
+      "artifacts": [
+        {
+          "url": "https://agents.md/"
+        }
+      ]
+    },
+    {
+      "id": "CT-09",
+      "title": "Agent Skills specification and source",
+      "priority": "A",
+      "original_status": "verified_reference",
+      "category": "Context engineering",
+      "artifacts": [
+        {
+          "url": "https://github.com/agentskills/agentskills",
+          "pinned": "https://github.com/agentskills/agentskills/tree/83021e2be457a9b6679148719c1f6074f0ad975e"
+        }
+      ]
+    },
+    {
+      "id": "CT-10",
+      "title": "Beyond Token Savings: Context Compression",
+      "priority": "A",
+      "original_status": "unresolved",
+      "category": "Context engineering",
+      "artifacts": [
+        {
+          "url": "https://arxiv.org/abs/2609.32961"
+        }
+      ]
+    },
+    {
+      "id": "CT-11",
+      "title": "Analyzing and Mitigating Cost-Inefficient Behaviors in Coding Agents",
+      "priority": "A",
+      "original_status": "verified_reference",
+      "category": "Context engineering",
+      "artifacts": [
+        {
+          "url": "https://arxiv.org/abs/2609.30725",
+          "pinned": "https://arxiv.org/abs/2609.30725v3"
+        }
+      ]
+    },
+    {
+      "id": "CT-12",
+      "title": "CompactionBench",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Context engineering",
+      "artifacts": [
+        {
+          "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2026/10/CompactionBench_preprint.pdf"
+        }
+      ]
+    },
+    {
+      "id": "FW-01",
+      "title": "Superpowers",
+      "priority": "A",
+      "original_status": "verified_reference",
+      "category": "Frameworks",
+      "artifacts": [
+        {
+          "url": "https://github.com/obra/superpowers",
+          "pinned": "https://github.com/obra/superpowers/tree/22f0b463e7a5e579904dd6211a520321035526f7"
+        }
+      ]
+    },
+    {
+      "id": "FW-02",
+      "title": "OpenSpec",
+      "priority": "A",
+      "original_status": "verified_reference",
+      "category": "Frameworks",
+      "artifacts": [
+        {
+          "url": "https://github.com/Fission-AI/OpenSpec",
+          "pinned": "https://github.com/Fission-AI/OpenSpec/tree/5ef1c351f2e66fff6a15a39d61b352746afd57b0"
+        }
+      ]
+    },
+    {
+      "id": "FW-03",
+      "title": "GitHub Spec Kit",
+      "priority": "A",
+      "original_status": "verified_reference",
+      "category": "Frameworks",
+      "artifacts": [
+        {
+          "url": "https://github.com/github/spec-kit",
+          "pinned": "https://github.com/github/spec-kit/tree/e43b5315c06a8ce4ddd0e4b8d992a7498050b4fc"
+        }
+      ]
+    },
+    {
+      "id": "FW-04",
+      "title": "Mini-SWE-agent",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Frameworks",
+      "artifacts": [
+        {
+          "url": "https://github.com/SWE-agent/mini-swe-agent"
+        }
+      ]
+    },
+    {
+      "id": "FW-05",
+      "title": "Aider",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Frameworks",
+      "artifacts": [
+        {
+          "url": "https://github.com/Aider-AI/aider"
+        }
+      ]
+    },
+    {
+      "id": "FW-06",
+      "title": "Pi coding agent",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Frameworks",
+      "artifacts": [
+        {
+          "url": "https://github.com/badlogic/pi-mono"
+        }
+      ]
+    },
+    {
+      "id": "FW-07",
+      "title": "OpenCode",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Frameworks",
+      "artifacts": [
+        {
+          "url": "https://github.com/anomalyco/opencode"
+        }
+      ]
+    },
+    {
+      "id": "FW-08",
+      "title": "OpenHands",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Frameworks",
+      "artifacts": [
+        {
+          "url": "https://github.com/OpenHands/OpenHands"
+        }
+      ]
+    },
+    {
+      "id": "FW-09",
+      "title": "OpenAI Codex",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Frameworks",
+      "artifacts": [
+        {
+          "url": "https://github.com/openai/codex"
+        }
+      ]
+    },
+    {
+      "id": "FW-10",
+      "title": "Anthropic Skills",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Frameworks",
+      "artifacts": [
+        {
+          "url": "https://github.com/anthropics/skills"
+        }
+      ]
+    },
+    {
+      "id": "FW-11",
+      "title": "Agent Skills standard",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Frameworks",
+      "artifacts": [
+        {
+          "url": "https://agentskills.io/"
+        }
+      ]
+    },
+    {
+      "id": "RS-01",
+      "title": "From Code Completion to Agentic Development",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Research foundations",
+      "artifacts": [
+        {
+          "url": "https://link.springer.com/article/10.1007/s41019-026-00371-9"
+        }
+      ]
+    },
+    {
+      "id": "RS-02",
+      "title": "From Delegation to Action Approval",
+      "priority": "A",
+      "original_status": "unresolved",
+      "category": "Research foundations",
+      "artifacts": [
+        {
+          "url": "https://arxiv.org/abs/2611.10058"
+        }
+      ]
+    },
+    {
+      "id": "RS-03",
+      "title": "METR November 2026 Capability Update",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Research foundations",
+      "artifacts": [
+        {
+          "url": "https://metr.substack.com/p/2026-11-20-q4-2026-capability-update"
+        }
+      ]
+    },
+    {
+      "id": "RS-04",
+      "title": "Anthropic Engineering Publications",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Research foundations",
+      "artifacts": [
+        {
+          "url": "https://www.anthropic.com/engineering"
+        }
+      ]
+    },
+    {
+      "id": "RS-05",
+      "title": "OpenAI Cookbook",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Research foundations",
+      "artifacts": [
+        {
+          "url": "https://github.com/openai/openai-cookbook"
+        }
+      ]
+    },
+    {
+      "id": "CM-01",
+      "title": "Reducing Codex token usage",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Community evidence",
+      "artifacts": [
+        {
+          "url": "https://www.reddit.com/r/codex/comments/1t6iulo/i_cut_codex_token_usage_50_with_one_agentsmd_rule/"
+        }
+      ]
+    },
+    {
+      "id": "CM-02",
+      "title": "Lightweight orchestration and scoped subagents",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Community evidence",
+      "artifacts": [
+        {
+          "url": "https://www.reddit.com/r/codex/comments/1vcrwsi/for_those_who_dont_know_how_to_set_up_sol/"
+        }
+      ]
+    },
+    {
+      "id": "CM-03",
+      "title": "OpenAI Harness Engineering discussion",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Community evidence",
+      "artifacts": [
+        {
+          "url": "https://www.reddit.com/r/codex/comments/1r2pw9q/read_this_or_stay_behind/"
+        }
+      ]
+    },
+    {
+      "id": "CM-04",
+      "title": "Avoiding unnecessary greenfield compatibility work",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Community evidence",
+      "artifacts": [
+        {
+          "url": "https://www.reddit.com/r/codex/comments/1uzndrp/a_simple_oneliner_in_agentsmd_saved_me_20k_lines/"
+        }
+      ]
+    },
+    {
+      "id": "CM-05",
+      "title": "Agent orchestration overhead",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Community evidence",
+      "artifacts": [
+        {
+          "url": "https://www.reddit.com/r/codex/comments/1wffvur/codex_system_prompt_still_forces_agents_to_wake/"
+        }
+      ]
+    },
+    {
+      "id": "CM-06",
+      "title": "PROMPT.md and STATE.md",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Community evidence",
+      "artifacts": [
+        {
+          "url": "https://www.reddit.com/r/codex/comments/1vw6po6/a_simple_trick_that_made_long_ai_agent_tasks_way/"
+        }
+      ]
+    },
+    {
+      "id": "CM-07",
+      "title": "Measuring instruction-file sizes",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Community evidence",
+      "artifacts": [
+        {
+          "url": "https://www.reddit.com/r/codex/comments/1xxx2lx/codex_silently_stops_loading_agentsmd_at_32_kib_i/"
+        }
+      ]
+    },
+    {
+      "id": "CM-08",
+      "title": "Managing repository instructions",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Community evidence",
+      "artifacts": [
+        {
+          "url": "https://www.reddit.com/r/codex/comments/1t248sh/managing_your_agentsmd/"
+        }
+      ]
+    },
+    {
+      "id": "CM-09",
+      "title": "Preventing agent overengineering",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Community evidence",
+      "artifacts": [
+        {
+          "url": "https://www.reddit.com/r/codex/comments/1v5dn0i/what_prompts_or_agentsmd_rules_keep_codex_from/"
+        }
+      ]
+    },
+    {
+      "id": "CM-10",
+      "title": "Proportional context retrieval and validation",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Community evidence",
+      "artifacts": [
+        {
+          "url": "https://www.reddit.com/r/codex/comments/1w1j1qi/could_an_agentsmd_file_actually_reduce_codex/"
+        }
+      ]
+    },
+    {
+      "id": "CM-11",
+      "title": "Codex Workflow",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Community evidence",
+      "artifacts": [
+        {
+          "url": "https://github.com/viettran-edgeAI/codex_workflow"
+        }
+      ]
+    },
+    {
+      "id": "CM-12",
+      "title": "Comparative skill evaluation across models",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Community evidence",
+      "artifacts": [
+        {
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1srpv7c/tested_9_models_with_and_without_agent_skills/"
+        },
+        {
+          "url": "https://tessl.io/blog/anthropic-openai-or-cursor-model-for-your-agent-skills-7-learnings-from-running-880-evals-including-opus-47/"
+        }
+      ]
+    },
+    {
+      "id": "CM-13",
+      "title": "November community-selected Codex skills",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Community evidence",
+      "artifacts": [
+        {
+          "url": "https://www.reddit.com/r/codex/comments/1xwbaex/my_10_favorite_codex_skills_of_this_week_drop/"
+        }
+      ]
+    },
+    {
+      "id": "BM-01",
+      "title": "Harbor",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Benchmarks",
+      "artifacts": [
+        {
+          "url": "https://github.com/harbor-framework/harbor"
+        },
+        {
+          "url": "https://doi.org/10.5281/zenodo.20953922"
+        }
+      ]
+    },
+    {
+      "id": "BM-02",
+      "title": "Terminal-Bench",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Benchmarks",
+      "artifacts": [
+        {
+          "url": "https://github.com/harbor-framework/terminal-bench/releases"
+        }
+      ]
+    },
+    {
+      "id": "BM-03",
+      "title": "SWE-bench Pro V2",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Benchmarks",
+      "artifacts": [
+        {
+          "url": "https://github.com/scaleapi/SWE-bench_Pro-os/tree/main/v2"
+        },
+        {
+          "url": "https://huggingface.co/datasets/ScaleAI/SWE-bench_Pro"
+        }
+      ]
+    },
+    {
+      "id": "BM-04",
+      "title": "SWE-bench-Live",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Benchmarks",
+      "artifacts": [
+        {
+          "url": "https://github.com/microsoft/SWE-bench-Live"
+        }
+      ]
+    },
+    {
+      "id": "BM-05",
+      "title": "SWE-rebench",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Benchmarks",
+      "artifacts": [
+        {
+          "url": "https://github.com/SWE-rebench"
+        }
+      ]
+    },
+    {
+      "id": "BM-06",
+      "title": "Artificial Analysis Coding Agent Index methodology",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Benchmarks",
+      "artifacts": [
+        {
+          "url": "https://artificialanalysis.ai/methodology/coding-agents-benchmarking"
+        }
+      ]
+    },
+    {
+      "id": "BM-07",
+      "title": "Harness Eval",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Benchmarks",
+      "artifacts": [
+        {
+          "url": "https://github.com/natea/harness-eval"
+        }
+      ]
+    },
+    {
+      "id": "BM-08",
+      "title": "Independent Agent Evaluation",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Benchmarks",
+      "artifacts": [
+        {
+          "url": "https://github.com/c0ze/agent-evaluation"
+        },
+        {
+          "url": "https://c0ze.github.io/agent-evaluation/"
+        }
+      ]
+    },
+    {
+      "id": "SC-01",
+      "title": "OWASP Top 10 for Agentic Applications 2026",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Security",
+      "artifacts": [
+        {
+          "url": "https://genai.owasp.org/top-10-for-agentic-applications-2026/"
+        }
+      ]
+    },
+    {
+      "id": "SC-02",
+      "title": "Scanning the Harness: Configuration Exposures in AI Coding-Agent Supply Chains",
+      "priority": "A",
+      "original_status": "verified_reference",
+      "category": "Security",
+      "artifacts": [
+        {
+          "url": "https://arxiv.org/abs/2609.07360",
+          "pinned": "https://arxiv.org/abs/2609.07360v3"
+        }
+      ]
+    },
+    {
+      "id": "SC-03",
+      "title": "Beyond the Payload: Repository Poisoning",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Security",
+      "artifacts": [
+        {
+          "url": "https://aclanthology.org/2026.emnlp-main.932/"
+        }
+      ]
+    },
+    {
+      "id": "SC-04",
+      "title": "Coding Agents Propagate Vulnerabilities",
+      "priority": "A",
+      "original_status": "unresolved",
+      "category": "Security",
+      "artifacts": [
+        {
+          "url": "https://arxiv.org/abs/2611.11455"
+        }
+      ]
+    },
+    {
+      "id": "SC-05",
+      "title": "Cisco Skill Scanner",
+      "priority": "A",
+      "original_status": "not_attempted",
+      "category": "Security",
+      "artifacts": [
+        {
+          "url": "https://github.com/cisco-ai-defense/skill-scanner"
+        }
+      ]
+    },
+    {
+      "id": "SC-06",
+      "title": "Security-first Agent Skills Catalogue",
+      "priority": "B",
+      "original_status": "not_attempted",
+      "category": "Security",
+      "artifacts": [
+        {
+          "url": "https://github.com/thirtysix/awesome-agent-skills"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+name: R1 bounded collection
+on:
+  push:
+    branches: ['research-r1-acquisition']
+    paths: ['research/discovery/transfer-inventory.json', 'research/validation/collect.py', '.github/workflows/research-r1-collection.yml']
+permissions:
+  contents: read
+jobs:
+  collect:
+    if: github.ref_name == 'research-r1-acquisition'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Probe original references and collect reviewed PDF candidates
+        run: python3 research/validation/collect.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: r1-collection-review
+          path: r1-collection/
+          if-no-files-found: error
+          retention-days: 7
