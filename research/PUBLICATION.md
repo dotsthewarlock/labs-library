@@ -1,6 +1,6 @@
 # R1 publication evidence
 
-**ACCEPTED — 2026-12-02.** R1 catalogue v1.0.0 is published and independently verified. This living evidence file is intentionally excluded from the immutable release package. **R2 ACCEPTED — 2026-12-02:** bounded pragmatic engineering review and publication usability correction completed; see R2 acceptance below. R3 strategy published in the living research structure; R4–R6 not started. R1 evidence and immutable archive remain unchanged.
+**ACCEPTED — 2026-12-02.** R1 catalogue v1.0.0 is published and independently verified. This living evidence file is intentionally excluded from the immutable release package. **R2 ACCEPTED — 2026-12-02:** bounded pragmatic engineering review and publication usability correction completed; see R2 acceptance below. R3 strategy published in the living research structure; R4 bounded comparative audit repository-published; R5–R6 not started. R1 evidence and immutable archive remain unchanged.
 
 ## Exact release and evidence
 - Source: `3ba7c9b6ca31ef5522fe02188573aff4bcc1a2da`; validated and promoted release: `b5b17a6c134770f1dde22a114bdcd6cfcd3c60b8`.
@@ -34,3 +34,6 @@ All required R1 collection, integrity, provenance, rights/disposition, offline u
 
 ## R3 strategy — 2026-12-02
 - [Audit strategy](audits/r3/STRATEGY.md): bounded methodology, metrics, sampling, prioritization and acceptance criteria; no R4 execution. Container adoption deferred; browser security remediation remains separate unresolved maintenance. Historical roadmap and archive remain immutable. Repository publication only; no claim of live deployment or user acceptance.
+
+## R4 comparative audit — 2026-12-02
+- [Audit](audits/r4/AUDIT.md) · [Episode register](audits/r4/EPISODES.json) · [Friction register](audits/r4/FRICTION.json). Six selected episodes accounted for, partial evidence explicitly bounded; eight findings prioritized. No full-cycle time baseline, no measured token or active-human-time claim. R3 Pages run 46965598422 succeeded at exact R3 revision; R4 repository publication only, live content not verified. CI adoption deferred; browser security maintenance unresolved. No R5/R6 execution or application change.

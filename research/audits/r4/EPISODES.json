@@ -1,0 +1,596 @@
+{
+  "version": 1,
+  "baseline": "fa574d8733e9512e3ff7d948b9faf8fe6ce3b5df",
+  "protected_labs": "9e3d1c4a4a78b920d7e7767b8deffc8cf3f80755",
+  "coverage": {
+    "selected": 6,
+    "accounted_for": 6,
+    "full_cycle_elapsed_measured": 0,
+    "active_human_time_measured": 0,
+    "token_cost_measured": 0,
+    "primary_run_windows": 4,
+    "artifact_window": 1,
+    "unavailable_window": 1
+  },
+  "episodes": [
+    {
+      "id": "R4-01",
+      "title": "R3 strategy publication",
+      "risk": "low/documentation",
+      "path": "standard authorization, lean execution",
+      "objective": "Publish bounded audit methodology and living status",
+      "acceptance": "Exact two-file candidate, expected-head publication, protected baseline verification",
+      "authority": "Explicit strategy publication only; no R4 execution",
+      "status": "repository published; Pages success; no independent served-content check or user acceptance",
+      "sources": [
+        "https://github.com/dotsthewarlock/labs-library/commit/fa574d8733e9512e3ff7d948b9faf8fe6ce3b5df",
+        "https://github.com/dotsthewarlock/labs-library/actions/runs/46965598422",
+        "Observed current-stream GO and tool results (sanitized; private transcript not published)"
+      ],
+      "window": {
+        "start": "2026-12-02T20:38:39Z",
+        "end": "2026-12-02T20:39:13Z",
+        "timezone": "UTC",
+        "seconds": 34,
+        "scope": "Pages run created to terminal update",
+        "evidence": "reconstructed",
+        "is_full_cycle": false
+      },
+      "sequence": [
+        "One observed R3 GO",
+        "Read canonical records and verify heads",
+        "Build exact two-file candidate; compare and reread",
+        "Expected-head promotion and independent main/Labs checks",
+        "Pages terminal success"
+      ],
+      "metrics": {
+        "elapsed": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "Initial request timestamp unavailable; Pages span separately recorded",
+          "denominator": null
+        },
+        "interventions": {
+          "value": 1,
+          "unit": "observed GO submission",
+          "evidence": "direct",
+          "basis": "One R3 execution submission in visible thread; prior SPEC and design outside this count",
+          "denominator": 1
+        },
+        "correctness": {
+          "value": 2,
+          "unit": "authorized files",
+          "evidence": "direct",
+          "basis": "Exact candidate bytes and two-file diff; deployment success; no count of every possible gate",
+          "denominator": 2
+        },
+        "recovery": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "No recoverable failure observed; zero denominator, N/A",
+          "denominator": null
+        },
+        "validation": {
+          "value": 0,
+          "unit": "browser reruns",
+          "evidence": "direct",
+          "basis": "Documentation-only delta, no browser regression needed; [skip ci] used",
+          "denominator": 1
+        },
+        "context": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "No complete action/word telemetry",
+          "denominator": null
+        },
+        "continuity": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "Not a restart episode; no scored checkpoint denominator",
+          "denominator": null
+        },
+        "overhead": {
+          "value": 34,
+          "unit": "seconds",
+          "evidence": "reconstructed",
+          "basis": "Pages run window only",
+          "denominator": 1
+        }
+      },
+      "missing": [
+        "Total cycle duration",
+        "Active human time",
+        "Live served content",
+        "Escaped defects"
+      ]
+    },
+    {
+      "id": "R4-02",
+      "title": "Balance Companion iterative release",
+      "risk": "application with sensitive local data",
+      "path": "standard/controlled boundaries",
+      "objective": "Deliver guided balance-check companion with safe persistence and manual verification",
+      "acceptance": "Actual userscript installation, guided actions, persistence and safe runtime regression; final v0.5.0 acceptance not established",
+      "authority": "Historical feature-release requests described in project summaries; exact authorization sequence not fully available",
+      "status": "partial; artifact versions and diagnostics existence verified, latest runtime acceptance unknown",
+      "sources": [
+        "Private Library metadata and bounded header reads: v0.1.0 userscript, v0.2.1 copy utility, diagnostics JSON; sanitized aggregate only",
+        "Project summary leads: v0.5.0 guided queue and subsequent diagnostics request (not original transcript)"
+      ],
+      "window": {
+        "start": "2026-12-02T18:22:43Z",
+        "end": "2026-12-02T19:30:14Z",
+        "timezone": "UTC",
+        "seconds": 4051,
+        "scope": "First located userscript artifact to located diagnostics file creation; not version 0.5.0 completion",
+        "evidence": "reconstructed",
+        "is_full_cycle": false
+      },
+      "sequence": [
+        "Version 0.1.0 artifact",
+        "Version 0.2.1 copy utility artifact",
+        "Diagnostics artifact",
+        "Later v0.5.0 and diagnostic review are summary leads only"
+      ],
+      "metrics": {
+        "elapsed": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "Request and verified outcome timestamps missing",
+          "denominator": null
+        },
+        "interventions": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "Full transcript not available",
+          "denominator": null
+        },
+        "correctness": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "Header versions verified, runtime gates and escaped defects unknown",
+          "denominator": null
+        },
+        "recovery": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "Diagnostics content not adjudicated; no failure count",
+          "denominator": null
+        },
+        "validation": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "No exact candidate test results retrieved",
+          "denominator": null
+        },
+        "context": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "No trace of code reuse or duplicate retrieval",
+          "denominator": null
+        },
+        "continuity": {
+          "value": 3,
+          "unit": "artifact categories located",
+          "evidence": "direct",
+          "basis": "Userscript, copy utility, diagnostic JSON; not evidence of complete checkpoint or runtime acceptance",
+          "denominator": 3
+        },
+        "overhead": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "Artifact interval not attributable to avoidable overhead",
+          "denominator": null
+        }
+      },
+      "missing": [
+        "Complete transcript",
+        "Final version artifact and runtime acceptance",
+        "Test records",
+        "Active human time",
+        "Exact recovery sequence"
+      ]
+    },
+    {
+      "id": "R4-03",
+      "title": "Decathlon r12 regression boundary",
+      "risk": "complex application/persistence",
+      "path": "controlled validation",
+      "objective": "Historical r12 validation and protection of application behavior",
+      "acceptance": "Actual Chromium domain, persistence, backup, responsive, version and archive gates; no current application change",
+      "authority": "Historical validation evidence only; current audit read-only",
+      "status": "exact historical validation run succeeded; no independent current user acceptance",
+      "sources": [
+        "https://github.com/dotsthewarlock/labs/actions/runs/46747439277",
+        "Job 143000981283: actual PASS log lines",
+        "https://github.com/dotsthewarlock/labs/commit/9d74334fef4c43ac8023feb1b924af4eb035a049"
+      ],
+      "window": {
+        "start": "2026-12-01T21:18:49Z",
+        "end": "2026-12-01T21:23:48Z",
+        "timezone": "UTC",
+        "seconds": 299,
+        "scope": "Historical validation run created to terminal update",
+        "evidence": "reconstructed",
+        "is_full_cycle": false
+      },
+      "sequence": [
+        "Historical revision checkout and runtime provisioning",
+        "34 actual browser regressions; four viewport checks",
+        "Disposable version synchronization, archive and clean adoption verification",
+        "Success"
+      ],
+      "metrics": {
+        "elapsed": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "Initial change request and final user acceptance unavailable",
+          "denominator": null
+        },
+        "interventions": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "Historical conversation not retrieved",
+          "denominator": null
+        },
+        "correctness": {
+          "value": 34,
+          "unit": "browser regressions passed",
+          "evidence": "direct",
+          "basis": "Log reports 34 passes; four viewport passes separately observed; no escaped defect count",
+          "denominator": 34
+        },
+        "recovery": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "No failed job observed in selected run; denominator N/A",
+          "denominator": null
+        },
+        "validation": {
+          "value": 10,
+          "unit": "seconds",
+          "evidence": "direct",
+          "basis": "Decathlon validator reported elapsed 10.0s; excludes provisioning and other toolkit checks",
+          "denominator": 1
+        },
+        "context": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "No full execution trace",
+          "denominator": null
+        },
+        "continuity": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "No restart episode observed",
+          "denominator": null
+        },
+        "overhead": {
+          "value": 299,
+          "unit": "seconds",
+          "evidence": "reconstructed",
+          "basis": "Entire run window; provisioning dominates relative to 10s domain check, not a measured avoidable cost",
+          "denominator": 1
+        }
+      },
+      "missing": [
+        "Full implementation chronology",
+        "Human actions",
+        "Escaped defects",
+        "Exact provisioning breakdown not re-retrieved"
+      ]
+    },
+    {
+      "id": "R4-04",
+      "title": "R2 usability publication and recovery",
+      "risk": "research publication/integrity",
+      "path": "standard with exact-candidate gates",
+      "objective": "Make accepted bounded review navigable while preserving R1",
+      "acceptance": "Exact review correspondence, R1 integrity, browser navigation and compatibility, Pages, user confirmation",
+      "authority": "Historical R2 bounded review/publication; no implementation adoption",
+      "status": "Accepted in living publication record; direct logs corroborate technical checks; user confirmation inherited, not independently retrieved",
+      "sources": [
+        "https://github.com/dotsthewarlock/labs-library/actions/runs/46954080791",
+        "https://github.com/dotsthewarlock/labs-library/actions/runs/46955229491",
+        "https://github.com/dotsthewarlock/labs-library/actions/runs/46956202481",
+        "https://github.com/dotsthewarlock/labs-library/actions/runs/46956640077",
+        "https://github.com/dotsthewarlock/labs-library/blob/fa574d8733e9512e3ff7d948b9faf8fe6ce3b5df/research/PUBLICATION.md"
+      ],
+      "window": {
+        "start": "2026-12-02T19:37:40Z",
+        "end": "2026-12-02T19:51:26Z",
+        "timezone": "UTC",
+        "seconds": 826,
+        "scope": "Compatibility run created to exact usability Pages terminal update; earlier source review and later user confirmation excluded",
+        "evidence": "reconstructed",
+        "is_full_cycle": false
+      },
+      "sequence": [
+        "Compatibility run success at usability revision",
+        "First dedicated acceptance run failed review/navigation step",
+        "Corrected isolated verifier checks exact 1cea219 candidate; R1 digest and three responsive viewports pass",
+        "Pages success; user verification recorded later"
+      ],
+      "metrics": {
+        "elapsed": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "R2 initial problem and actual acceptance timestamps unavailable",
+          "denominator": null
+        },
+        "interventions": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "Full recovery transcript unavailable",
+          "denominator": null
+        },
+        "correctness": {
+          "value": 1,
+          "unit": "successful dedicated acceptance attempt",
+          "evidence": "direct",
+          "basis": "One failed and one passed dedicated acceptance run; separate compatibility and Pages also passed",
+          "denominator": 2
+        },
+        "recovery": {
+          "value": 1,
+          "unit": "failed verification run followed by success",
+          "evidence": "direct",
+          "basis": "No attribution of cause or user assistance from run metadata alone",
+          "denominator": 1
+        },
+        "validation": {
+          "value": 3,
+          "unit": "responsive viewports passed",
+          "evidence": "direct",
+          "basis": "Exact review and navigation log; reused compatibility evidence, rerun justified by failure",
+          "denominator": 3
+        },
+        "context": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "Source review duplication not quantified",
+          "denominator": null
+        },
+        "continuity": {
+          "value": 1,
+          "unit": "accepted release record",
+          "evidence": "direct",
+          "basis": "Publication record contains exact revision, evidence, user-reported acceptance and limitations; no full checkpoint score",
+          "denominator": 1
+        },
+        "overhead": {
+          "value": 241,
+          "unit": "seconds",
+          "evidence": "reconstructed",
+          "basis": "Failed dedicated run creation to terminal update; not necessarily entirely avoidable",
+          "denominator": 1
+        }
+      },
+      "missing": [
+        "Initial R2 review sequence",
+        "Independent source quality verification",
+        "Exact cause of first failure",
+        "User effort",
+        "Direct served-byte verification"
+      ]
+    },
+    {
+      "id": "R4-05",
+      "title": "CI pilot and security detour",
+      "risk": "infrastructure/security",
+      "path": "controlled",
+      "objective": "Reduce CI validation latency without weakening parity and security",
+      "acceptance": "Pilot 5 valid trials/arm, performance threshold and preserved boundaries; production adoption separately security-gated",
+      "authority": "Explicit isolated pilot and conditional adoption; no promotion absent security clearance; deferred by trajectory decision",
+      "status": "Pilot completed, container adoption deferred; existing browser maintenance unresolved",
+      "sources": [
+        "https://github.com/dotsthewarlock/labs-library/blob/c044f325bef3a78b41f1e2ba9d3cd2c3a6f346e6/ci-pilot/RESULTS.md",
+        "https://github.com/dotsthewarlock/labs-library/actions/runs/46957602217",
+        "https://github.com/dotsthewarlock/labs-library/actions/runs/46959966293",
+        "https://github.com/dotsthewarlock/labs-library/actions/runs/46960265205",
+        "https://github.com/dotsthewarlock/labs-library/actions/runs/46964239939",
+        "https://github.com/dotsthewarlock/labs-library/actions/runs/46964564003",
+        "Observed current-thread seven GO submissions from corrected run through scan collection checkpoint; sanitized count only"
+      ],
+      "window": {
+        "start": "2026-12-02T19:55:59Z",
+        "end": "2026-12-02T20:34:31Z",
+        "timezone": "UTC",
+        "seconds": 2312,
+        "scope": "Initial invalid benchmark dispatch to updated image scan terminal update; planning and deferral decision outside clock",
+        "evidence": "reconstructed",
+        "is_full_cycle": false
+      },
+      "sequence": [
+        "Invalid workflow, no jobs",
+        "Superseded run failed runtime preflight",
+        "Corrected run 9/10 initial trials",
+        "Targeted retry succeeded; results persisted",
+        "Old image security hold; new image preflight and scan",
+        "Adoption deferred; no production promotion"
+      ],
+      "metrics": {
+        "elapsed": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "Initial request and final decision timestamps unavailable; investigation window separately recorded",
+          "denominator": null
+        },
+        "interventions": {
+          "value": 7,
+          "unit": "observed GO submissions",
+          "evidence": "direct",
+          "basis": "Visible subset, not full phase; two returned only execution status, five advanced recovery/persistence/security preparation; avoidability not established for all",
+          "denominator": 7
+        },
+        "correctness": {
+          "value": 9,
+          "unit": "initial valid benchmark trials",
+          "evidence": "direct",
+          "basis": "9/10 initial, 10/10 after retry; security gate not cleared",
+          "denominator": 10
+        },
+        "recovery": {
+          "value": 3,
+          "unit": "failure groups resolved technically",
+          "evidence": "reconstructed",
+          "basis": "Malformed workflow; runtime preflight defects grouped; compatibility retry. Continuation submissions required, so not a claim of fully autonomous recovery",
+          "denominator": 3
+        },
+        "validation": {
+          "value": 9,
+          "unit": "successful original trials reused",
+          "evidence": "direct",
+          "basis": "One failed job retried; no repeated full benchmark",
+          "denominator": 9
+        },
+        "context": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "No token or repeated retrieval telemetry",
+          "denominator": null
+        },
+        "continuity": {
+          "value": 7,
+          "unit": "fields in final pilot results/checkpoint record",
+          "evidence": "reconstructed",
+          "basis": "Objective, authority boundary, revision, scope, evidence, gate, next action/owner identifiable in persisted results and security hold together; not representative of all handoffs",
+          "denominator": 7
+        },
+        "overhead": {
+          "value": 343,
+          "unit": "excluded runner-seconds",
+          "evidence": "reconstructed",
+          "basis": "264 superseded-run seconds plus 79 failed control seconds; initial malformed run zero jobs; not wall-clock savings",
+          "denominator": 2
+        }
+      },
+      "supplementary": {
+        "host_median_s": 81,
+        "container_median_s": 59,
+        "median_saving_s": 22,
+        "median_improvement_pct": 27.16,
+        "sensitivity_pct": 15.11,
+        "valid_trials_per_arm": 5,
+        "status_only_go_count": 2,
+        "observed_go_count": 7,
+        "high_severity_package_findings": 3,
+        "critical_package_findings": 0,
+        "adoption": false
+      },
+      "missing": [
+        "Full start/end cycle",
+        "Active human effort",
+        "Controlled cache state",
+        "Exact avoidability of continuation submissions",
+        "Full browser vulnerability coverage"
+      ]
+    },
+    {
+      "id": "R4-06",
+      "title": "Response and prompt-preview refinement",
+      "risk": "communication-only",
+      "path": "fast/preference refinement",
+      "objective": "Reduce client rendering friction and unnecessary reporting without changing authorization",
+      "acceptance": "Collapsed exact preview; shared prompt for preview/copy/submission; optional context only when useful; measured UX benefit not established",
+      "authority": "Provisional reporting preference, not ratified standard change",
+      "status": "Current response structure observable; original refinement episode available only as project summary lead",
+      "sources": [
+        "Project summary lead describing user-reported live preview lag, no original trace available",
+        "Observed current-thread continuation panel authoring: collapsed state and one shared prompt expression; actual UI rendering not independently tested"
+      ],
+      "window": null,
+      "sequence": [
+        "Reported live preview friction (summary lead)",
+        "Provisional preference for collapsed preview and reduced reporting",
+        "Current conversation shows shared-prompt collapsed controls"
+      ],
+      "metrics": {
+        "elapsed": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "Original episode timestamps not established",
+          "denominator": null
+        },
+        "interventions": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "No original transcript count",
+          "denominator": null
+        },
+        "correctness": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "UI action behavior not independently exercised",
+          "denominator": null
+        },
+        "recovery": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "No failure denominator",
+          "denominator": null
+        },
+        "validation": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "No render benchmark",
+          "denominator": null
+        },
+        "context": {
+          "value": 1,
+          "unit": "shared prompt source pattern",
+          "evidence": "direct",
+          "basis": "Observed authored panel structure; no claim of token savings or client latency",
+          "denominator": 1
+        },
+        "continuity": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "No checkpoint scoring",
+          "denominator": null
+        },
+        "overhead": {
+          "value": null,
+          "unit": null,
+          "evidence": "unavailable",
+          "basis": "User-reported lag lead only; no measured duration",
+          "denominator": null
+        }
+      },
+      "missing": [
+        "Original conversation",
+        "Client rendering telemetry",
+        "Token/cache usage",
+        "Matched response comparison",
+        "Actual UI action testing"
+      ]
+    }
+  ]
+}

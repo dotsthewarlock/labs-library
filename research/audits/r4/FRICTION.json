@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "baseline": "fa574d8733e9512e3ff7d948b9faf8fe6ce3b5df",
+  "findings": [
+    {
+      "id": "F01",
+      "episodes": [
+        "R4-05",
+        "R4-01"
+      ],
+      "priority": "recommended-high",
+      "strength": "direct",
+      "recurrence": "2 status-only responses in 7 observed CI GO submissions; R3 one-GO counterexample",
+      "impact": "Avoidable reading/submission burden is plausible, not quantified as avoidable",
+      "rule": "STANDARD Lifecycle 6, Blockers, adaptive next action",
+      "cause": "External jobs outlive turns; some continuation prompts issued before completion",
+      "alternative": "Platform cannot continue asynchronously; a later deliberate turn remains necessary",
+      "option": "At genuine external wait checkpoint give one run link and terminal-state resume instruction; use available bounded in-turn work first, do not auto-dispatch or claim background work",
+      "effort": "low",
+      "verification": "Matched episodes: count required and avoidable relays separately, retain explicit authority; no reduction in mandatory approvals",
+      "r2": [
+        "F11",
+        "F16"
+      ]
+    },
+    {
+      "id": "F02",
+      "episodes": [
+        "R4-05"
+      ],
+      "priority": "recommended-high",
+      "strength": "reconstructed",
+      "recurrence": "One CI initiative, two superseded/invalid runs plus one failed control",
+      "impact": "343 excluded runner-seconds; 2312s investigation window for 22s median job saving",
+      "rule": "STANDARD Mission, Implementation, TRAJ",
+      "cause": "Configuration errors and security gating assessed after initial benchmark; diminishing return not checked early enough",
+      "alternative": "Security review itself necessary, not wasted; future workload and savings unknown",
+      "option": "Before supporting optimization, check feasibility/security/prerequisites, estimate expected use and savings, set one explicit effort/stopping boundary; preserve findings and defer if value no longer justified",
+      "effort": "low",
+      "verification": "Record prerequisite pass and stop decision before scaling; track total human actions/time, not just runner speed",
+      "r2": [
+        "F09",
+        "F11",
+        "F12",
+        "F17"
+      ]
+    },
+    {
+      "id": "F03",
+      "episodes": [
+        "R4-05",
+        "R4-04"
+      ],
+      "priority": "recommended-high",
+      "strength": "direct",
+      "recurrence": "Two recovery episodes; 3 CI failure groups, 1 R2 failed acceptance run",
+      "impact": "343 runner-seconds CI excluded; 241s R2 failed run window, not additive elapsed savings",
+      "rule": "STANDARD Blockers, Verification",
+      "cause": "Generated configuration/runtime compatibility and test failure; R2 root cause unverified",
+      "alternative": "Ordinary failure and retry can be legitimate; no evidence all failures preventable",
+      "option": "Cheap syntax/contract and exact-source assertions before expensive setup; diagnose concrete failure, correct only demonstrated issue, retest affected gate and reuse exact passed evidence",
+      "effort": "low-medium",
+      "verification": "First-pass pass rate; recovery without manual repair vs without any user turn; exact gate evidence; no assertion weakening",
+      "r2": [
+        "F07",
+        "F09",
+        "F10",
+        "F11"
+      ]
+    },
+    {
+      "id": "F04",
+      "episodes": [
+        "R4-01",
+        "R4-03",
+        "R4-04",
+        "R4-05"
+      ],
+      "priority": "required-preserve",
+      "strength": "direct",
+      "recurrence": "Four evidence-rich episodes show different appropriate validation boundaries",
+      "impact": "R3 no browser rerun; Decathlon 34 browser regressions and 4 viewports; R2 exact integrity/browser checks; CI reused 9 passed trials",
+      "rule": "STANDARD Proportional paths, Verification",
+      "cause": "Different risk levels warrant different evidence, not uniform exhaustive testing",
+      "alternative": "Documentation can still affect runtime navigation or build; scope check mandatory",
+      "option": "Use smallest adequate Fast/Standard/Controlled path; exact change/evidence map; revalidate changed boundaries and preserve historical acceptance",
+      "effort": "low",
+      "verification": "Gate ledger with pass/fail/not run and reasons; required gates unchanged; count redundant reruns",
+      "r2": [
+        "F07",
+        "F10",
+        "F11"
+      ]
+    },
+    {
+      "id": "F05",
+      "episodes": [
+        "R4-04",
+        "R4-05",
+        "R4-02"
+      ],
+      "priority": "recommended-high",
+      "strength": "direct/limited",
+      "recurrence": "Two persisted recovery records plus one incomplete local artifact episode",
+      "impact": "Exact revisions and successful checks recoverable; local runtime outcome unknown",
+      "rule": "STANDARD Closure, Routing and attachments",
+      "cause": "Repository checkpoints durable; local deliveries can lack linked acceptance evidence",
+      "alternative": "Private artifacts and user-runtime checks may legitimately remain external",
+      "option": "Single existing checkpoint record with objective/authority/revision/scope/evidence/gate/owner; local release manifest and sanitized diagnostics/version, preserve manual verification",
+      "effort": "low",
+      "verification": "Checkpoint completeness 7/7, restart retrieval counts, user verification status separate; no sensitive data",
+      "r2": [
+        "F01",
+        "F04",
+        "F13",
+        "F14"
+      ]
+    },
+    {
+      "id": "F06",
+      "episodes": [
+        "R4-02"
+      ],
+      "priority": "recommended-test",
+      "strength": "limited",
+      "recurrence": "One artifact progression with missing final runtime evidence",
+      "impact": "Cannot establish actual rework, reuse efficacy or deployed success",
+      "rule": "STANDARD Verification, Closure",
+      "cause": "Multiple local versions and diagnostics, missing full sequence",
+      "alternative": "Iteration may be warranted by evolving requirements; do not infer defects from version count",
+      "option": "On next actual local release use existing working logic where justified, versioned copy/install artifact, syntax/package checks, runtime fixture and concise user acceptance instructions; preserve security/data contracts",
+      "effort": "low-medium",
+      "verification": "Compare first-install success, targeted repair, artifact version and actual browser acceptance; no broad rewrite or reuse quota",
+      "r2": [
+        "F05",
+        "F06",
+        "F10",
+        "F13"
+      ]
+    },
+    {
+      "id": "F07",
+      "episodes": [
+        "R4-06"
+      ],
+      "priority": "recommended-preference/test",
+      "strength": "limited",
+      "recurrence": "One reported UX issue; current authored shared-prompt pattern",
+      "impact": "Latency and token savings not measured",
+      "rule": "STANDARD Response preflight and adaptive continuation",
+      "cause": "Possible client re-rendering and verbose duplication; original trace absent",
+      "alternative": "Collapsed UI alone does not reduce authored prompt tokens; platform behavior unverified",
+      "option": "Compact outcome/evidence/remaining gate/owner; one shared prompt, collapsed preview, no redundant summaries or decorative controls; retain mandatory facts and actionable authorization",
+      "effort": "low",
+      "verification": "Matched visible words and measured/user-reported client latency where available; separately test action/payload equivalence and required disclosures",
+      "r2": [
+        "F11",
+        "F12",
+        "F16"
+      ]
+    },
+    {
+      "id": "F08",
+      "episodes": [
+        "R4-04",
+        "R4-05",
+        "R4-06"
+      ],
+      "priority": "required-preserve",
+      "strength": "direct",
+      "recurrence": "R2 inherited source uncertainty; CI scanner coverage limitation; UI untested",
+      "impact": "Risk of false verification/acceptance claims",
+      "rule": "STANDARD Verification, Closure, Blockers",
+      "cause": "Evidence gaps and platform limits",
+      "alternative": "Proportionate explicit limits allow bounded progress; not every unknown is hard blocker",
+      "option": "Label observed/reconstructed/estimated/unavailable, distinguish repository/deployment/live/user acceptance and source verification; no fabricated citations or runtime proof",
+      "effort": "low",
+      "verification": "Audit sample claims against primary locators; 100% mandatory status and limitations accurate",
+      "r2": [
+        "F07",
+        "F15",
+        "F17",
+        "F18"
+      ]
+    }
+  ]
+}
