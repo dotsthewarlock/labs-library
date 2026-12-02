@@ -1,4 +1,7 @@
 # Library changelog
+## Living roadmap — adoption before extraction (post-v1.0.0)
+Advance P4 independent adoption before conditional P3, retaining historical milestone IDs and P5 contribution-cycle objectives. Add catalogue-first selective adoption, minimal provenance, actual browser acceptance and practical friction evidence in ADOPTION.md; activate refinement only on demonstrated consumer demand and separate authority. P4 ready awaiting a genuine project; no application, repository, starter, extraction or contribution implementation in this update. ADOPTION.md is an additional explicitly approved living-source delta beyond the historical P2c list in PROVENANCE.md; the CI allowlist now includes it alongside the original 12 paths. Immutable v1.0.0 manifest, package-source and ZIP are unchanged. No runtime/toolkit or Labs changes.
+
 ## P2c — living documentation and ownership (post-v1.0.0 snapshot)
 Canonical ownership follows verified Pages release and downloaded archive evidence. Reconciles living roadmap, compatibility links, and v1.3 action-oriented closing summary (owner, task, direct link, sufficient evidence, contextual controls, recovery). Core behavior and all archive bytes remain unchanged. These living refinements are not packaged into v1.0.0; next version may include them under separate authority.
 

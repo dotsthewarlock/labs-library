@@ -29,13 +29,21 @@ jobs:
             python - <<'PY'
           import json,pathlib,subprocess
           m=json.load(open("MANIFEST.json"))
-          allowed=set(["AGENTS.md","CHANGELOG.md","PROVENANCE.md","README.md","workflow/GPT-INSTRUCTIONS.md","workflow/LABS-PROFILE.md","workflow/LIBRARY-CHARTER.md","workflow/PROMPTS.md","workflow/README.md","workflow/RELEASE-CHECKLIST.md","workflow/ROADMAP.md","workflow/STANDARD.md"])
+          allowed=set(["ADOPTION.md","AGENTS.md","CHANGELOG.md","PROVENANCE.md","README.md","workflow/GPT-INSTRUCTIONS.md","workflow/LABS-PROFILE.md","workflow/LIBRARY-CHARTER.md","workflow/PROMPTS.md","workflow/README.md","workflow/RELEASE-CHECKLIST.md","workflow/ROADMAP.md","workflow/STANDARD.md"])
           changed=set()
           for a in m["files"]:
               if pathlib.Path(a["path"]).read_bytes()!=subprocess.check_output(["git","show",m["package_source_commit"]+":"+a["path"]]):
                   changed.add(a["path"])
           assert changed==allowed,(changed,allowed)
           print("PASS immutable archive correspondence; living doc delta",len(changed),"protected",len(m["files"])-len(changed))
+          roadmap=pathlib.Path("workflow/ROADMAP.md").read_text()
+          adoption=pathlib.Path("ADOPTION.md").read_text()
+          changelog=pathlib.Path("CHANGELOG.md").read_text()
+          assert roadmap.index("| P4 | Ready;") < roadmap.index("| P3 | Conditional;") < roadmap.index("| P5 | Planned")
+          assert "P3 is not a prerequisite for P5" in roadmap and "### P3 activation criteria" in roadmap
+          assert all(x in adoption for x in ("CATALOGUE.json","actual Chromium","Minimal adoption record","Practical friction record","separate authority"))
+          assert "ADOPTION.md is an additional explicitly approved living-source delta" in changelog
+          print("PASS adoption-first living guidance consistency")
           PY
           else
             SOURCE=$(git rev-parse HEAD)
