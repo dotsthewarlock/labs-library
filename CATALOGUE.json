@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stage": "P1 foundation",
+  "stage": "P2a release preparation",
   "assets": [
     {
       "id": "workflow.ai-first",
@@ -62,7 +62,8 @@
         "adapt"
       ],
       "evidence": [
-        "https://github.com/dotsthewarlock/labs/actions/runs/46747439277"
+        "https://github.com/dotsthewarlock/labs/actions/runs/46747439277",
+        "https://github.com/dotsthewarlock/labs-library/actions/runs/46926055264"
       ],
       "limitations": "Decathlon adapter requires original checkout; example root tools/.",
       "provenance": {
@@ -221,7 +222,8 @@
         "adapt"
       ],
       "evidence": [
-        "https://github.com/dotsthewarlock/labs/actions/runs/46747439277"
+        "https://github.com/dotsthewarlock/labs/actions/runs/46747439277",
+        "https://github.com/dotsthewarlock/labs-library/actions/runs/46926055264"
       ],
       "limitations": "Not a complete local-first starter.",
       "provenance": {
@@ -230,5 +232,6 @@
         "path": "tools/example/"
       }
     }
-  ]
+  ],
+  "library_version": "1.0.0"
 }

@@ -1,5 +1,5 @@
 # P1 provenance
-Allowlisted migration from [Labs 960268338232e6f37ef481fcbbdc1d81b35125d7](https://github.com/dotsthewarlock/labs/tree/960268338232e6f37ef481fcbbdc1d81b35125d7). Copied files must retain exact Git blob SHA (Git object hash, not SHA-256); table below is the immutable source contract. Source public; no explicit license granted in this milestone. Any new rights/redistribution decisions require user direction. Historical workflow/Toolkit ZIPs stay in Labs, no unified package or Pages in P1. Copied workflow ROADMAP/README/CHARTER describe P0 snapshot; living status is [Labs roadmap](https://github.com/dotsthewarlock/labs/blob/main/workflow/ROADMAP.md). Original toolkit Decathlon profile is a reference requiring Labs checkout. New root docs and CI are library-specific; they do not change copied assets.
+Allowlisted migration from [Labs 960268338232e6f37ef481fcbbdc1d81b35125d7](https://github.com/dotsthewarlock/labs/tree/960268338232e6f37ef481fcbbdc1d81b35125d7). The table below is the immutable historical P1 migration contract (Git blob SHA, not SHA-256). Source public; no explicit license granted in this milestone. Any new rights/redistribution decisions require user direction. Historical workflow/Toolkit ZIPs stay in Labs, no unified package or Pages in P1. Copied workflow ROADMAP/README/CHARTER describe P0 snapshot; living status is [Labs roadmap](https://github.com/dotsthewarlock/labs/blob/main/workflow/ROADMAP.md). Original toolkit Decathlon profile is a reference requiring Labs checkout. New root docs and CI are library-specific; they do not change copied assets.
 
 P0 Pages: https://github.com/dotsthewarlock/labs/actions/runs/46923231533; user supplied downloaded ZIP verified in current environment, 46,276 bytes, SHA-256 442715f6f1681da8e6d19e4d312339aaa0a72b06614283c354a97ab8467060a1, 13 members, CRC and 12 checksums passed. Download origin user-reported, live resource page not independently inspected.
 
@@ -33,3 +33,11 @@ P0 Pages: https://github.com/dotsthewarlock/labs/actions/runs/46923231533; user 
 | workflow/REVIEW.md | workflow/REVIEW.md | ad3c31174e65204c75dca4bb96d35fe069f4d48a | 2466 |
 | workflow/ROADMAP.md | workflow/ROADMAP.md | 295d13ef187654b9003bfedb5cc40129ed182d16 | 3185 |
 | workflow/STANDARD.md | workflow/STANDARD.md | da0f1d1da7cbdc4d717982f6c2e247c95634f02c | 12492 |
+
+## P2a documentation reconciliation
+P1 verified foundation: https://github.com/dotsthewarlock/labs-library/tree/79f9110569b5a098a223715921138bf0067817d7; CI 46926055264 succeeded. The four migrated documents below are intentionally revised for P2a; their original P1 blob IDs remain in the table above. The remaining 24 migrated files, including all toolkit files, runtime reference JS/CSS, Workflow STANDARD/GPT instructions and the historical case, retain exact P1 bytes. Root release/onboarding documents and catalogue are library-specific. Current release bytes and source commit are recorded in MANIFEST.json and SHA256SUMS, not in this historical migration table.
+- workflow/README.md
+- workflow/LIBRARY-CHARTER.md
+- workflow/LABS-PROFILE.md
+- workflow/ROADMAP.md
+Published canonical ownership is not transferred in P2a. No changes to existing Labs or historical standalone archives. No new license is granted.

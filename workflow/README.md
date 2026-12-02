@@ -6,4 +6,4 @@ Optional portable development support, not framework or authority grant. Adds TR
 3. RELEASE-CHECKLIST.md proportional verification and response scenarios.
 4. LIBRARY-CHARTER.md and ROADMAP.md Labs-specific direction, not requirements for unrelated projects.
 5. LABS-PROFILE.md and DECATHLON-CASE.md project-specific/historical examples; REVIEW.md rationale and superseded proposals; CHANGELOG.md changes.
-12 Markdown documents plus SHA256SUMS; canonical source workflow/ during P0, dedicated library planned. No private data or credentials. Local authority and needs prevail.
+Workflow v1.3 is included in the optional unified library v1.0.0; see ../MANIFEST.json and ../START-HERE.md. The standalone historical workflow ZIPs remain in Labs. Library development source is labs-library; existing Labs published compatibility resources remain canonical until verified P2c cutover. The behavior map in STANDARD.md is unchanged. No private data or credentials. Local authority and needs prevail.

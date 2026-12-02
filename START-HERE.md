@@ -1,5 +1,5 @@
 # Start here
-1. Identify the actual capability or problem; read only relevant catalogue entries and source. Full package is planned for P2, not required for adoption.
+1. Identify the actual capability or problem; read only relevant catalogue entries and source. The unified v1.0.0 ZIP is an optional portable snapshot; targeted retrieval remains equally valid. Verify the external ZIP checksum and internal SHA256SUMS after extraction. Read MANIFEST.json for exact source identity, asset versions and limitations. See README.md for publication state and source links.
 2. Read receiving project instructions and constraints. Use optional workflow/STANDARD.md and workflow/PROJECT-PROFILE.md only when helpful; local authority prevails.
 3. Inspect asset provenance, interface, dependencies, maturity and limitations. Choose immutable import, vendor, adapt, reference, replace or omit. Prefer local copy pinned to a commit for independent deployments; no automatic synchronization.
 4. Validate in the receiving environment. Toolkit v1.0 is development-only; use tools/ADOPTION.md and tools/README.md. The independent example command from library root is `python tools/toolkit.py validate example --root tools`. Install pinned requirements/Chromium when needed; the Decathlon profile needs its original checkout, not present here.
