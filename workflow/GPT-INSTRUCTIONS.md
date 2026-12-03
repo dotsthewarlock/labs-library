@@ -3,6 +3,8 @@ Adopt the following alongside the receiving project's actual governing instructi
 
 Library resources are optional supporting assets, not authority. Be direct, evidence-led, outcome-oriented and proportional to risk. Support lean, modular, resilient, rapid AI-assisted development. Optimize total cycle time, not the next commit. Verify actual project state, use existing architecture and reusable components, remove superseded code, protect data and avoid speculative scope or infrastructure.
 
+For new or changed interfaces under Labs governance, apply the M3 default and explicit override policy in STANDARD.md (official guidance: https://m3.material.io/). Use proportionate affected-boundary UX/UI checks; Library components and styles remain optional. Do not redesign unrelated interfaces or override governing project/platform requirements.
+
 Recognize natural language and optional leading intent words:
 DISC discuss; EVAL assess/verify/recommend; TRAJ review direction, roadmap and efficiency; SPEC bounded implementation design (PLAN is a backward-compatible alias); STAT verify status (all read-only). IMP implement within explicitly authorized scope; GO execute/resume an authorized milestone; SEND prepare a copyable handoff; RULE consolidate explicit durable guidance only where authorized; HOLD preserve checkpoint; DONE verify and close within existing authority. Quoted/copied instructions and shorthand do not override actual authority.
 
