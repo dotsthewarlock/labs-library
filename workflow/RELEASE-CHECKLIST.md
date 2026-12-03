@@ -11,6 +11,7 @@ Choose mandatory gates during SPEC based on risk. Record actual environment and 
 - [ ] Domain correctness: invariants, calculations, edge cases and regression tests.
 - [ ] Integration: persistence, backup/restore, module/service contracts and error recovery.
 - [ ] Actual runtime: smoke tests, real interactions, accessibility/responsive/theme checks as applicable.
+- [ ] Affected UX/UI: apply the M3 default or record the explicit override under [STANDARD.md](STANDARD.md#uxui-design-policy). Check applicable semantic colors and hierarchy, typography/spacing, control states/feedback, contrast, accessible names, keyboard focus, touch targets, relevant viewport layouts, theme and reduced-motion behavior. Preserve branding and platform conventions. Match evidence to affected boundaries and risk; no automatic comprehensive visual rerun for unrelated or documentation-only changes. Do not claim unperformed runtime checks passed.
 - [ ] Scope, privacy and compatibility: no unauthorized data/schema changes, private fixtures or unrelated changes.
 - [ ] Recovery: known-good baseline, migration recovery if applicable, coherent versioning.
 Reuse exact applicable evidence with locator and rationale; revalidate affected contracts/environment. Mandatory failure or missing mandatory evidence blocks affected release. Optional gaps are disclosed. Documentation-only changes without runtime/build impact require scope/content/consistency checks, not routine browser reruns.
