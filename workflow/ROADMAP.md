@@ -12,6 +12,9 @@ P0 planning baseline Labs 9d74334fef4c43ac8023feb1b924af4eb035a049: Decathlon r1
 | P3 | Conditional; deferred until demonstrated demand | Evidence-driven reference refinement only if justified; Decathlon changes require separate SPEC/GO, actual Chromium/domain regression and storage/schema compatibility |
 | P5 | Planned | Traceable upstream contribution, ratification evidence and compatible downstream adoption |
 
+## Core / Engineering Radar MVP
+The logical Core definition is in [LIBRARY-CHARTER.md](LIBRARY-CHARTER.md); [Engineering Radar](../research/RADAR.md) defines the bounded discovery policy and first comparative assessment. This is a documentation-only, non-publishing candidate until separately authorized promotion and verification. See [living research evidence](../research/PUBLICATION.md) for checkpoint. No new milestone numbering, runtime changes or independent adoption authority. The first audit may conclude no change; further refinement requires separate scoped SPEC/GO justified by evidence. P4 remains the next independent adoption milestone, P3/P5 conditional, R6 prospective practical measurement separate. Preserve operational holds and completed maintenance.
+
 ## Verified checkpoints
 
 - P0 production commit: [9602683](https://github.com/dotsthewarlock/labs/commit/960268338232e6f37ef481fcbbdc1d81b35125d7); Pages run [46923231533](https://github.com/dotsthewarlock/labs/actions/runs/46923231533) succeeded. User reported downloading v1.3 and supplied the ZIP: 46,276 bytes, SHA-256 442715f6f1681da8e6d19e4d312339aaa0a72b06614283c354a97ab8467060a1, CRC and all 12 document checksums independently verified. Download origin is user-reported; live resource page not independently inspected. P0 accepted on this evidence. Historical v1.3 archive remains immutable; this living roadmap records subsequent status and need not match the archived snapshot.
