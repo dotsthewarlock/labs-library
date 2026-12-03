@@ -56,3 +56,6 @@ The v1.0.0 manifest and archive identify immutable package-source 9c54ff5c941768
 - workflow/RELEASE-CHECKLIST.md
 - workflow/ROADMAP.md
 - workflow/STANDARD.md
+
+## Diagnostic foundation v0.1.0 candidate
+Reference extraction/adaptation from owner-controlled Labs `399943ce40fa0aea84b1852ceb369d54504d8ff0:nexus-capture-lab/index.html`; Nexus `7038f11fd6fae9cb06cce341106b05119b104692:scripts/capture_history.py` is a contract reference, not a Python port. New code and synthetic fixtures; no private data or third-party source copied. No license grant inferred. CATALOGUE.json is one additional authorized living delta; MANIFEST.json and archive retain original source identity. See components/diagnostics/README.md and CHECKPOINT.md. Existing storage/UI unchanged. Current GiftCash/userscript compatibility unverified.

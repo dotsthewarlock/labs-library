@@ -34,7 +34,7 @@ jobs:
           import json,pathlib,subprocess
           m=json.load(open("MANIFEST.json"))
           allowed=set(["ADOPTION.md","AGENTS.md","CHANGELOG.md","design/README.md","PROVENANCE.md","README.md","workflow/GPT-INSTRUCTIONS.md","workflow/LABS-PROFILE.md","workflow/LIBRARY-CHARTER.md","workflow/PROMPTS.md","workflow/README.md","workflow/RELEASE-CHECKLIST.md","workflow/ROADMAP.md","workflow/STANDARD.md"])
-          allowed.update(["tools/requirements.txt","tools/smoke.py","tools/CI-EXAMPLE.yml"])
+          allowed.update(["tools/requirements.txt","tools/smoke.py","tools/CI-EXAMPLE.yml","CATALOGUE.json"])
           changed=set()
           for a in m["files"]:
               if pathlib.Path(a["path"]).read_bytes()!=subprocess.check_output(["git","show",m["package_source_commit"]+":"+a["path"]]):
@@ -70,6 +70,8 @@ jobs:
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
           python tools/toolkit.py check example --root tools
           (cd /tmp/library-adopt && python tools/toolkit.py check example --root tools)
+          python tests/diagnostics/scope.py
+          node --experimental-default-type=module tests/diagnostics/fixtures.js
       - name: Install maintained dependencies in clean environment
         run: |
           python -m venv /tmp/labs-validate
@@ -150,6 +152,8 @@ jobs:
               assert b.version=="159.0.8154.6",b.version
               b.close()
           PY
+      - name: Diagnostic foundation actual Chromium fixtures
+        run: python tests/diagnostics/browser.py
       - name: Validate extracted unified library toolkit
         run: |
           cd /tmp/library-adopt

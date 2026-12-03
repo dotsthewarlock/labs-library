@@ -1,0 +1,10 @@
+import {passed} from './fixtures.js';
+import {serializeBounded} from '../../components/diagnostics/export.js';
+import {download} from '../../components/storage.js';
+import {el} from '../../components/ui.js';
+const status=document.getElementById('status');
+const button=document.getElementById('download');
+const report=serializeBounded({count:2,secret:'SYNTHETIC_ONLY'},{type:'object',fields:{count:{type:'integer',required:true}}},{maxBytes:128,newline:true});
+button.addEventListener('click',()=>download('synthetic-diagnostics.json',report.text));
+button.disabled=false;
+status.replaceChildren(el('span','', 'PASS '+passed));

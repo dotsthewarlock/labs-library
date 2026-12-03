@@ -231,6 +231,44 @@
         "commit": "960268338232e6f37ef481fcbbdc1d81b35125d7",
         "path": "tools/example/"
       }
+    },
+    {
+      "id": "diagnostics.foundation",
+      "category": "component",
+      "description": "Optional bounded diagnostic validation, ingestion, statistics and allowlisted export primitives",
+      "keywords": [
+        "diagnostics",
+        "privacy",
+        "JSON",
+        "statistics",
+        "bounded"
+      ],
+      "version": "0.1.0",
+      "maturity": "candidate",
+      "source": "components/diagnostics/validation.js",
+      "documentation": "components/diagnostics/README.md",
+      "interface": "ES modules validation.js, ingestion.js, statistics.js, export.js; see README",
+      "dependencies": [
+        "components/diagnostics/ingestion.js",
+        "components/diagnostics/statistics.js",
+        "components/diagnostics/export.js"
+      ],
+      "environment": "Modern browser with ES modules, Web Streams, TextEncoder/TextDecoder; no runtime dependencies",
+      "adoption": [
+        "vendor",
+        "adapt",
+        "reference"
+      ],
+      "evidence": [
+        "https://github.com/dotsthewarlock/labs/blob/399943ce40fa0aea84b1852ceb369d54504d8ff0/nexus-capture-lab/index.html",
+        "https://github.com/dotsthewarlock/nexus/blob/7038f11fd6fae9cb06cce341106b05119b104692/scripts/capture_history.py"
+      ],
+      "limitations": "Candidate; consumer owns schema, privacy, limits and domain semantics. D5 adoption and current GiftCash/userscript compatibility unverified. Not part of immutable v1.0.0 archive.",
+      "provenance": {
+        "repository": "dotsthewarlock/labs",
+        "commit": "399943ce40fa0aea84b1852ceb369d54504d8ff0",
+        "path": "nexus-capture-lab/index.html"
+      }
     }
   ],
   "library_version": "1.0.0"
