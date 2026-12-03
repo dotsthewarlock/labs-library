@@ -1,6 +1,6 @@
-# Diagnostic foundation v0.1.0 — candidate
+# Diagnostic foundation v0.1.0 — validated
 
-Optional ES modules, no runtime dependencies. Consumer chooses a pinned revision and vendors only required files; source imports are relative. No live cross-repository imports. Candidate acceptance does not authorize release or downstream adoption.
+Optional ES modules, no runtime dependencies. Consumer chooses a pinned revision and vendors only required files; source imports are relative. No live cross-repository imports. Technical acceptance: 45 assertions passed in Node and Chromium (run 47127741062 at 53df9343ed4ed508244a334ddcc132628a17ba18). Library source publication is authorized; downstream adoption requires separate authority. This asset is not included in the immutable v1.0.0 archive.
 
 - validation.js: finiteNumber / boundedInteger default to [0, 1e9], caller supplies bounds; invalid = null; enumValue accepts strings; identifier requires a full-match trusted regex and bounded length. isoTimestamp accepts timezone-qualified ISO strings, calendar-valid years 0001–9999, seconds and up to six fractional digits; emits UTC milliseconds, rejects leap seconds and invalid dates. D5 legacy Date.parse may normalize some malformed calendar dates; Nexus Python truncates to seconds; do not silently replace those contracts.
 - ingestion.js: parseBoundedJSON(Uint8Array, {maxBytes,strictUTF8}) and readBoundedJSON(Response,{maxBytes,strictUTF8,signal}); strict UTF-8 default, errors contain only stable codes. Caller owns fetch, origin, timeouts, abort signal, session limits and schema. Byte caps are not exact heap caps. JSON parsing does not make data safe; do not merge raw objects into trusted state.
