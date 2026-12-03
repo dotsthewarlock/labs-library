@@ -29,7 +29,7 @@ jobs:
             python - <<'PY'
           import json,pathlib,subprocess
           m=json.load(open("MANIFEST.json"))
-          allowed=set(["ADOPTION.md","AGENTS.md","CHANGELOG.md","PROVENANCE.md","README.md","workflow/GPT-INSTRUCTIONS.md","workflow/LABS-PROFILE.md","workflow/LIBRARY-CHARTER.md","workflow/PROMPTS.md","workflow/README.md","workflow/RELEASE-CHECKLIST.md","workflow/ROADMAP.md","workflow/STANDARD.md"])
+          allowed=set(["ADOPTION.md","AGENTS.md","CHANGELOG.md","PROVENANCE.md","README.md","design/README.md","workflow/GPT-INSTRUCTIONS.md","workflow/LABS-PROFILE.md","workflow/LIBRARY-CHARTER.md","workflow/PROMPTS.md","workflow/README.md","workflow/RELEASE-CHECKLIST.md","workflow/ROADMAP.md","workflow/STANDARD.md"])
           changed=set()
           for a in m["files"]:
               if pathlib.Path(a["path"]).read_bytes()!=subprocess.check_output(["git","show",m["package_source_commit"]+":"+a["path"]]):
