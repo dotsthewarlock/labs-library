@@ -19,6 +19,8 @@ Reuse exact applicable evidence with locator and rationale; revalidate affected 
 
 ## Delivery
 - [ ] Authorized release; protect concurrent changes; verify correct revision.
+- [ ] For the two owner-controlled Labs repositories, verify approved procedural enforcement, exact candidate and applicable acceptance evidence, separate publication authority, expected-head protection, rollback and post-promotion verification. Record the lack of server-side protection and any changed enforcement requirements; no implied authorization or bypass of actual rules.
+- [ ] Restricted validation CI security: record pinned environment, scoped advisory applicability/residual risk, trusted synthetic inputs, least privilege and no production secrets/data. Block material unresolved exposure or changes beyond the recorded scope; retain container hold. Do not equate passing functional tests or an advisory inventory with vulnerability clearance.
 - [ ] Confirm pipeline/publication status and actual artifact availability when possible.
 - [ ] Verify intended runtime and operational acceptance separately.
 - [ ] Record deviations, failed/not-run checks, limitations and next owner/action in one existing checkpoint (objective, authority, revision/artifact, scope, evidence, gate, owner/action). For local artifacts distinguish versioned delivery, installation and verified runtime.
