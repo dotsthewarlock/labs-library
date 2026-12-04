@@ -44,7 +44,12 @@ jobs:
           roadmap=pathlib.Path("workflow/ROADMAP.md").read_text()
           adoption=pathlib.Path("ADOPTION.md").read_text()
           changelog=pathlib.Path("CHANGELOG.md").read_text()
-          assert roadmap.index("| P4 | Ready;") < roadmap.index("| P3 | Conditional;") < roadmap.index("| P5 | Planned")
+          # P4 may progress from readiness to evidence-backed acceptance without changing milestone order.
+          p4_rows=[line for line in roadmap.splitlines() if line.startswith("| P4 | ")]
+          assert len(p4_rows)==1,p4_rows
+          p4=p4_rows[0]
+          assert p4.startswith("| P4 | Ready;") or (p4.startswith("| P4 | Accepted") and "[ACN-007 evidence]" in p4),p4
+          assert roadmap.index(p4) < roadmap.index("| P3 | Conditional;") < roadmap.index("| P5 | Planned")
           assert "P3 is not a prerequisite for P5" in roadmap and "### P3 activation criteria" in roadmap
           assert all(x in adoption for x in ("CATALOGUE.json","actual Chromium","Minimal adoption record","Practical friction record","separate authority"))
           assert "ADOPTION.md is an additional explicitly approved living-source delta" in changelog
