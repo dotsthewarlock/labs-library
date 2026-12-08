@@ -13,6 +13,12 @@ Optimize total elapsed time and effort from a real problem to a verified outcome
 7. Publish as authorized using the project-appropriate coherent release strategy. Verify actual publication and runtime availability separately from repository updates.
 8. Verify/accept/close: compare delivered output against accepted scope, disclose deviations and missing evidence, preserve durable checkpoint and identify next action. User acceptance of actual behavior may remain outstanding.
 
+## Canonical modification authority (Labs-governed streams)
+Labs Core, Labs Library, canonical workflow files and shared canonical resources are read-only by default. Modify them only with explicit, express, scope-specific user permission in a dedicated Labs Core, Library or workflow maintenance stream. General GO authority, application development or publication authorization, and permission to adopt Library resources do not authorize canonical changes. Application streams may retrieve, evaluate, adopt and recommend improvements; defer upstream modifications to the appropriate dedicated stream. No automatic contributions, governance amendments or cross-stream dispatch. This does not impose Labs governance on independent Library consumers.
+
+## Living guidance retrieval
+GitHub is the canonical living source. Retrieve relevant current canonical guidance at stream initialization and material development boundaries; verify actual repository state and reuse identified guidance within the same milestone, refreshing when materially relevant. Avoid duplicate project sources, stale snapshots and redundant retrieval. Memory supports continuity, not verification or authorization. Immutable archives are historical snapshots, not current governance. Adopt validated workflow and CI improvements opportunistically within authorized scope, preserving receiving-project contracts, pins, mandatory gates, hosted-only validation and security holds; no standalone or mass downstream migration.
+
 ## Proportional paths
 Fast: explicit scoped request -> implement -> validate -> authorized release -> verify. Appropriate for low-risk isolated corrections.
 Standard: assess -> propose -> design acceptance -> SPEC -> authorize -> execute -> verify -> accept. Default for substantial feature or cross-module changes.
