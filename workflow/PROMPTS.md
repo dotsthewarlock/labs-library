@@ -1,6 +1,22 @@
 # Reusable milestone prompts
 Use natural language or the leading intent shorthand. Replace bracketed fields; attach evidence or link authoritative records. Do not copy private context into public records.
 
+## Labs stream initialization (NEW)
+
+Copy the following and supply the project objective/workspace or hold for context. No execution authority is implied.
+
+```text
+EVAL — Initialize this Labs development stream. Retrieve relevant living guidance from https://github.com/dotsthewarlock/labs-library/blob/main/workflow/STANDARD.md and https://github.com/dotsthewarlock/labs-library/blob/main/workflow/GPT-INSTRUCTIONS.md; use https://github.com/dotsthewarlock/labs-library/blob/main/tools/CI-EXAMPLE.yml when validation is relevant. Verify actual project state, objective, ownership, constraints and authority. Adopt current efficiency, validation and reporting conventions. Preserve project autonomy and canonical read-only boundaries. Reuse guidance within the milestone; refresh at material boundaries. Hold for scope or recommend the next eligible action. Read-only; no implementation or publication authority.
+```
+
+## Labs existing-stream reconciliation (RESUME)
+
+Copy once at a substantive checkpoint; preserve accepted work and existing authority.
+
+```text
+EVAL — Reconcile this existing stream with current living Labs guidance: https://github.com/dotsthewarlock/labs-library/blob/main/workflow/STANDARD.md and https://github.com/dotsthewarlock/labs-library/blob/main/workflow/GPT-INSTRUCTIONS.md; consult https://github.com/dotsthewarlock/labs-library/blob/main/tools/CI-EXAMPLE.yml when relevant. Preserve accepted scope, authority, valid evidence, checkpoints, contracts and holds. Adopt compatible efficiency improvements opportunistically within authorized milestones; no restart, duplicate validation or mass migration. Canonical resources remain read-only outside expressly authorized dedicated maintenance streams. Identify only material conflicts, adjustments and next eligible action; use compact Labs reporting. Read-only; no new implementation or publication authority.
+```
+
 ## Assessment
 EVAL - Audit [concern/evidence] against [project objectives], actual implementation and applicable guidance. Distinguish observations, inference and uncertainty. Evaluate alternatives, recommend refinements and define scope/exclusions. Discussion only; do not modify or deploy.
 
