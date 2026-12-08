@@ -89,7 +89,7 @@ jobs:
           # Exercise exact shell control flow using synthetic return codes only.
           cases=[([0,0],["90s","15s"],0),([124,0,0],["90s","120s","15s"],0),([0,1,0,0],["90s","15s","120s","15s"],0),([124,124],["90s","120s"],124),([0,1,0,1],["90s","15s","120s","15s"],1)]
           for codes,budgets,expected in cases:
-              stub="codes=("+" ".join(map(str,codes))+"); n=0\ntimeout(){ echo STUB \"$2\"; local rc=\${codes[n]}; n=$((n+1)); return \"$rc\"; }\n"
+              stub="codes=("+" ".join(map(str,codes))+"); n=0\ntimeout(){ echo STUB \"$2\"; local rc=${codes[n]}; n=$((n+1)); return \"$rc\"; }\n"
               result=subprocess.run(["bash"],input=stub+script,text=True,capture_output=True,timeout=5)
               observed=[line.split()[1] for line in result.stdout.splitlines() if line.startswith("STUB ")]
               assert (result.returncode,observed)==(expected,budgets),(codes,result.returncode,observed,result.stderr)
