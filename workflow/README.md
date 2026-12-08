@@ -1,10 +1,5 @@
 # AI-first development workflow | v1.3
 Optional portable development support, not framework or authority grant. Adds TRAJ, adaptive roadmap-aware handshake, flexible intervention, attachment/manual routing. See CHANGELOG.md. v1.0/v1.1/v1.2 archives immutable.
-## Labs ChatGPT bootstrap
-- [Exact Labs project instructions (PI)](LABS-PROJECT-INSTRUCTIONS.md) — copy into the Labs ChatGPT project's instructions, not its file sources.
-- [New stream initialization](PROMPTS.md#labs-stream-initialization-new) and [existing-stream reconciliation](PROMPTS.md#labs-existing-stream-reconciliation-resume) — copy when useful.
-- [STANDARD.md](STANDARD.md) remains the authoritative adopted workflow; [GPT-INSTRUCTIONS.md](GPT-INSTRUCTIONS.md) provides portable execution guidance. Maintain living guidance here, not duplicate project sources. Update the PI copy only for material bootstrap/authority changes; manually replace ChatGPT PI when needed (no automatic synchronization). Stream prompts reference current guidance rather than replicate it. Git history provides revision provenance. These living-source additions do not alter immutable archives or confer authority.
-
 ## Start here
 1. STANDARD.md is canonical adopted behavior map; fill PROJECT-PROFILE.md for actual local constraints.
 2. GPT-INSTRUCTIONS.md concise portable guidance; PROMPTS.md milestone/handoff examples.
