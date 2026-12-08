@@ -44,7 +44,12 @@ jobs:
           roadmap=pathlib.Path("workflow/ROADMAP.md").read_text()
           adoption=pathlib.Path("ADOPTION.md").read_text()
           changelog=pathlib.Path("CHANGELOG.md").read_text()
-          assert roadmap.index("| P4 | Ready;") < roadmap.index("| P3 | Conditional;") < roadmap.index("| P5 | Planned")
+          # P4 may progress from readiness to evidence-backed acceptance without changing milestone order.
+          p4_rows=[line for line in roadmap.splitlines() if line.startswith("| P4 | ")]
+          assert len(p4_rows)==1,p4_rows
+          p4=p4_rows[0]
+          assert p4.startswith("| P4 | Ready;") or (p4.startswith("| P4 | Accepted") and "[ACN-007 evidence]" in p4),p4
+          assert roadmap.index(p4) < roadmap.index("| P3 | Conditional;") < roadmap.index("| P5 | Planned")
           assert "P3 is not a prerequisite for P5" in roadmap and "### P3 activation criteria" in roadmap
           assert all(x in adoption for x in ("CATALOGUE.json","actual Chromium","Minimal adoption record","Practical friction record","separate authority"))
           assert "ADOPTION.md is an additional explicitly approved living-source delta" in changelog
@@ -72,6 +77,24 @@ jobs:
           (cd /tmp/library-adopt && python tools/toolkit.py check example --root tools)
           python tests/diagnostics/scope.py
           node --experimental-default-type=module tests/diagnostics/fixtures.js
+          python - <<'PY'
+          import pathlib, subprocess, textwrap
+          def provision(path):
+              source=pathlib.Path(path).read_text()
+              return source.split("      - name: Bounded headless-only Chromium compatibility\n",1)[1].split("      - name: Verify browser identity\n",1)[0]
+          block=provision(".github/workflows/library-validation.yml")
+          assert block==provision("tools/CI-EXAMPLE.yml"),"Provisioning recipe drift"
+          script=textwrap.dedent(block.split("        run: |\n",1)[1])
+          subprocess.run(["bash","-n"],input=script,text=True,check=True)
+          # Exercise exact shell control flow using synthetic return codes only.
+          cases=[([0,0],["90s","15s"],0),([124,0,0],["90s","120s","15s"],0),([0,1,0,0],["90s","15s","120s","15s"],0),([124,124],["90s","120s"],124),([0,1,0,1],["90s","15s","120s","15s"],1)]
+          for codes,budgets,expected in cases:
+              stub="codes=("+" ".join(map(str,codes))+"); n=0\ntimeout(){ echo STUB \"$2\"; local rc=\${codes[n]}; n=$((n+1)); return \"$rc\"; }\n"
+              result=subprocess.run(["bash"],input=stub+script,text=True,capture_output=True,timeout=5)
+              observed=[line.split()[1] for line in result.stdout.splitlines() if line.startswith("STUB ")]
+              assert (result.returncode,observed)==(expected,budgets),(codes,result.returncode,observed,result.stderr)
+          print("PASS provisioning recipe identity, shell syntax and five synthetic control-flow cases")
+          PY
       - name: Install maintained dependencies in clean environment
         run: |
           python -m venv /tmp/labs-validate
@@ -133,18 +156,51 @@ jobs:
           print("ACTION INVENTORY",len(keys),"distinct runtime package versions;",found,"with advisories; separate applicability review required")
           PY
       - name: Bounded headless-only Chromium compatibility
+        timeout-minutes: 5
         shell: bash
         run: |
           set -euo pipefail
-          if python -m playwright install --with-deps --only-shell chromium && python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); b=p.chromium.launch(); print("HEADLESS_PROBE", b.version); assert b.version=="159.0.8154.6"; b.close(); p.stop()'; then
-            echo 'HEADLESS_ONLY_COMPATIBILITY=pass'
+          probe='from playwright.sync_api import sync_playwright; p=sync_playwright().start(); b=p.chromium.launch(); print("HEADLESS_PROBE", b.version); assert b.version=="159.0.8154.6"; b.close(); p.stop()'
+          result=pass
+          # Adopt only for compatible pinned browsers; keep native/full-browser contracts local.
+          # Reuse opportunistically in authorized milestones, never by mass migration.
+          # Use runner libraries only when the exact browser successfully launches.
+          # Full supported host provisioning remains the fallback, never a skipped gate.
+          echo 'PROVISION_HEADLESS_START budget=90s mode=runner-libraries'
+          if timeout --kill-after=5s 90s python -m playwright install --only-shell chromium; then
+            if timeout --kill-after=5s 15s python -c "$probe"; then
+              echo 'HEADLESS_ONLY_COMPATIBILITY=pass'
+            else
+              rc=$?
+              echo "PROVISION_HEADLESS_PROBE_FAILED rc=$rc"
+              result=fallback
+            fi
           else
+            rc=$?
+            echo "PROVISION_HEADLESS_INSTALL_FAILED rc=$rc"
+            result=fallback
+          fi
+          if [[ "$result" == fallback ]]; then
             echo 'HEADLESS_ONLY_COMPATIBILITY=fallback'
-            python -m playwright install --with-deps chromium
+            echo 'PROVISION_FALLBACK_START budget=120s'
+            if timeout --kill-after=5s 120s python -m playwright install --with-deps chromium; then
+              if timeout --kill-after=5s 15s python -c "$probe"; then
+                echo 'PROVISION_FALLBACK=pass'
+              else
+                rc=$?
+                echo "::error::Fallback browser identity probe failed rc=$rc"
+                exit "$rc"
+              fi
+            else
+              rc=$?
+              echo "::error::Fallback browser provisioning failed rc=$rc"
+              exit "$rc"
+            fi
           fi
       - name: Verify browser identity
+        timeout-minutes: 1
         run: |
-          python - <<'PY'
+          timeout --kill-after=5s 15s python - <<'PY'
           from playwright.sync_api import sync_playwright
           with sync_playwright() as p:
               b=p.chromium.launch()
