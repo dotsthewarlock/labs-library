@@ -54,7 +54,7 @@ Review against STANDARD.md and PROMPTS.md; documentary fixtures do not guarantee
 | Verified milestone | Roadmap-aligned continuation or closure |
 | Conflicting context | Reassess before execution |
 | Controls unavailable | Complete copyable fallback |
-| Substantive productive response | Actual compact panel plus AI preflight; collapsed exact preview and shared prompt; demo not substitute |
+| Substantive productive response | Actual compact panel plus AI preflight; preselected recommendation, colored EVAL/TRAJ/SPEC and eligible action pills, shared retained context, live collapsed-by-default exact preview and one current payload; demo not substitute |
 | Clear authorized low-risk correction | Fast path; affected checks; explicit release authority, not necessarily a separate turn |
 | Eligible scoped Quick Deploy GO | Canonical G1–G7 timing; one authorization through verified delivery; operational acceptance separate |
 | Quick Deploy critical post-publication failure | Stop affected acceptance; guarded rollback if authorized; verify recovery, no failed-candidate acceptance |
@@ -65,7 +65,7 @@ Review against STANDARD.md and PROMPTS.md; documentary fixtures do not guarantee
 | Documentation-only delta | Exact scope/content/consistency; runtime checks only where affected |
 | Local artifact delivery | Version/install instructions and actual runtime acceptance separately recorded |
 
-- [ ] Heading, eligible default, authority, destination, exact preview, payload and shared context agree; no dispatch/authority from selection/edit/copy.
+- [ ] Heading, preselected recommendation, colored intent alternatives and clear selection, authority and destination agree; context persists and preview/copy/submission remain identical after selection/context edits and preview toggles. No dispatch/authority from selection/edit/copy.
 - [ ] Intervention completion not proof; no silent waiver of mandatory gate.
 - [ ] Canonical behavior map unique; active references/version consistent; historical case retained.
 - [ ] New archive matches included source byte-for-byte, CRC/SHA-256, extraction/readability and links verified; old archives unchanged.
