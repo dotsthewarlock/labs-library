@@ -1,4 +1,7 @@
 # Library changelog
+## Living Quick Deploy v1.1 — canonical contract
+Consolidate the owner-directed low-risk application release path in workflow/STANDARD.md; supersede conflicting legacy gate timing and publication-pending continuation conventions in GPT-INSTRUCTIONS.md, RELEASE-CHECKLIST.md and PROMPTS.md. ROADMAP.md records Move Planner evidence and maintenance acceptance boundary. One explicit scoped GO covers the authorized release cycle, with mandatory pre-publication safety/enforcement, applicable hosted acceptance and separate operational acceptance. Repository-local adoption references the canonical contract. Immutable workflow changelog, v1.0.0 manifest/archive, runtime, CI triggers and protected paths remain unchanged. No downstream migration, new infrastructure or historical revalidation.
+
 ## Diagnostic foundation v0.1.0 (validated source release; 2026-12-03)
 Add optional bounded validation, ingestion, statistics and allowlisted export modules and synthetic acceptance fixtures. Living CATALOGUE.json adds one validated asset; immutable v1.0.0 manifest and archive remain unchanged. Existing validation job explicitly recognizes this living delta and runs diagnostic checks. See components/diagnostics/CHECKPOINT.md. Technical acceptance: exact candidate 53df9343ed4ed508244a334ddcc132628a17ba18, run 47127741062. Source publication authorized separately; no new ZIP, downstream adoption or ratification.
 

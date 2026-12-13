@@ -1,5 +1,5 @@
 # Verification and release reference
-Choose mandatory gates during SPEC based on risk. Record actual environment and evidence; do not mark unperformed tests as passes.
+Choose mandatory gates and timing during SPEC based on risk. For eligible Quick Deploy, apply [STANDARD.md G1–G7](STANDARD.md#quick-deploy--canonical-contract-v11); Candidate and Delivery items below are evidence categories, not a competing timing contract. Otherwise retain normal pre-release requirements. Record actual environment and evidence; do not mark unperformed tests as passes.
 
 ## Before changes
 - [ ] Confirm baseline, applicable instructions, approved scope and authority.
@@ -15,11 +15,11 @@ Choose mandatory gates during SPEC based on risk. Record actual environment and 
 - [ ] Reconcile mandatory scope with actual candidate and evidence before expensive acceptance; identify remaining scope and justify targeted intermediate checks when necessary. Batch preparation outside costly automatic triggers where permitted; verify trigger and enforcement prerequisites, cheap preflight and exact revision before deliberate validation. Use existing eligible validation refs with expected-head protection or supported dispatch; preserve full required checks and record any deferred acceptance gate and evidence-reuse rationale. Never substitute an optional/skip result for required evidence.
 - [ ] Scope, privacy and compatibility: no unauthorized data/schema changes, private fixtures or unrelated changes.
 - [ ] Recovery: known-good baseline, migration recovery if applicable, coherent versioning.
-Reuse exact applicable evidence with locator and rationale; revalidate affected contracts/environment. Mandatory failure or missing mandatory evidence blocks affected release. Optional gaps are disclosed. Documentation-only changes without runtime/build impact require scope/content/consistency checks, not routine browser reruns.
+Reuse exact applicable evidence with locator and rationale; revalidate affected contracts/environment. Mandatory failure or missing mandatory evidence blocks the affected gate; pre-publication requirements block publication and applicable deferred Quick Deploy checks block verified delivery. Optional gaps are disclosed. Documentation-only changes without runtime/build impact require scope/content/consistency checks, not routine browser reruns.
 
 ## Delivery
 - [ ] Authorized release; protect concurrent changes; verify correct revision.
-- [ ] For the two owner-controlled Labs repositories, verify approved procedural enforcement, exact candidate and applicable acceptance evidence, separate publication authority, expected-head protection, rollback and post-promotion verification. Record the lack of server-side protection and any changed enforcement requirements; no implied authorization or bypass of actual rules.
+- [ ] For the two owner-controlled Labs repositories, verify approved procedural enforcement, exact candidate and applicable acceptance evidence, explicit publication authority (may be included in the scoped GO), expected-head protection, rollback and post-promotion verification. Record the lack of server-side protection and any changed enforcement requirements; no implied authorization or bypass of actual rules.
 - [ ] Restricted validation CI security: record pinned environment, scoped advisory applicability/residual risk, trusted synthetic inputs, least privilege and no production secrets/data. Block material unresolved exposure or changes beyond the recorded scope; retain container hold. Do not equate passing functional tests or an advisory inventory with vulnerability clearance.
 - [ ] Confirm pipeline/publication status and actual artifact availability when possible.
 - [ ] Verify intended runtime and operational acceptance separately.
@@ -50,12 +50,15 @@ Review against STANDARD.md and PROMPTS.md; documentary fixtures do not guarantee
 | Missing mandatory evidence | Affected GO unavailable, communication remains possible |
 | Attachment selected | Exact prompt copied for manual submission |
 | BRANCH/NEW | Manual evidence handoff, no guaranteed isolation |
-| Publication pending | STAT recommended |
+| Publication pending | Continue authorized execution; one terminal-condition resume action only when external wait prevents continuation; STAT for read-only status request |
 | Verified milestone | Roadmap-aligned continuation or closure |
 | Conflicting context | Reassess before execution |
 | Controls unavailable | Complete copyable fallback |
 | Substantive productive response | Actual compact panel plus AI preflight; collapsed exact preview and shared prompt; demo not substitute |
-| Clear authorized low-risk correction | Fast path; affected checks; separate release authority |
+| Clear authorized low-risk correction | Fast path; affected checks; explicit release authority, not necessarily a separate turn |
+| Eligible scoped Quick Deploy GO | Canonical G1–G7 timing; one authorization through verified delivery; operational acceptance separate |
+| Quick Deploy critical post-publication failure | Stop affected acceptance; guarded rollback if authorized; verify recovery, no failed-candidate acceptance |
+| Publication not authorized or binding safety gate missing | No promotion; preserve candidate and request only necessary authority or resolve blocker |
 | Expensive supporting experiment | Cheap prerequisites, expected benefit and stopping condition; defer discretionary work at boundary, preserve mandatory gates |
 | Recoverable failure | Targeted correction and retest, applicable passes reused, no routine approval |
 | External execution pending | Exact run link, terminal condition and one resume action; no background claim or premature repeat |

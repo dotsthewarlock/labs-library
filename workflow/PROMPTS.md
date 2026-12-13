@@ -29,6 +29,9 @@ SPEC - Translate the accepted design [reference] into a lean, modular, bounded s
 ## Execution
 GO - I authorize implementation [and deployment if explicitly intended] of [exact accepted specification/reference]. Continue autonomously through the bounded milestone. Check essential prerequisites, correct recoverable failures at the affected boundary, reuse applicable passes, validate mandatory gates and stop affected execution only for unresolved hard blockers; defer discretionary work at its agreed stopping condition. Report verified outcomes, deviations, compatibility, release status and limitations.
 
+## Quick Deploy
+GO — Implement, validate and publish [exact eligible low-risk application release] under the canonical Quick Deploy contract in STANDARD.md against [baseline]. Authorize guarded corrective deployment and rollback within [scope]. Preserve [local constraints and exclusions]. Complete the authorized cycle to verified live delivery; separate user operational acceptance.
+
 ## Verification
 EVAL - Audit [actual release] versus [accepted specification]. Verify authoritative deployment state and available runtime evidence. Separate passed, failed and not-run checks. Identify regressions, deviations and remaining acceptance. Read-only.
 
@@ -58,7 +61,7 @@ STANDARD.md owns transition map. Templates are not consent; fill actual referenc
 - Contribution: SEND minimal public source/patch, commit/path, purpose, API, dependencies, assumptions, evidence/tests, limitations, provenance/licensing; exclude private data. No dispatch implied.
 - Architect: EVAL contribution against existing assets; refine/consolidate/retain variant/recipe/defer/decline. SPEC bounded reconciliation, tests, catalogue/changelog, rollback. GO explicitly authorized named library scope/publication only if named.
 - Ready SPEC: GO - I explicitly authorize implementation [and publication if named] of [exact SPEC] in [target] within [scope/exclusions]. Validate mandatory gates; stop for hard blockers.
-- Checkpoint: GO - Resume [checkpoint] within unchanged explicit authority. Verify baseline and outstanding gate; reuse applicable passed evidence. For external pending work, provide exact run link and terminal condition; use STAT for publication pending, resume execution only when needed. No repeated status-only prompts before the condition.
+- Checkpoint: GO - Resume [checkpoint] within unchanged explicit authority. Verify baseline and outstanding gate; reuse applicable passed evidence. For external pending work, provide exact run link and terminal condition; continue authorized publication and verification in the current turn where possible; if an external wait prevents continuation, resume once terminal under unchanged authority. STAT is read-only when specifically useful. No repeated status-only prompts before the condition.
 - Verified milestone: choose actual next roadmap action, no repeated GO. DONE only verified scope.
 See RELEASE-CHECKLIST.md for scenario matrix. Switch intent updates exact heading/authority/destination/preview/action while shared context persists. Selection/edit/preview/copy never authorize or dispatch.
 
