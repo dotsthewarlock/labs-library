@@ -1,7 +1,7 @@
 # Lean, modular, resilient, rapid AI-first development | v1.3
 
 ## Mission
-Optimize total elapsed time and effort from a real problem to a verified outcome, not commits or lines of code. Prioritize functional correctness, data integrity, workflow efficiency, accessibility and maintainability. Lean means justified complexity, not a universal prohibition on infrastructure. AI-first means predictable interfaces, small coherent modules, explicit contracts, efficient evidence retrieval, reusable tests and durable continuity. The human retains product direction and authorization; AI owns routine decisions within approved scope.
+Optimize total elapsed time and effort from a real problem to a verified outcome, not commits or lines of code. Prioritize functional correctness, data integrity, workflow efficiency, accessibility and maintainability. Lean means justified complexity, not a universal prohibition on infrastructure. AI-first means predictable interfaces, small coherent modules, explicit contracts, efficient evidence retrieval, reusable tests and durable continuity. The human retains product direction, consequential decisions and authorization; AI owns routine development, validation, recovery and maintenance within approved scope. For Labs Core, design primarily for AI-developed and AI-maintained capabilities: minimize total discovery, execution, coordination and lifecycle maintenance effort without weakening correctness, security, integrity or human control.
 
 ## Lifecycle
 1. EVAL (DISC for discussion): inspect actual user evidence (screenshots, logs, observations), authoritative project state, objectives, constraints and appropriate domain guidance. Identify root cause where supported; distinguish observations, inference and uncertainty. For materially new project proposals or fundamental viability changes, use [Project Discovery & Viability](DISCOVERY.md) proportionately within EVAL to establish whether development is justified before substantial commitment. Reuse applicable evidence and existing authority, validation and stopping rules; no additional lifecycle stage or execution authority is introduced.
@@ -18,6 +18,23 @@ Labs Core, Labs Library, canonical workflow files and shared canonical resources
 
 ## Living guidance retrieval
 GitHub is the canonical living source. Retrieve relevant current canonical guidance at stream initialization and material development boundaries; verify actual repository state and reuse identified guidance within the same milestone, refreshing when materially relevant. Avoid duplicate project sources, stale snapshots and redundant retrieval. Memory supports continuity, not verification or authorization. Immutable archives are historical snapshots, not current governance. Adopt validated workflow and CI improvements opportunistically within authorized scope, preserving receiving-project contracts, pins, mandatory gates, hosted-only validation and security holds; no standalone or mass downstream migration.
+
+
+For Labs-governed streams, use this relevance-based entry point into existing canonical capabilities. Start from this standard and the receiving project's actual constraints; consult only what the objective requires. Resolve the current canonical owner and revision, reuse applicable reads and evidence, and avoid recursive or exhaustive loading. The linked resources own their detailed contracts; this routing table adds no lifecycle stage or authority.
+
+| Need | Canonical resource |
+| --- | --- |
+| Project discovery and viability | [Discovery & Viability](DISCOVERY.md) |
+| Decision-relevant community evidence (including ordinary DISC/EVAL and applicable TRAJ/SPEC) | [Optional Reddit Research](../research/REDDIT.md) |
+| Engineering research and emerging alternatives | [Engineering Radar](../research/RADAR.md) |
+| Reusable assets and selective adoption | [Catalogue](../CATALOGUE.json), [Adoption](../ADOPTION.md) |
+| Hosted validation | [CI reference](../tools/CI-EXAMPLE.yml), [release checklist](RELEASE-CHECKLIST.md) |
+| Publication and recovery | [Quick Deploy where eligible](#quick-deploy--canonical-contract-v11), [release checklist](RELEASE-CHECKLIST.md) |
+| Strategic direction and architecture | [Living roadmap](ROADMAP.md), [Core charter](LIBRARY-CHARTER.md) |
+
+For new or materially changed capabilities, prefer small independently maintainable modules with a clear purpose and invocation, inputs/prerequisites, stable output or evidence contracts, authority and limits, failure behavior, maintenance owner, verification and recovery. Use existing source, interfaces and documentation proportionately; no mandatory manifest, registry, runtime dependency or framework. Internal implementation and provider changes belong in the owning module, without upstream rewrites while the interface remains compatible. Receiving projects retain local domain and release ownership. Reuse exact applicable evidence, remove demonstrated redundancy and refine or retire capabilities only through authorized evidence-led maintenance; do not self-modify governance or automatically migrate consumers.
+
+An unavailable optional module, connector or asset must not become an upstream prerequisite. Select an eligible alternative or omit it and continue independent work; handle ordinary optional failures silently, disclose consequential evidence gaps, and stop only the affected action for missing essential authority, mandatory evidence or material risk. Preserve the owning module's bounds, privacy and cost limits, all holds and existing release requirements; optional fallback never waives a mandatory gate.
 
 ## Proportional paths
 Fast: explicit scoped request -> implement -> validate -> authorized release -> verify. Appropriate for low-risk isolated corrections.
