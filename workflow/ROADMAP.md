@@ -13,6 +13,9 @@ P0 planning baseline Labs 9d74334fef4c43ac8023feb1b924af4eb035a049: Decathlon r1
 | P5 | Planned | Traceable upstream contribution, ratification evidence and compatible downstream adoption |
 
 ## Core / Engineering Radar MVP
+
+[Prioritized architecture and execution research backlog (R1.1)](../research/RADAR.md#prioritized-architecture-and-execution-research-backlog-r11): context/inference and verification P0 within authorized cycles; governance and architectural proportionality P1 conditional; empirical effectiveness cross-cutting under existing R6. Queue only; no pilot activation, research execution or adoption authority.
+
 The logical Core definition is in [LIBRARY-CHARTER.md](LIBRARY-CHARTER.md); [Engineering Radar](../research/RADAR.md) defines the bounded discovery policy and first comparative assessment. The exact MVP `571ffafddca9acbdba59d334c6ec4c1b8f4baee8` was promoted and [Pages run 47134357839](https://github.com/dotsthewarlock/labs-library/actions/runs/47134357839) succeeded on 2026-12-03. See [living research evidence](../research/PUBLICATION.md) for publication and operational-review checkpoints. Initial Radar operational review and the bounded manual-first scheduling pilot are documented in RADAR.md; the pilot becomes active only on separate publication/acceptance of that documentation candidate. Full recurring acceptance remains pending. No scheduler or background monitoring is established. No new milestone numbering, runtime changes or independent adoption authority. The first audit may conclude no change; further refinement requires separate scoped SPEC/GO justified by evidence. P4 independent adoption accepted (ACN-007); P3/P5 remain conditional, and R6 has one bounded practical case with broader ratification outstanding. Preserve operational holds and completed maintenance.
 
 ## Verified checkpoints
